@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T19:27+03:00",
+ "guncelleme": "2026-12-01T08:32+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -404,29 +404,6 @@
    "mekanMetni": "",
    "acikKapali": "Açık",
    "kaynak": "Sporx",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": ""
-  },
-  {
-   "id": "izbb-37b50ce1-e2b9-43fe-9991-3be7fea1e2c6",
-   "ad": "Aziz Vukolos'ta Akustik Günler",
-   "aciklama": "Serinin kasım ayı programında, akustik müziğin sevilen isimlerinden Enes Kunduracı sahne alacak. Gitar eşliğinde gerçekleştireceği duru ve etkileyici performansıyla dinleyicilere unutulmaz bir müzik akşamı sunacak olan sanatçı, sevilen eserleri Aziz Vukolos Kilisesi'nin eşsiz akustiğinde yorumlayacak. \nTarihi atmosferde gerçekleşecek bu özel müzik ziyafetine tüm halkımız davetlidir. \nEtkinlik Adı: Enes Kunduracı Konseri (Aziz Vukolos'ta Akustik Günler 2026) Tarih: 30 Kasım 2026 Saat: 20:00 Mekân: Aziz Vukolos Kilisesi Kültür Merkezi Giriş: Katılım ücretsizdir",
-   "kategori": "Konser",
-   "tur": "Konser, Genel",
-   "baslangic": "2026-11-30T20:00+03:00",
-   "bitis": "2026-11-30T21:30+03:00",
-   "ucretsiz": true,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-10-19/594966e2-ad9c-4d9b-be13-cfc8d3af0e51-mv0e3d44.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
-   "mekanId": "IZM-0008",
-   "mekanMetni": "Aziz Vukolos Kilisesi Kültür Merkezi Giriş",
-   "acikKapali": "Kapalı",
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
