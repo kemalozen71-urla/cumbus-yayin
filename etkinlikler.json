@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-02T08:34+03:00",
+ "guncelleme": "2026-12-02T14:39+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -4419,6 +4419,29 @@
    "altKategori": ""
   },
   {
+   "id": "izbb-779701f4-3496-455f-bfb5-bb5132982986",
+   "ad": "İzmir Oda Orkestrası Konseri",
+   "aciklama": "Konserin ikinci yarısında Franz Schubert’in Ölüm ve Genç Kız adlı eseri yer alacak. Matthias Claudius’un genç bir kız ile Ölüm arasındaki diyaloğu anlatan şiirinden ilham alan eser, ölümün kaçınılmazlığı ile yaşamın kırılganlığını karşı karşıya getirir.\n\n16 Aralık Çarşamba akşamı saat 20.00’de Ahmed Adnan Saygun Sanat Merkezi Büyük Salon’da gerçekleşecek konserimizin biletlerini kultursanatbilet.izmir.bel.tr adresinden ve AASSM, İsmet İnönü Sanat Merkezi ile Konak Vapur İskelesi gişelerinden temin edebilirsiniz.",
+   "kategori": "Konser",
+   "tur": "Konser, Genel",
+   "baslangic": "2026-12-16T20:00+03:00",
+   "bitis": "2026-12-16T22:00+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "6 yaş ve üzeri",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/7e82e2ba-a173-4974-914b-735dc05b8e6a-g2wmfd21.jpg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
+   "mekanId": "IZM-0001",
+   "mekanMetni": "",
+   "acikKapali": "Kapalı",
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": 6,
+   "yasMax": null,
+   "altKategori": ""
+  },
+  {
    "id": "izbb-4cef9728-98b0-4b56-98d7-f7cc654e7cb2",
    "ad": "Yedi İklim Yedi Dans İzBB Türk Müziği Korosu",
    "aciklama": "İzmir Büyükşehir Belediyesi tarafından düzenlenen \"Yedi İklim Yedi Dans – Türkülerle, Oyunlarla Anadolu’nun Renkleri\" etkinliği, 16 Aralık 2026 Çarşamba günü saat 20.00’de Elhamra Sahnesi’nde izleyiciyle buluşacak. Koro şefi Öznur Korkmaz yönetimindeki programda, İzBB Türk Halk Müziği Korosu ve İzBB Halk Dansları Topluluğu Anadolu’nun farklı yörelerinden türküleri ve halk oyunlarını sahneye taşıyacak. Ücretsiz olarak gerçekleştirilecek etkinliğe tüm sanatseverler davetlidir.",
@@ -4659,7 +4682,7 @@
    "ucretsiz": false,
    "ucret": "500–850 TL",
    "yasSiniri": "10 yaş ve üzeri",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-01/318def0d-773b-4c9e-aa43-253c4706179a-ffdywlpl.jpg",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/f139f4ba-c112-4879-8bc9-6c55857dd4b7-luk04hbs.jpg",
    "biletUrl": null,
    "kaynakUrl": "https://kultursanat.izmir.bel.tr",
    "organizator": "AASSM Şube Müdürlüğü",
