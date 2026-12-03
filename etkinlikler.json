@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-03T08:44+03:00",
+ "guncelleme": "2026-12-03T14:47+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -4271,6 +4271,29 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
+  },
+  {
+   "id": "izbb-79b7f744-a6c5-4e0d-b06c-2e18095f99a6",
+   "ad": "Hepimizin Öyküsü Aynı",
+   "aciklama": "Yazar: Franca Rame ve Dario Fo \nÇeviren: Füsun Demirel\n Yönetmen: Deniz Gürzumar\n Sahne Tasarımı: Anıl Işık\n Kostüm Tasarımı: Deniz Bilgili\n Işık Tasarımı: Uğurcan Uslu \nMüzik: Nadir Kaya \nKoreograf: Sonay Eren \nDramaturg: Halil Ünsal\nYardımcı Yönetmen: Murat Sönmez Yönetmen Yardımcısı: Numan Aydın \n\nOyuncular: Buket Özkat, Ceren Demirel, Dalya Kilimci, Dine Altıok Işıl Keskin, Pelinsu Karayel \n\nTeknik Sorumlu: Hayri Kurt \nSahne Amiri: Demet Bozkurt \nKondüvit: Bora Yücel \nIşık Kumanda: Uğurcan Uslu, Cemal Baykal Sahne Makinisti: Erdal Karakaş\nSahne Aksesuvarcısı: Eylem Özdemir \nSahne Terzisi: Saadet Gökdemir Kokdaş Makyaj: Olcay Kankotan Murat \n\nGörsel İletişim Tasarımı: Mahir Akkoyun Fotoğraf-Video: Aslıhan Güçlü, Serhan Çiner Basın-Yayın ve Halkla İlişkiler: Utkucan Akkaş, Mert Ersel Şahin Yayıma Hazırlayan: Suphi Öztaş",
+   "kategori": "Kültür-Sanat",
+   "tur": "Tiyatro, Genel",
+   "baslangic": "2026-12-17T20:00+03:00",
+   "bitis": "2026-12-17T21:30+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "16 yaş ve üzeri",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-09-29/1762f5a0-3960-465b-96e7-cb901ff67f85-2csdivpa.png",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Şehir Tiyatroları Şube Müdürlüğü",
+   "mekanId": null,
+   "mekanMetni": "",
+   "acikKapali": null,
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": 16,
+   "yasMax": null,
+   "altKategori": "Tiyatro"
   },
   {
    "id": "izbb-09946c80-8962-42ba-b236-fad87384b7a3",
