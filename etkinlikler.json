@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T07:42+03:00",
+ "guncelleme": "2026-12-04T08:53+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -449,6 +449,29 @@
    "mekanMetni": "",
    "acikKapali": "Açık",
    "kaynak": "Swissôtel Büyük Efes İzmir",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": ""
+  },
+  {
+   "id": "izbb-6d5a7e58-49a6-451a-b1f1-0bbf568284ec",
+   "ad": "İzmir Yeni Yıl Festivali",
+   "aciklama": "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! \n\nYeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. \nBu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!",
+   "kategori": "Festival",
+   "tur": "Festival, Genel",
+   "baslangic": "2026-12-04T17:30+03:00",
+   "bitis": "2026-12-04T21:30+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-04/9b7f815e-5a4d-4303-a6cf-8f4b6e12277b-ncxscq3k.jpg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+   "mekanId": "IZM-0041",
+   "mekanMetni": "",
+   "acikKapali": "Duruma göre",
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
