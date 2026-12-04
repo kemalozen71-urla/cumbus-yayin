@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T20:05:15+03:00",
+ "guncelleme": "2026-12-04T23:00:36+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -211,15 +211,6 @@
    "enlem": 38.935182,
    "boylam": 26.933847,
    "not": ""
-  },
-  {
-   "ad": "Ismet Sarı Eczanesi",
-   "ilce": "Çeşme",
-   "adres": "Tokoglu Mah.mektep Cad.no:30 Alaçatı/çesme",
-   "telefon": "02327168281",
-   "enlem": 38.283688,
-   "boylam": 26.374871,
-   "not": "SAAT 23:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Özkan Eczanesi",
@@ -519,15 +510,6 @@
    "not": ""
   },
   {
-   "ad": "Sığacık Ata Eczanesi",
-   "ilce": "Sığacık",
-   "adres": "Sığacık Mah. Akkum Cad. No:9/e",
-   "telefon": "02327433500",
-   "enlem": 38.192572,
-   "boylam": 26.785809,
-   "not": "* (21:00'DEN SONRA- SEFERİHİSAR ) SAAT 21:00'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Aylin Eczanesi",
    "ilce": "Şirinyer",
    "adres": "Efeler Mah. 338 Sok. No:9/a",
@@ -591,15 +573,6 @@
    "not": ""
   },
   {
-   "ad": "Sahil Eczanesi",
-   "ilce": "Urla-2",
-   "adres": "Kalabak Mah. Neyzen Tevfik Cad. No:121/a",
-   "telefon": "02327520252",
-   "enlem": 38.354782,
-   "boylam": 26.80553,
-   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Yagmur Eczanesi",
    "ilce": "Yeni Foça",
    "adres": "Atatürk Mah. Izmır Cad. No:87/d",
@@ -607,15 +580,6 @@
    "enlem": 38.738804,
    "boylam": 26.838447,
    "not": "* (24:00'DEN SONRA- ESKİ FOÇA) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Yeni Şakran Eczanesi",
-   "ilce": "Yeni Şakran",
-   "adres": "Sayfıye Mah. N.kemal Cad. No:79/b",
-   "telefon": "02326288828",
-   "enlem": 38.888971,
-   "boylam": 27.065727,
-   "not": "* (22:00 DEN SONRA ALİAĞA) SAAT 22:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Alev Eczanesi",
@@ -634,15 +598,6 @@
    "enlem": 38.396404,
    "boylam": 27.113345,
    "not": "* (24:00'DEN SONRA- BASIN SİTESİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Hayati Bey Eczanesi",
-   "ilce": "Zeytinalanı",
-   "adres": "Mareşal Fevzi Çakmak Mah. İsmet İnönü Bulv. No:13/a",
-   "telefon": "02327663005",
-   "enlem": 38.367147,
-   "boylam": 26.836871,
-   "not": "* (22:00'DEN SONRA- URLA-1 ) SAAT 22:00'A KADAR NÖBETÇİDİR"
   }
  ]
 }
