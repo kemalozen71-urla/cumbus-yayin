@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-03T22:22+03:00",
+ "guncelleme": "2026-12-04T05:03+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -321,8 +321,8 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
-   "telefon": "",
+   "adres": "Muratbey Mah. 3564. Sk., 35860 Torbalı",
+   "telefon": "0232 856 03 00",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Torbal%C4%B1%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Torbal%C4%B1%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Torbal%C4%B1%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi&address=Torbal%C4%B1%2C%20%C4%B0zmir",
@@ -1361,10 +1361,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bornova%20Alt%C4%B1nda%C4%9F%20AKM%20-%20Y%C4%B1ld%C4%B1z%20Kenter%20Sahnesi%2C%20Bornova%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Bornova%20Alt%C4%B1nda%C4%9F%20AKM%20-%20Y%C4%B1ld%C4%B1z%20Kenter%20Sahnesi&address=Bornova%2C%20%C4%B0zmir",
    "web": "bornova.bel.tr (ilçe belediyesi)",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.427538,
+   "boylam": 27.205655,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0075",
@@ -1562,16 +1561,15 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
+   "adres": "Sıra Mah. Zafer Cad. No:80, Urla",
    "telefon": "",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urla%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Urla%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Urla%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi&address=Urla%2C%20%C4%B0zmir",
    "web": "urla.bel.tr (ilçe belediyesi)",
-   "enlem": 38.32,
-   "boylam": 26.765,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.321797,
+   "boylam": 26.76388,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0086",
@@ -2331,8 +2329,8 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=SoldOut%20Performance%20Hall%2C%20Mavi%C5%9Fehir%2C%20Caher%20Dudayev%20Blv.%20No%3A40%2C%2035550%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=SoldOut%20Performance%20Hall&address=Mavi%C5%9Fehir%2C%20Caher%20Dudayev%20Blv.%20No%3A40%2C%2035550%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.474493,
-   "boylam": 27.075503,
+   "enlem": 38.474873,
+   "boylam": 27.074169,
    "durum": "Açık (web teyitli)"
   },
   {
@@ -2998,10 +2996,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hayal%20Kahvesi%20%C4%B0zmir%20Ege%20Perla",
    "appleMaps": "https://maps.apple.com/?q=Hayal%20Kahvesi%20%C4%B0zmir&address=Ozan%20Abay%20Cad.%20No%3A8%2C%20Konak%2C%20%C4%B0zmir",
    "web": "https://www.hayalkahvesi.com.tr",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Aktif (bilet sitelerinde güncel konser)",
-   "konumYaklasik": true
+   "enlem": 38.447455,
+   "boylam": 27.174233,
+   "durum": "Aktif (bilet sitelerinde güncel konser)"
   },
   {
    "id": "IZM-0163",
@@ -3218,10 +3215,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bademler%20Sanat%20K%C3%B6y%C3%BC%2C%20Bademler%20Mah.%20Bademler%20Cd.%20No%3A8%2C%2035432%20Urla%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Bademler%20Sanat%20K%C3%B6y%C3%BC&address=Bademler%20Mah.%20Bademler%20Cd.%20No%3A8%2C%2035432%20Urla%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.32,
-   "boylam": 26.765,
-   "durum": "Aktif (Kasım 2026 etkinlik satışta)",
-   "konumYaklasik": true
+   "enlem": 38.273243,
+   "boylam": 26.830458,
+   "durum": "Aktif (Kasım 2026 etkinlik satışta)"
   },
   {
    "id": "IZM-0175",
@@ -3442,6 +3438,116 @@
    "enlem": 38.456873,
    "boylam": 27.104943,
    "durum": "Aktif"
+  },
+  {
+   "id": "IZM-0187",
+   "ad": "IKEA İzmir Mağazası",
+   "ilce": "Bornova",
+   "semt": "Kazımdirik",
+   "acikKapali": "Kapalı",
+   "kategori": "Çocuk",
+   "tur": "Mağaza / ücretsiz çocuk atölyesi",
+   "adres": "Forum Bornova AVM, Kazım Dirik Mah. 372 Sk. No:34, 35100 Bornova",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.45160,27.21309",
+   "appleMaps": "https://maps.apple.com/?ll=38.45160,27.21309&q=IKEA%20%C4%B0zmir",
+   "web": "https://www.ikea.com.tr/en/stores/ikea-izmir",
+   "enlem": 38.4516,
+   "boylam": 27.21309,
+   "durum": "Aktif (Aralık 2026 atölye)"
+  },
+  {
+   "id": "IZM-0188",
+   "ad": "İzmir Şirinyer Hipodromu",
+   "ilce": "Buca",
+   "semt": "Şirinyer",
+   "acikKapali": "Açık",
+   "kategori": "Spor",
+   "tur": "Hipodrom",
+   "adres": "Şirinyer Hipodromu, Şirinyer, Buca",
+   "telefon": "0232 493 53 00",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.384444,27.150278",
+   "appleMaps": "https://maps.apple.com/?ll=38.384444,27.150278&q=%C4%B0zmir%20%C5%9Eirinyer%20Hipodromu",
+   "web": "tjk.org",
+   "enlem": 38.384444,
+   "boylam": 27.150278,
+   "durum": "Aktif (Aralık 2026 yarış)"
+  },
+  {
+   "id": "IZM-0189",
+   "ad": "Karşıyaka Çarşı Kültür Merkezi",
+   "ilce": "Karşıyaka",
+   "semt": "Donanmacı",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Kültür merkezi",
+   "adres": "Donanmacı Mah. Şükran Kurdakul Sk. No:9, 35580 Karşıyaka",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "",
+   "appleMaps": "",
+   "web": "karsiyaka.bel.tr",
+   "enlem": 38.46,
+   "boylam": 27.11,
+   "durum": "",
+   "konumYaklasik": true
+  },
+  {
+   "id": "IZM-0190",
+   "ad": "Ziya Gökalp Sanat ve Kültür Merkezi",
+   "ilce": "Karşıyaka",
+   "semt": "Bahçelievler",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Kültür merkezi",
+   "adres": "Bahçelievler Mah. Anadolu Cad. No:329, 35600 Karşıyaka",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "",
+   "appleMaps": "",
+   "web": "",
+   "enlem": 38.468301,
+   "boylam": 27.112913,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0191",
+   "ad": "Menemen Belediyesi Kültür Merkezi",
+   "ilce": "Menemen",
+   "semt": "Kasımpaşa",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Kültür merkezi",
+   "adres": "Kasımpaşa Mah. Prof. Muammer Aksoy Cad. No:110, 35660 Menemen",
+   "telefon": "0232 832 14 11",
+   "ulasim": "",
+   "googleMaps": "",
+   "appleMaps": "",
+   "web": "menemen.bel.tr",
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "durum": "",
+   "konumYaklasik": true
+  },
+  {
+   "id": "IZM-0192",
+   "ad": "Bornova Atatürk Spor Kompleksi (Altındağ)",
+   "ilce": "Bornova",
+   "semt": "Altındağ / Yeşilova",
+   "acikKapali": "Kapalı",
+   "kategori": "Spor",
+   "tur": "Spor kompleksi (kapalı salon)",
+   "adres": "Yeşilova Mah. 4174/3 Sk. No:22, 35080 Bornova",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.429614,27.209741",
+   "appleMaps": "https://maps.apple.com/?ll=38.429614,27.209741&q=Bornova%20Atat%C3%BCrk%20Spor%20Kompleksi",
+   "web": "",
+   "enlem": 38.429614,
+   "boylam": 27.209741,
+   "durum": ""
   }
  ]
 }
