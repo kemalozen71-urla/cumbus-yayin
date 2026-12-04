@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T13:29:51+03:00",
+ "guncelleme": "2026-12-04T19:28:01+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -366,22 +366,13 @@
    "not": ""
   },
   {
-   "ad": "Saadet Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "İskele Mh. Kepez Cd. No:19/a",
-   "telefon": "02327313397",
-   "enlem": 38.634972,
-   "boylam": 26.522727,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Bagcı Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "Tersane Mah. Şehit Asım Aksoy Cad.no:50/a",
    "telefon": "02323675719",
    "enlem": 38.460873,
    "boylam": 27.123184,
-   "not": "SAAT 19:00'A KADAR NÖBETÇİDİR"
+   "not": ""
   },
   {
    "ad": "Kumada Eczanesi",
@@ -405,7 +396,7 @@
    "ad": "Özde Eczanesi",
    "ilce": "Karşıyaka 4",
    "adres": "Zübeyde Hanım Mah. 7532 Sok. No:161/c",
-   "telefon": "02329998981",
+   "telefon": "05079232300",
    "enlem": 38.489811,
    "boylam": 27.107774,
    "not": ""
@@ -472,15 +463,6 @@
    "enlem": 38.398128,
    "boylam": 27.079349,
    "not": ""
-  },
-  {
-   "ad": "Aras Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mah. Namık Kemal Cad. No:51/a",
-   "telefon": "02327755505",
-   "enlem": 38.508136,
-   "boylam": 26.625728,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Günebakan Eczanesi",

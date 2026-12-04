@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T13:28+03:00",
+ "guncelleme": "2026-12-04T19:27+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -290,29 +290,6 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Sergi"
-  },
-  {
-   "id": "izbb-9866a6fa-e9c6-49af-9ee6-c0f77f4d1da1",
-   "ad": "Ulusal Genç Solist Yarışması 2027",
-   "aciklama": "Rotary Bölge 2440, İzmir Büyükşehir Belediyesi ve Dokuz Eylül Üniversitesi Devlet Konservatuvarı işbirliği ile düzenlenen Ulusal Genç Solist Yarışması, 3-6 Şubat 2027 tarihleri arasında Ahmed Adnan Saygun Sanat Merkezi'nde gerçekleştirilecek. \n\nUlusal Genç Solist Yarışması'nın; ülkemizin zor koşullarda yetiştirdiği değerli genç sanatçıların, ülkemiz ve kentimiz sanatseverlerine tanıtılmasına yardımcı olmak ve onlara bir takım olanaklar sağlayarak özendirmek, mesleklerinde daha da ileri düzeye ulaşmaları için katkı koymak amacıyla bu yıl 19.su gerçekleştiriliyor.\nJüri başkanlığını İzmir Devlet Opera ve Balesi Solist Sanatçısı, D.E.Ü. Devlet Konservatuvarı Öğretim Görevlisi Aytül Büyüksaraç'ın yaptığı yarışmanın Üniversite Kategorisi Finali 6 Şubat 2027 Cumartesi günü saat 15.00'de Ahmed Adnan Saygun Sanat Merkezi Küçük Salon'da, Genç Profesyonel Kategorisi Final Konseri ve Ödül Töreni 6 Şubat 2027 Cumartesi günü saat 20.00'de Ahmed Adnan Saygun Sanat Merkezi Büyük Salon`da halka açık olarak gerçekleştirilecek.\n\nSon Başvuru Tarihi: 21 Aralık 2026 17.30\nYarışma ile ilgili ayrıntılı bilgi için gencsolist.com web sayfasını ziyaret edebilirsiniz.\nİletişim: gencsolist2026@gmail.com",
-   "kategori": "Kültür-Sanat",
-   "tur": "Diğer, Genel",
-   "baslangic": "2026-11-23T10:00+03:00",
-   "bitis": "2026-12-21T17:30+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-25/1b0936fe-cc6a-4243-93f7-8456ce33bca9-fbnsmu1g.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "AASSM Şube Müdürlüğü",
-   "mekanId": "IZM-0001",
-   "mekanMetni": "",
-   "acikKapali": "Kapalı",
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": "Diğer"
   },
   {
    "id": "izbb-2213ac80-9d3a-4ae3-82e2-049e82398942",
@@ -5195,6 +5172,29 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
+  },
+  {
+   "id": "izbb-9866a6fa-e9c6-49af-9ee6-c0f77f4d1da1",
+   "ad": "Ulusal Genç Solist Yarışması 2027",
+   "aciklama": "Rotary Bölge 2440, İzmir Büyükşehir Belediyesi ve Dokuz Eylül Üniversitesi Devlet Konservatuvarı işbirliği ile düzenlenen Ulusal Genç Solist Yarışması, 3-6 Şubat 2027 tarihleri arasında Ahmed Adnan Saygun Sanat Merkezi'nde gerçekleştirilecek. \n\nUlusal Genç Solist Yarışması'nın; ülkemizin zor koşullarda yetiştirdiği değerli genç sanatçıların, ülkemiz ve kentimiz sanatseverlerine tanıtılmasına yardımcı olmak ve onlara bir takım olanaklar sağlayarak özendirmek, mesleklerinde daha da ileri düzeye ulaşmaları için katkı koymak amacıyla bu yıl 19.su gerçekleştiriliyor.\nJüri başkanlığını İzmir Devlet Opera ve Balesi Solist Sanatçısı, D.E.Ü. Devlet Konservatuvarı Öğretim Görevlisi Aytül Büyüksaraç'ın yaptığı yarışmanın Üniversite Kategorisi Finali 6 Şubat 2027 Cumartesi günü saat 15.00'de Ahmed Adnan Saygun Sanat Merkezi Küçük Salon'da, Genç Profesyonel Kategorisi Final Konseri ve Ödül Töreni 6 Şubat 2027 Cumartesi günü saat 20.00'de Ahmed Adnan Saygun Sanat Merkezi Büyük Salon`da halka açık olarak gerçekleştirilecek.\n\nSon Başvuru Tarihi: 21 Aralık 2026 17.30\nYarışma ile ilgili ayrıntılı bilgi için gencsolist.com web sayfasını ziyaret edebilirsiniz.\nİletişim: gencsolist2026@gmail.com",
+   "kategori": "Kültür-Sanat",
+   "tur": "Diğer, Genel",
+   "baslangic": "2027-02-06T15:00+03:00",
+   "bitis": "2027-02-06T21:30+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-04/e5d77dee-7aff-4e9c-96f2-323c1613b2c8-1v4ke0pl.jpg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "AASSM Şube Müdürlüğü",
+   "mekanId": "IZM-0001",
+   "mekanMetni": "",
+   "acikKapali": "Kapalı",
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": "Diğer"
   }
  ]
 }
