@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T23:01:40+03:00",
+ "guncelleme": "2026-12-05T00:02:21+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -31,33 +31,6 @@
    "enlem": 38.426395,
    "boylam": 27.138315,
    "not": ""
-  },
-  {
-   "ad": "Altındag Eczanesi",
-   "ilce": "Altındağ",
-   "adres": "Kemalpaşa Cd. 193/a",
-   "telefon": "02324334601",
-   "enlem": 38.425863,
-   "boylam": 27.19776,
-   "not": "* (24:00'DEN SONRA- ÇAMDİBİ ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Özgecan Eczanesi",
-   "ilce": "Atatürk-osmangazi",
-   "adres": "Atatürk Mah. Ziya Gökalp Cad. No:101",
-   "telefon": "02329999353",
-   "enlem": 38.475002,
-   "boylam": 27.203556,
-   "not": "* (24:00'DEN SONRA- BORNOVA 3 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Sardunya Eczanesi",
-   "ilce": "Atatürk-osmangazi",
-   "adres": "Osmangazi Mah. 579 Sok. No:54/c",
-   "telefon": "02329990224",
-   "enlem": 38.468451,
-   "boylam": 27.190026,
-   "not": "* (24:00'DEN SONRA- BORNOVA 3 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Ebru Eczanesi",
@@ -159,15 +132,6 @@
    "not": ""
   },
   {
-   "ad": "Berrak Eczanesi",
-   "ilce": "Bornova 4",
-   "adres": "Doğanlar Mah. 1517 Sok. No:37/a",
-   "telefon": "02325028060",
-   "enlem": 38.447577,
-   "boylam": 27.248816,
-   "not": "* (24:00'DEN SONRA- BORNOVA-1) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Berıl Eczanesi",
    "ilce": "Bozyaka",
    "adres": "Saim Çıkrıkçı Cd. No:118/a",
@@ -222,15 +186,6 @@
    "not": ""
   },
   {
-   "ad": "Atadeniz Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "İnönü Mah. 9 Eylül Cad. No:17/e",
-   "telefon": "05077072955",
-   "enlem": 38.530417,
-   "boylam": 27.047728,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Asmalı Eczanesi",
    "ilce": "Çiğli",
    "adres": "Ataşehir Mh. 8019/11 Sk.nazım Hikmet Ran Bulv. A Blok No:12b",
@@ -267,15 +222,6 @@
    "not": ""
   },
   {
-   "ad": "Derya Eczanesi",
-   "ilce": "Eskiizmir-cennetçeşme",
-   "adres": "Ali Fuat Cebesoy Mah. Eskiizmir No:528/1a",
-   "telefon": "02322710606",
-   "enlem": 38.376924,
-   "boylam": 27.10785,
-   "not": "* (24:00'DEN SONRA- BOZYAKA) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Çımentepe Eczanesi",
    "ilce": "Eşrefpaşa",
    "adres": "607 Sokak No:107 Çımentepe Konak",
@@ -283,15 +229,6 @@
    "enlem": 38.40427,
    "boylam": 27.134126,
    "not": ""
-  },
-  {
-   "ad": "Koşuyolu Eczanesi",
-   "ilce": "Evka 1",
-   "adres": "Gaziler Mah. Gazi Osman Paşa Cad. No:193/a",
-   "telefon": "02324523947",
-   "enlem": 38.392303,
-   "boylam": 27.180625,
-   "not": "* (24:00'DEN SONRA- BUCA 1) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Şems Eczanesi",
@@ -310,33 +247,6 @@
    "enlem": 38.36825,
    "boylam": 27.14304,
    "not": "* (01:00'DEN SONRA- ŞİRİNYER )"
-  },
-  {
-   "ad": "Yeni Zeytinlik Eczanesi",
-   "ilce": "Gültepe",
-   "adres": "Levent Mah. Barbaros Hayrettin Paşa Cad. No:12/a",
-   "telefon": "02324330707",
-   "enlem": 38.419611,
-   "boylam": 27.167068,
-   "not": "* (24:00'DEN SONRA- YENİŞEHİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Rey Eczanesi",
-   "ilce": "Gümüşpala",
-   "adres": "Onur Mh. 7371/2 Sk. No:26/a Gümüşpala/izmir",
-   "telefon": "02323636464",
-   "enlem": 38.484254,
-   "boylam": 27.133103,
-   "not": "* (24:00'DEN SONRA - KARŞIYAKA 4 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Ahenk Eczanesi",
-   "ilce": "Güzelbahçe",
-   "adres": "Yalı Mah. İstikbal Cad. No:19/b",
-   "telefon": "02326081108",
-   "enlem": 38.377214,
-   "boylam": 26.892292,
-   "not": "* (24:00'DEN SONRA- NARLIDERE - URLA-1) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Gizem Eczanesi",
@@ -438,15 +348,6 @@
    "not": ""
   },
   {
-   "ad": "Saydam Eczanesi",
-   "ilce": "Menemen 2",
-   "adres": "29 Ekim Mah. 4. Cadde No:36/d",
-   "telefon": "05308164553",
-   "enlem": 38.547053,
-   "boylam": 27.042543,
-   "not": "* (24:00'DEN SONRA- MENEMEN) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Ülküm Eczanesi",
    "ilce": "Mithatpaşa",
    "adres": "34 Sok. No:10/a Güzelyalı",
@@ -472,24 +373,6 @@
    "enlem": 38.228982,
    "boylam": 27.976425,
    "not": ""
-  },
-  {
-   "ad": "Toprak Eczanesi",
-   "ilce": "Pınarbaşı",
-   "adres": "Kemalpasa Mah. Pınar Cad. 3/a Pınarbası",
-   "telefon": "02324790609",
-   "enlem": 38.428105,
-   "boylam": 27.265947,
-   "not": "* (24:00'DEN SONRA- ÇAMDİBİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Yeni Melike Eczanesi",
-   "ilce": "Sarnıç",
-   "adres": "B.menderes Cad. 121/f Sarnıç",
-   "telefon": "02322811492",
-   "enlem": 38.29835,
-   "boylam": 27.173296,
-   "not": "* (24:00'DEN SONRA- GAZİEMİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Bulvar Eczanesi",
@@ -573,15 +456,6 @@
    "not": ""
   },
   {
-   "ad": "Yagmur Eczanesi",
-   "ilce": "Yeni Foça",
-   "adres": "Atatürk Mah. Izmır Cad. No:87/d",
-   "telefon": "02328148615",
-   "enlem": 38.738804,
-   "boylam": 26.838447,
-   "not": "* (24:00'DEN SONRA- ESKİ FOÇA) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Alev Eczanesi",
    "ilce": "Yenişehir",
    "adres": "Güney Mahallesi Gaziler Caddesi No:390/a Konak",
@@ -589,15 +463,6 @@
    "enlem": 38.423258,
    "boylam": 27.160192,
    "not": ""
-  },
-  {
-   "ad": "Taş Eczanesi",
-   "ilce": "Yeşilyurt",
-   "adres": "Esenlik Mah. Ant Cad. No:23/a Yeşilyurt",
-   "telefon": "02322624757",
-   "enlem": 38.396404,
-   "boylam": 27.113345,
-   "not": "* (24:00'DEN SONRA- BASIN SİTESİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   }
  ]
 }
