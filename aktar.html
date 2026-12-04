@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>aktar</title><body>aktarılıyor…<script>
+(async()=>{const q=new URLSearchParams(location.search);const ad=(q.get('d')||'').split(',').filter(Boolean);
+for(const a of ad){const b=await (await fetch('magaza/'+a+'.jpg?t='+Date.now())).blob();window.opener&&window.opener.postMessage({cumbus:1,ad:a,b},'*');}
+window.opener&&window.opener.postMessage({cumbus:1,bitti:1},'*');document.body.textContent='tamam';})();
+</script>
