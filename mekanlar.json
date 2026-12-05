@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T00:24+03:00",
+ "guncelleme": "2026-12-05T05:04+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -302,7 +302,7 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
+   "adres": "Cumhuriyet Mah. Enstitü Cd. No:15, 35910 Tire",
    "telefon": "",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tire%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Tire%2C%20%C4%B0zmir",
@@ -395,16 +395,15 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
-   "telefon": "",
+   "adres": "Sevgi Mah. Abdülhamit Yavuz Cd. No:95, 35410 Gaziemir",
+   "telefon": "0232 274 27 28",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziemir%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Gaziemir%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.306831,27.140413",
    "appleMaps": "https://maps.apple.com/?q=Gaziemir%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi&address=Gaziemir%2C%20%C4%B0zmir",
    "web": "gaziemir.bel.tr (ilçe belediyesi)",
-   "enlem": 38.32,
-   "boylam": 27.13,
-   "durum": "Aktif (CSV'de son 18 ayda etkinlik)",
-   "konumYaklasik": true
+   "enlem": 38.306831,
+   "boylam": 27.140413,
+   "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
    "id": "IZM-0023",
@@ -1299,16 +1298,15 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Konferans salonu",
-   "adres": "",
+   "adres": "İstasyonaltı Mah. 8001/1 Sk. No:1, 35630 Çiğli",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87i%C4%9Fli%20Fakir%20Baykurt%20Konferans%20Salonu%2C%20%C3%87i%C4%9Fli%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.491678,27.065179",
    "appleMaps": "https://maps.apple.com/?q=%C3%87i%C4%9Fli%20Fakir%20Baykurt%20Konferans%20Salonu&address=%C3%87i%C4%9Fli%2C%20%C4%B0zmir",
    "web": "cigli.bel.tr (ilçe belediyesi)",
-   "enlem": 38.495,
-   "boylam": 27.07,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.491678,
+   "boylam": 27.065179,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0072",
@@ -1655,13 +1653,13 @@
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi / çocuk programı",
    "adres": "Şemikler Mah. 6274/1 Sk., 35560 Karşıyaka",
-   "telefon": "",
+   "telefon": "0232 362 77 57",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ahmet%20Piri%C5%9Ftina%20K%C3%BClt%C3%BCr%20Merkezi%2C%20%C5%9Eemikler%20Mah.%206274/1%20Sk.%2C%2035560%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.473880,27.097639",
    "appleMaps": "https://maps.apple.com/?q=Ahmet%20Piri%C5%9Ftina%20K%C3%BClt%C3%BCr%20Merkezi&address=%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.473739,
-   "boylam": 27.097206,
+   "enlem": 38.47388,
+   "boylam": 27.097639,
    "durum": "Düşük öncelik"
   },
   {
@@ -1971,16 +1969,15 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
+   "adres": "Örnekköy Mah. Baş Pehlivan Karaali Cd. No:136, 35575 Karşıyaka",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kar%C5%9F%C4%B1yaka%20Deniz%20Baykal%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Kar%C5%9F%C4%B1yaka%20%28%C3%96rnekk%C3%B6y%29%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.484015,27.112989",
    "appleMaps": "https://maps.apple.com/?q=Kar%C5%9F%C4%B1yaka%20Deniz%20Baykal%20K%C3%BClt%C3%BCr%20Merkezi&address=Kar%C5%9F%C4%B1yaka%20%28%C3%96rnekk%C3%B6y%29%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.46,
-   "boylam": 27.11,
-   "durum": "Kapandı / işlev değişti",
-   "konumYaklasik": true
+   "enlem": 38.484015,
+   "boylam": 27.112989,
+   "durum": "Kapandı / işlev değişti"
   },
   {
    "id": "IZM-0108",
@@ -3486,13 +3483,12 @@
    "adres": "Donanmacı Mah. Şükran Kurdakul Sk. No:9, 35580 Karşıyaka",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.456674,27.118109",
    "appleMaps": "",
    "web": "karsiyaka.bel.tr",
-   "enlem": 38.46,
-   "boylam": 27.11,
-   "durum": "",
-   "konumYaklasik": true
+   "enlem": 38.456674,
+   "boylam": 27.118109,
+   "durum": ""
   },
   {
    "id": "IZM-0190",
@@ -3503,13 +3499,13 @@
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
    "adres": "Bahçelievler Mah. Anadolu Cad. No:329, 35600 Karşıyaka",
-   "telefon": "",
+   "telefon": "0232 366 44 59",
    "ulasim": "",
-   "googleMaps": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.468579,27.113475",
    "appleMaps": "",
    "web": "",
-   "enlem": 38.468301,
-   "boylam": 27.112913,
+   "enlem": 38.468579,
+   "boylam": 27.113475,
    "durum": ""
   },
   {
@@ -3547,6 +3543,24 @@
    "web": "",
    "enlem": 38.429614,
    "boylam": 27.209741,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0193",
+   "ad": "Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi",
+   "ilce": "Karşıyaka",
+   "semt": "Atakent",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Kültür merkezi / salon",
+   "adres": "Yalı Mah. 6445 Sk. No:23, 35550 Atakent, Karşıyaka",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.4681519,27.0866952",
+   "appleMaps": "",
+   "web": "",
+   "enlem": 38.468152,
+   "boylam": 27.086695,
    "durum": ""
   }
  ]

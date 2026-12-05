@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T00:25:18+03:00",
+ "guncelleme": "2026-12-05T05:05:37+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -94,15 +94,6 @@
    "enlem": 39.112345,
    "boylam": 27.183609,
    "not": ""
-  },
-  {
-   "ad": "Gönen Eczanesi",
-   "ilce": "Beydağ",
-   "adres": "Atatürk Mah. Nazıllı Cad. No:18",
-   "telefon": "02325926868",
-   "enlem": 38.08495,
-   "boylam": 28.208735,
-   "not": "* (01:00'DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.)"
   },
   {
    "ad": "Final Eczanesi",
@@ -238,15 +229,6 @@
    "enlem": 38.321219,
    "boylam": 27.125189,
    "not": ""
-  },
-  {
-   "ad": "Şener Eczanesi",
-   "ilce": "Gediz",
-   "adres": "649/7 Sk. No:30 Göksu Mah.",
-   "telefon": "02322752773",
-   "enlem": 38.36825,
-   "boylam": 27.14304,
-   "not": "* (01:00'DEN SONRA- ŞİRİNYER )"
   },
   {
    "ad": "Gizem Eczanesi",
