@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T13:20+03:00",
+ "guncelleme": "2026-12-05T15:13+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -1503,6 +1503,30 @@
    "mekanMetni": "",
    "acikKapali": "Kapalı",
    "kaynak": "Biletinial",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": ""
+  },
+  {
+   "id": "ara-kucukkaya-zeytin-senligi-2026",
+   "ad": "Küçükkaya Zeytin Şenliği",
+   "aciklama": "Güzelbahçe Küçükkaya'da zeytin şenliği. Güzelbahçe Halk Oyunları Topluluğu (GÜZHOT) Trakya, Zeybek ve Anadolu halk oyunları gösterisi sunacak; KÜSAMDER Türk Sanat Müziği Korosu da programda.",
+   "kategori": "Festival",
+   "tur": "Zeytin şenliği",
+   "baslangic": "2026-12-06T12:00+03:00",
+   "bitis": "",
+   "ucretsiz": true,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "",
+   "biletUrl": "",
+   "biletDurumu": "",
+   "kaynakUrl": "https://www.instagram.com/guzelbahcede_yasiyorum/",
+   "organizator": "Güzelbahçe Halk Oyunları Topluluğu (GÜZHOT), Güzelbahçe Kültür Sanat ve Musiki Derneği",
+   "mekanId": null,
+   "mekanMetni": "Küçükkaya Köy Meydanı, Güzelbahçe",
+   "acikKapali": "Açık",
+   "kaynak": "Instagram (guzelbahcede_yasiyorum) – kullanıcı bildirimi",
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
