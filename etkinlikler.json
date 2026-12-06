@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T13:16+03:00",
+ "guncelleme": "2026-12-06T19:11+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -813,29 +813,6 @@
    "yasMin": 2,
    "yasMax": null,
    "altKategori": ""
-  },
-  {
-   "id": "izbb-596d0fea-6bab-44b4-f89c-08de33e55467",
-   "ad": "Don Kişot",
-   "aciklama": "Cervantes'in Don Kişot'undan hareketle, çağdaş bir masal...\n\nYaş Sınırlaması: 8A ( Aileler ile birilikte izlemeye uygundur)\n\nDON KİŞOT: ÇAĞDAŞ BİR MASAL\nEser: Miguel de Cervantes\nCervantes’in Don Kişot’undan Hareketle;\nUyarlayan ve Yöneten: Ahmet Ayaz Yılmaz\nDramaturg: Halil Ünsal\nDekor Tasarımı: Anıl Işık\nKostüm Tasarımı: Deniz Bilgili\nIşık Tasarımı: Can Tangal\nKoreograf: Serenay Oğuz\nMüzik / Beste: Yavuz Cingöz\nŞarkı Sözleri: Ahmet Ayaz Yılmaz\nYardımcı Yönetmen / Korropetitör: Mehmet Onur Atbaş\nYönetmen Yardımcısı: İbrahim Alp Okur\n\nOyuncular:\nDon Kişot: Cengiz Eşiyok\nPrenses Dulsina / Çocuk / Zıpzıp: Başak Akbay Barmanbek\nSanço / Çiftçi: Yiğit Aksütlü\nMikomona Prensesi Dorota / Yeğen: Dine Altıok\nÖğretmen / Büyücü Merlin: Mehmet Onur Atbaş\nBerber / Beyaz Şövalye / Mavi Büyücü: Ercan Erdil\nBaterist: Ahmet Duman\n\nSahne Amiri: İbrahim Alp Okur\nKondüvit: Emrah Oğuz\nIşık Kumanda: Can Tangal\nSahne Işıkçısı: Semih Pamukçu\nSahne Makinisti: Hakan Dağlı\nSahne Aksesuarcısı: Salih Süt, Evren Til \nSahne Terzisi: Türkan Ezgi Ercan, Anna Evcimen\nFotoğraf-Video: Aslıhan Güçlü- Serhan Çiner\nAfiş Tasarım: Doğa Temel\nBasın-Yayın Halkla İlişkiler: Utkucan Akkaş, Mert Ersel Şahin",
-   "kategori": "Kültür-Sanat",
-   "tur": "Tiyatro",
-   "baslangic": "2026-12-06T15:00+03:00",
-   "bitis": "2026-12-06T16:00+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/25-12-05/804b89fc-c4c4-4bb9-9bdd-dc9887379b17-42dhrg32.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Şehir Tiyatroları Şube Müdürlüğü",
-   "mekanId": null,
-   "mekanMetni": "",
-   "acikKapali": null,
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": "Tiyatro"
   },
   {
    "id": "ara-ari-viz-viz-20261206",

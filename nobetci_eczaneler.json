@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T13:17:11+03:00",
+ "guncelleme": "2026-12-06T19:12:43+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -483,15 +483,6 @@
    "not": ""
   },
   {
-   "ad": "Mordogan Ege Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mh. Fatih Cd. No:10",
-   "telefon": "02327375520",
-   "enlem": 38.517947,
-   "boylam": 26.625422,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Bayram Eczanesi",
    "ilce": "Narlıdere",
    "adres": "Çamtepe Mah. Mithatpaşa Cad. No:241/a",
@@ -598,15 +589,6 @@
    "enlem": 38.406814,
    "boylam": 27.119418,
    "not": ""
-  },
-  {
-   "ad": "Ürkmez Eczanesi",
-   "ilce": "Ürkmez",
-   "adres": "Bengiler Mah.ürkmez Cad. No:101/a Ürkmez",
-   "telefon": "02327421704",
-   "enlem": 38.078297,
-   "boylam": 26.95589,
-   "not": "SAAT 19:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Sanat Eczanesi",
