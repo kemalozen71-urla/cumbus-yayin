@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T19:51+03:00",
+ "guncelleme": "2026-12-06T05:06+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -212,13 +212,12 @@
    "adres": "Kızılay Mah., Bornova Gençlik ve Spor Parkı içi, 35030 Bornova",
    "telefon": "",
    "ulasim": "Bornova merkezden Evka-3 yönü dolmuşlar; Gençlik ve Spor Parkı girişinde inin.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bornova%20A%C5%9F%C4%B1k%20Veysel%20Rekreasyon%20Alan%C4%B1%20Amfi%20Tiyatrosu%2C%20K%C4%B1z%C4%B1lay%20Mah.%2C%20Bornova%20Gen%C3%A7lik%20ve%20Spor%20Park%C4%B1%20i%C3%A7i%2C%2035030%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.468267,27.208369",
    "appleMaps": "https://maps.apple.com/?q=Bornova%20A%C5%9F%C4%B1k%20Veysel%20Rekreasyon%20Alan%C4%B1%20Amfi%20Tiyatrosu&address=K%C4%B1z%C4%B1lay%20Mah.%2C%20Bornova%20Gen%C3%A7lik%20ve%20Spor%20Park%C4%B1%20i%C3%A7i%2C%2035030%20Bornova%2C%20%C4%B0zmir",
    "web": "Bilet platformları",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.468267,
+   "boylam": 27.208369,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0013",
@@ -453,11 +452,11 @@
    "adres": "İnönü Cad. 2/1, Bayramyeri, Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Selahattin%20Ak%C3%A7i%C3%A7ek%20K%C3%BClt%C3%BCr%20Merkezi%2C%20%C4%B0n%C3%B6n%C3%BC%20Cad.%202%2F1%2C%20Bayramyeri%2C%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.410917,27.127917",
    "appleMaps": "https://maps.apple.com/?q=Selahattin%20Ak%C3%A7i%C3%A7ek%20K%C3%BClt%C3%BCr%20Merkezi&address=%C4%B0n%C3%B6n%C3%BC%20Cad.%202%2F1%2C%20Bayramyeri%2C%20Konak%2C%20%C4%B0zmir",
    "web": "konak.bel.tr (ilçe belediyesi)",
-   "enlem": 38.410837,
-   "boylam": 27.127938,
+   "enlem": 38.410917,
+   "boylam": 27.127917,
    "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
@@ -648,20 +647,21 @@
   {
    "id": "IZM-0036",
    "ad": "Sahne Tozu Tiyatrosu Haldun Dormen Sahnesi",
-   "ilce": "",
+   "ilce": "Konak",
    "semt": "",
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Özel tiyatro",
-   "adres": "",
+   "adres": "Mithatpaşa Cad. No:9, SSK Blokları E-1 Blok (Konak YKM), Konak",
    "telefon": "",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sahne%20Tozu%20Tiyatrosu%20Haldun%20Dormen%20Sahnesi%2C%20%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Sahne%20Tozu%20Tiyatrosu%20Haldun%20Dormen%20Sahnesi&address=%2C%20%C4%B0zmir",
    "web": "Bilet platformları",
-   "enlem": null,
-   "boylam": null,
-   "durum": "Açık (web teyitli)"
+   "enlem": 38.418,
+   "boylam": 27.129,
+   "durum": "Açık (web teyitli)",
+   "konumYaklasik": true
   },
   {
    "id": "IZM-0037",
@@ -2341,13 +2341,12 @@
    "adres": "Alsancak 1482 Sk. No:18, 35220 Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Volume%20Alsancak%2C%20Alsancak%201482%20Sk.%20No%3A18%2C%2035220%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.437599,27.142999",
    "appleMaps": "https://maps.apple.com/?q=Volume%20Alsancak&address=Alsancak%201482%20Sk.%20No%3A18%2C%2035220%20Konak%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.437599,
+   "boylam": 27.142999,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0128",
@@ -2378,13 +2377,12 @@
    "adres": "Kazımdirik Mah. Üniversite Cd. No:92 (metro durağı), 35100 Bornova",
    "telefon": "",
    "ulasim": "Metro durağının yanında.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hangout%20PSM%2C%20Kaz%C4%B1mdirik%20Mah.%20%C3%9Cniversite%20Cd.%20No%3A92%20%28metro%20dura%C4%9F%C4%B1%29%2C%2035100%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.450338,27.193226",
    "appleMaps": "https://maps.apple.com/?q=Hangout%20PSM&address=Kaz%C4%B1mdirik%20Mah.%20%C3%9Cniversite%20Cd.%20No%3A92%20%28metro%20dura%C4%9F%C4%B1%29%2C%2035100%20Bornova%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.450338,
+   "boylam": 27.193226,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0130",
@@ -2434,13 +2432,12 @@
    "adres": "Fevzi Çakmak Cad. No:25B, 35040 Bornova",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Holly%20Stone%20%C4%B0zmir%2C%20Fevzi%20%C3%87akmak%20Cad.%20No%3A25B%2C%2035040%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.463639,27.218193",
    "appleMaps": "https://maps.apple.com/?q=Holly%20Stone%20%C4%B0zmir&address=Fevzi%20%C3%87akmak%20Cad.%20No%3A25B%2C%2035040%20Bornova%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.463639,
+   "boylam": 27.218193,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0133",
