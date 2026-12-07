@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T19:50+03:00",
+ "guncelleme": "2026-12-07T05:07+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -125,8 +125,8 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Elhamra%20Sahnesi%2C%20Konak%20Mah.%20Milli%20K%C3%BCt%C3%BCphane%20Cd.%20No%3A37%2C%2035250%20Konak%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Elhamra%20Sahnesi&address=Konak%20Mah.%20Milli%20K%C3%BCt%C3%BCphane%20Cd.%20No%3A37%2C%2035250%20Konak%2C%20%C4%B0zmir",
    "web": "Devlet Opera ve Balesi sitesi",
-   "enlem": 38.416592,
-   "boylam": 27.129324,
+   "enlem": 38.416607,
+   "boylam": 27.129319,
    "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
@@ -252,10 +252,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Institut%20fran%C3%A7ais%20%C4%B0zmir%20%28Frans%C4%B1z%20K%C3%BClt%C3%BCr%20Merkezi%29%2C%20Konak%20%28Alsancak%29%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Institut%20fran%C3%A7ais%20%C4%B0zmir%20%28Frans%C4%B1z%20K%C3%BClt%C3%BCr%20Merkezi%29&address=Konak%20%28Alsancak%29%2C%20%C4%B0zmir",
    "web": "ifturquie.org",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.4316,
+   "boylam": 27.1373,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0015",
@@ -915,8 +914,8 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kar%C5%9F%C4%B1yaka%20Vapur%20%C4%B0skelesi%2C%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Kar%C5%9F%C4%B1yaka%20Vapur%20%C4%B0skelesi&address=Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.454924,
-   "boylam": 27.120462,
+   "enlem": 38.455,
+   "boylam": 27.1203,
    "durum": "Açık alan (sürekli)"
   },
   {
@@ -1211,8 +1210,8 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fuar%20%C4%B0zmir%2C%20Zafer%20Mah.%20840%20Sk.%20Fuar%20Alan%C4%B1%20No%3A2%2C%20Gaziemir%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Fuar%20%C4%B0zmir&address=Zafer%20Mah.%20840%20Sk.%20Fuar%20Alan%C4%B1%20No%3A2%2C%20Gaziemir%2C%20%C4%B0zmir",
    "web": "izfas.com.tr",
-   "enlem": 38.347218,
-   "boylam": 27.119658,
+   "enlem": 38.348292,
+   "boylam": 27.122338,
    "durum": "Kontrol edilmeli"
   },
   {
