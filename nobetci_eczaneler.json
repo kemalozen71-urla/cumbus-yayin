@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T13:44:06+03:00",
+ "guncelleme": "2026-12-07T19:31:13+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Fesleğen Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Ataşehir Mah. 8211/8 Sok. No:21/b",
-   "telefon": "02325032034",
-   "enlem": 38.489098,
-   "boylam": 27.053481,
-   "not": ""
-  },
-  {
    "ad": "Roza Eczanesi",
    "ilce": "Çiğli",
    "adres": "Yenimahalle Mah.murat Karayalçın Bulvarı No:6/e",
    "telefon": "02323636313",
    "enlem": 38.495836,
    "boylam": 27.050079,
+   "not": ""
+  },
+  {
+   "ad": "Fesleğen Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Ataşehir Mah. 8211/8 Sok. No:21/b",
+   "telefon": "02325032034",
+   "enlem": 38.489098,
+   "boylam": 27.053481,
    "not": ""
   },
   {
@@ -366,15 +366,6 @@
    "not": ""
   },
   {
-   "ad": "Yenı Karaburun Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "Merkez Mah.no:1 Karaburun",
-   "telefon": "02327312403",
-   "enlem": 38.636037,
-   "boylam": 26.510373,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Ali Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "1713 Sokak No:56 Karsıyaka/ızmır",
@@ -472,15 +463,6 @@
    "enlem": 38.397519,
    "boylam": 27.071552,
    "not": ""
-  },
-  {
-   "ad": "Yarımada Ilgın Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mah. 194 Sok. No:29/1",
-   "telefon": "02327378383",
-   "enlem": 38.511472,
-   "boylam": 26.61709,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Şehitlik Eczanesi",

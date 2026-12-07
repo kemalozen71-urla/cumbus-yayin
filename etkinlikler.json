@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T13:43+03:00",
+ "guncelleme": "2026-12-07T19:30+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -5856,6 +5856,29 @@
    "acikKapali": "Kapalı",
    "kaynak": "Biletinial",
    "yasMin": 3,
+   "yasMax": null,
+   "altKategori": ""
+  },
+  {
+   "id": "izbb-b1029612-b9f5-48eb-86e8-0288fc62934b",
+   "ad": "İzmir Oda Orkestrası Yeni Yıl Konseri",
+   "aciklama": "26 Aralık akşamı, uluslararası sanatçılar Max Pollak ve Tolga Salman’ı sahnemizde ağırlayacak olmaktan büyük mutluluk duyuyoruz.\n\nMax Pollak, beden perküsyonu performansıyla ritimleri beden hareketleri ve dansla buluşturacak. Tolga Salman ise bandoneonuyla gecenin tangolarına eşlik edecek.\nBaşkemancımız Deniz Toygür yönetimindeki orkestramız, Piazzolla tangolarının yanı sıra Grieg, Mozart ve Boccherini’nin eserlerinden seçmeler seslendirecek.\n\nBiletler, kultursanat.izmir.bel.tr adresinden ve AASSM, İsmet İnönü Sanat Merkezi ile Konak Vapur İskelesi gişelerinden mesai saatleri içinde satın alınabilir.",
+   "kategori": "Konser",
+   "tur": "Konser, Genel",
+   "baslangic": "2026-12-26T20:00+03:00",
+   "bitis": "2026-12-26T22:00+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "6 yaş ve üzeri",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-06/781dc560-5ce2-44e9-8163-403a768de60f-pj0audhe.jpeg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
+   "mekanId": "IZM-0003",
+   "mekanMetni": "",
+   "acikKapali": "Kapalı",
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": 6,
    "yasMax": null,
    "altKategori": ""
   },
