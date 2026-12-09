@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T20:12+03:00",
+ "guncelleme": "2026-12-09T07:57+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -526,30 +526,6 @@
    "altKategori": "Sergi"
   },
   {
-   "id": "ara-samanyolunu-bilir-misiniz-20261207-istinye",
-   "ad": "Samanyolu'nu Bilir misiniz?",
-   "aciklama": "Savaşın gölgesinde iki özgür ruhun kendi yıldızlarına yaptığı zamansız yolculuğu anlatan komedi.",
-   "kategori": "Kültür-Sanat",
-   "tur": "Tiyatro",
-   "baslangic": "2026-12-07T20:30+03:00",
-   "bitis": null,
-   "ucretsiz": false,
-   "ucret": "1.300 TL'den",
-   "yasSiniri": "7+",
-   "gorsel": null,
-   "biletUrl": "https://biletinial.com/tr-tr/tiyatro/samanyolunu-bilir-misiniz-davran-tytr",
-   "biletDurumu": "",
-   "kaynakUrl": "https://biletinial.com/tr-tr/tiyatro/samanyolunu-bilir-misiniz-davran-tytr",
-   "organizator": "",
-   "mekanId": "IZM-0125",
-   "mekanMetni": "",
-   "acikKapali": "Kapalı",
-   "kaynak": "Biletinial",
-   "yasMin": 7,
-   "yasMax": null,
-   "altKategori": "Tiyatro"
-  },
-  {
    "id": "ara-dt-mutfak-20261208-1300",
    "ad": "DT Mutfak – Atölyeden Sahneye (İzmir Devlet Tiyatrosu)",
    "aciklama": "Seyirciler önce oyuncuların canlı provasını izliyor, ardından kostüm, dekor, ayakkabı ve marangoz atölyelerini gezerek bir oyunun sahneye nasıl hazırlandığını görüyor. Yaklaşık 60 dakika.",
@@ -596,29 +572,6 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Sergi"
-  },
-  {
-   "id": "izbb-e1c9c911-393e-4e88-91fd-676c39b7086f",
-   "ad": "İzmir Yeni Yıl Festivali",
-   "aciklama": "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! \n\nYeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. \nBu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!",
-   "kategori": "Konser",
-   "tur": "Konser, Genel",
-   "baslangic": "2026-12-08T17:30+03:00",
-   "bitis": "2026-12-08T20:30+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-08/1c205dc7-5830-47f2-bebe-d6f620572137-anvsni5f.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
-   "mekanId": "IZM-0041",
-   "mekanMetni": "",
-   "acikKapali": "Duruma göre",
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": ""
   },
   {
    "id": "ara-if-patrice-thibaud-20261208",
