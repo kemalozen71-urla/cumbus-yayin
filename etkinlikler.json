@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T10:19+03:00",
+ "guncelleme": "2026-12-10T14:02+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -4325,6 +4325,29 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
+  },
+  {
+   "id": "izbb-1b83070d-a5c0-44dd-8628-6e3e59c53f9b",
+   "ad": "‘UNALIGNED’ Karma Sergi",
+   "aciklama": "“UNALIGNED” sergisi, altı sanatçının farklı düşünce biçimlerini, kişisel deneyimlerini ve sanatsal ifade dillerini bir araya getirmektedir. Ortak bir estetik ya da anlatı oluşturmak yerine, birbirinden farklı sanatsal yaklaşımların aynı mekânda yan yana var olma imkânını araştıran sergi; teknolojik gerçeklik algısından sürrealist imgelere, illüstrasyondan soyut dışavuruma ve doğanın biçimsel zenginliğine uzanan geniş bir üretim çeşitliliği sunmaktadır. \nSanatın tek bir biçime veya tanıma indirgenemeyeceği düşüncesinden hareket eden “UNALIGNED”, izleyiciyi alışılmış sınıflandırmaların ötesine bakmaya davet etmektedir. Farklılıkların bir arada var olabilme gücünü ön plana çıkaran sergi, sanatın çoğul yapısını ve özgür ifade olanaklarını görünür kılan bir buluşma niteliği taşımaktadır.",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sergi",
+   "baslangic": "2026-12-18T16:00+03:00",
+   "bitis": "2026-12-31T17:00+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-10/ec7a1506-f101-4fd1-b446-f760595bed7b-zjeho5of.jpeg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
+   "mekanId": null,
+   "mekanMetni": "",
+   "acikKapali": null,
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": "Sergi"
   },
   {
    "id": "izbb-3fd167bc-f703-4f07-9705-5c7f44d749c9",
