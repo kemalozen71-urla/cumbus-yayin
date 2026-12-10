@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T20:30+03:00",
+ "guncelleme": "2026-12-10T05:11+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -2025,13 +2025,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Arkas%20Sanat%20G%C3%B6ztepe%20%28Ay%C5%9Fe%E2%80%93Seniha%20Mayda%20K%C3%B6%C5%9Fk%C3%BC%29%2C%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Arkas%20Sanat%20G%C3%B6ztepe%20%28Ay%C5%9Fe%E2%80%93Seniha%20Mayda%20K%C3%B6%C5%9Fk%C3%BC%29&address=Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.404099,27.09927",
+   "appleMaps": "https://maps.apple.com/?ll=38.404099,27.09927&q=Arkas%20Sanat%20G%C3%B6ztepe%20%28Ay%C5%9Fe%E2%80%93Seniha%20Mayda%20K%C3%B6%C5%9Fk%C3%BC%29",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.404099,
+   "boylam": 27.09927,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0111",
