@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T20:36+03:00",
+ "guncelleme": "2026-12-11T05:06+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -85,13 +85,12 @@
    "adres": "Kültürpark, Mimar Sinan Mah. Şair Eşref Blv. No:50, Konak",
    "telefon": "",
    "ulasim": "Metro M1: Basmane; Kültürpark kapılarından yürüyerek. Kahramanlar Kapısı altında katlı otopark var.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C3%BClt%C3%BCrpark%20Gen%C3%A7lik%20Tiyatrosu%2C%20K%C3%BClt%C3%BCrpark%2C%20Mimar%20Sinan%20Mah.%20%C5%9Eair%20E%C5%9Fref%20Blv.%20No%3A50%2C%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=K%C3%BClt%C3%BCrpark%20Gen%C3%A7lik%20Tiyatrosu&address=K%C3%BClt%C3%BCrpark%2C%20Mimar%20Sinan%20Mah.%20%C5%9Eair%20E%C5%9Fref%20Blv.%20No%3A50%2C%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.429235,27.148886",
+   "appleMaps": "https://maps.apple.com/?ll=38.429235,27.148886&q=K%C3%BClt%C3%BCrpark%20Gen%C3%A7lik%20Tiyatrosu",
    "web": "kulturparkizmir.org / kultursanat.izmir.bel.tr",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Aktif (CSV'de son 18 ayda etkinlik)",
-   "konumYaklasik": true
+   "enlem": 38.429235,
+   "boylam": 27.148886,
+   "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
    "id": "IZM-0006",
@@ -340,13 +339,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=DE%C3%9C%20Sabanc%C4%B1%20K%C3%BClt%C3%BCr%20Saray%C4%B1%2C%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=DE%C3%9C%20Sabanc%C4%B1%20K%C3%BClt%C3%BCr%20Saray%C4%B1&address=Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.414519,27.123072",
+   "appleMaps": "https://maps.apple.com/?ll=38.414519,27.123072&q=DE%C3%9C%20Sabanc%C4%B1%20K%C3%BClt%C3%BCr%20Saray%C4%B1",
    "web": "deu.edu.tr / bilet platformları",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Aktif (CSV'de son 18 ayda etkinlik)",
-   "konumYaklasik": true
+   "enlem": 38.414519,
+   "boylam": 27.123072,
+   "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
    "id": "IZM-0020",
@@ -2043,13 +2041,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lucien%20Arkas%20Sanat%20Merkezi%2C%20Bayrakl%C4%B1%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Lucien%20Arkas%20Sanat%20Merkezi&address=Bayrakl%C4%B1%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.448028,27.179389",
+   "appleMaps": "https://maps.apple.com/?ll=38.448028,27.179389&q=Lucien%20Arkas%20Sanat%20Merkezi",
    "web": "",
-   "enlem": 38.462,
-   "boylam": 27.165,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.448028,
+   "boylam": 27.179389,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0112",
@@ -2098,13 +2095,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Arkas%20Deniz%20Tarihi%20Merkezi%2C%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Arkas%20Deniz%20Tarihi%20Merkezi&address=Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.463504,27.220032",
+   "appleMaps": "https://maps.apple.com/?ll=38.463504,27.220032&q=Arkas%20Deniz%20Tarihi%20Merkezi",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.463504,
+   "boylam": 27.220032,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0115",
@@ -3131,13 +3127,12 @@
    "adres": "Kültür Mah. Talatpaşa Blv. No:22, 35220 Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bayku%C5%9F%20%C3%87ocuk%20Tiyatrosu%2C%20K%C3%BClt%C3%BCr%20Mah.%20Talatpa%C5%9Fa%20Blv.%20No%3A22%2C%2035220%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Bayku%C5%9F%20%C3%87ocuk%20Tiyatrosu&address=K%C3%BClt%C3%BCr%20Mah.%20Talatpa%C5%9Fa%20Blv.%20No%3A22%2C%2035220%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.433928,27.141423",
+   "appleMaps": "https://maps.apple.com/?ll=38.433928,27.141423&q=Bayku%C5%9F%20%C3%87ocuk%20Tiyatrosu",
    "web": "https://www.baykuscocuktiyatrosu.com",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Aktif (28 Kasım 2026 oyunları satışta)",
-   "konumYaklasik": true
+   "enlem": 38.433928,
+   "boylam": 27.141423,
+   "durum": "Aktif (28 Kasım 2026 oyunları satışta)"
   },
   {
    "id": "IZM-0171",
@@ -3277,13 +3272,12 @@
    "adres": "Yenikent, 75. Yıl Cumhuriyet Cd. 94 A, 35430 Urla",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urla%20Hakan%20%C3%87eken%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Yenikent%2C%2075.%20Y%C4%B1l%20Cumhuriyet%20Cd.%2094%20A%2C%2035430%20Urla%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Urla%20Hakan%20%C3%87eken%20K%C3%BClt%C3%BCr%20Merkezi&address=Yenikent%2C%2075.%20Y%C4%B1l%20Cumhuriyet%20Cd.%2094%20A%2C%2035430%20Urla%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.329508,26.766651",
+   "appleMaps": "https://maps.apple.com/?ll=38.329508,26.766651&q=Urla%20Hakan%20%C3%87eken%20K%C3%BClt%C3%BCr%20Merkezi",
    "web": "",
-   "enlem": 38.32,
-   "boylam": 26.765,
-   "durum": "Aktif (Kasım–Aralık 2026 etkinlik)",
-   "konumYaklasik": true
+   "enlem": 38.329508,
+   "boylam": 26.766651,
+   "durum": "Aktif (Kasım–Aralık 2026 etkinlik)"
   },
   {
    "id": "IZM-0179",
@@ -3557,6 +3551,25 @@
    "enlem": 38.468152,
    "boylam": 27.086695,
    "durum": ""
+  },
+  {
+   "id": "IZM-0194",
+   "ad": "Pier Sahne",
+   "ilce": "Konak",
+   "semt": "Kemeraltı",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Tiyatro sahnesi",
+   "adres": "Konak Mah. 861. Sk. No:28, 35250 Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "",
+   "appleMaps": "",
+   "web": "https://www.bubilet.com.tr/mekan/pier-sahne",
+   "enlem": 38.418,
+   "boylam": 27.129,
+   "durum": "",
+   "konumYaklasik": true
   }
  ]
 }
