@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T14:01+03:00",
+ "guncelleme": "2026-12-11T16:13+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -241,6 +241,8 @@
    "mekanMetni": "Yeşilova Höyüğü Ziyaretçi Merkezi, Bornova",
    "acikKapali": "Kapalı",
    "kaynak": "İz Gazete (Bornova Belediyesi basın bülteni)",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Sergi"
@@ -618,6 +620,8 @@
    "mekanMetni": "Çağan Irmak Kültür Merkezi, Hıdırlık, Seferihisar",
    "acikKapali": "Kapalı",
    "kaynak": "Bayrak Haber; Zirvede Haber",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Sergi"
@@ -689,6 +693,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 0,
    "yasMax": null,
    "altKategori": ""
@@ -1286,6 +1292,8 @@
    "mekanMetni": "Bornova Büyükpark, Bornova",
    "acikKapali": "Açık",
    "kaynak": "Gazetem İzmir / Bornova Bizim Gazete (İZBAŞ duyurusu)",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 0,
    "yasMax": null,
    "altKategori": ""
@@ -1358,6 +1366,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -2413,6 +2423,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -2653,6 +2665,8 @@
    "mekanMetni": "Mavibahçe AVM, Mavişehir (Karşıyaka)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet / izmirmag",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 2,
    "yasMax": 11,
    "altKategori": ""
@@ -3634,6 +3648,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -3897,6 +3913,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4183,6 +4201,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4231,6 +4251,8 @@
    "mekanMetni": "Optimum İzmir AVM, Optimum Bahçe, Gaziemir",
    "acikKapali": "Açık",
    "kaynak": "izmiroptimum.com",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4541,6 +4563,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4613,6 +4637,8 @@
    "mekanMetni": "Mavişehir Taypark, Karşıyaka",
    "acikKapali": "Açık",
    "kaynak": "Yeni Bakış Gazetesi",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 0,
    "yasMax": null,
    "altKategori": ""
@@ -4637,6 +4663,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4757,6 +4785,8 @@
    "mekanMetni": "Bergama Spor Salonu, Bergama",
    "acikKapali": "Kapalı",
    "kaynak": "TVF Fikstür",
+   "enlem": 39.100196,
+   "boylam": 27.151787,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4781,6 +4811,8 @@
    "mekanMetni": "Mavibahçe AVM, Mavişehir (Karşıyaka)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet / izmirmag",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 3,
    "yasMax": 14,
    "altKategori": ""
@@ -4901,6 +4933,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -5045,6 +5079,8 @@
    "mekanMetni": "Vali Hüseyin Öğütcen Spor Salonu, İzmir",
    "acikKapali": "Kapalı",
    "kaynak": "TVF Fikstür",
+   "enlem": 38.477608,
+   "boylam": 27.211168,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -5381,6 +5417,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -5477,6 +5515,8 @@
    "mekanMetni": "Cafe Beau Jardin, Güzelbahçe",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -5525,6 +5565,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -6029,6 +6071,8 @@
    "mekanMetni": "Gaziemir Spor Salonu, Gaziemir",
    "acikKapali": "Kapalı",
    "kaynak": "TVF Fikstür",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -6173,6 +6217,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -6841,6 +6887,8 @@
    "mekanMetni": "Perla Sahne, İzmir (ilçe doğrulanmadı)",
    "acikKapali": "Kapalı",
    "kaynak": "Biletinial",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 16,
    "yasMax": null,
    "altKategori": "Stand-up"
@@ -7273,6 +7321,8 @@
    "mekanMetni": "Bergama Arastası (tarihi çarşı), Bergama",
    "acikKapali": "Açık",
    "kaynak": "Yeniçağ Gazetesi",
+   "enlem": 39.115901,
+   "boylam": 27.178173,
    "yasMin": 0,
    "yasMax": null,
    "altKategori": ""
@@ -7943,6 +7993,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -8231,6 +8283,8 @@
    "mekanMetni": "Mavibahçe AVM, Mavişehir (Karşıyaka)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet / izmirmag",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 3,
    "yasMax": 11,
    "altKategori": ""
@@ -8327,6 +8381,8 @@
    "mekanMetni": "Bi Masa Urla Gastronomi Çiftliği, Kuşçular (Urla)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "enlem": 38.29649601,
+   "boylam": 26.73951531,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -8901,6 +8957,8 @@
    "mekanMetni": "Balçova Termal Otel, Balçova",
    "acikKapali": "Kapalı",
    "kaynak": "Biletinial",
+   "enlem": null,
+   "boylam": null,
    "yasMin": 18,
    "yasMax": null,
    "altKategori": ""
@@ -8973,6 +9031,8 @@
    "mekanMetni": "Vali Hüseyin Öğütcen Spor Salonu, İzmir",
    "acikKapali": "Kapalı",
    "kaynak": "TVF Fikstür",
+   "enlem": 38.477608,
+   "boylam": 27.211168,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -9117,6 +9177,8 @@
    "mekanMetni": "Bergama Spor Salonu, Bergama",
    "acikKapali": "Kapalı",
    "kaynak": "TVF Fikstür",
+   "enlem": 39.100196,
+   "boylam": 27.151787,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -9213,6 +9275,8 @@
    "mekanMetni": "Gaziemir Spor Salonu, Gaziemir",
    "acikKapali": "Kapalı",
    "kaynak": "TVF Fikstür",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -9789,6 +9853,8 @@
    "mekanMetni": "Selçuk İstasyon Meydanı ve Pamucak Deve Güreşi Alanı, Selçuk",
    "acikKapali": "Açık",
    "kaynak": "İzBB resmi ihale ilanı (Yeni Bakış resmi ilan) + Yeni Asır",
+   "enlem": null,
+   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
