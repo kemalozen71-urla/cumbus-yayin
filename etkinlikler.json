@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T16:14+03:00",
+ "guncelleme": "2026-12-11T16:19+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -693,8 +693,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": 0,
    "yasMax": null,
    "altKategori": ""
@@ -2665,8 +2665,8 @@
    "mekanMetni": "Mavibahçe AVM, Mavişehir (Karşıyaka)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet / izmirmag",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47387359,
+   "boylam": 27.07435839,
    "yasMin": 2,
    "yasMax": 11,
    "altKategori": ""
@@ -3648,8 +3648,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -3913,8 +3913,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4201,8 +4201,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4563,8 +4563,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -4811,8 +4811,8 @@
    "mekanMetni": "Mavibahçe AVM, Mavişehir (Karşıyaka)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet / izmirmag",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47387359,
+   "boylam": 27.07435839,
    "yasMin": 3,
    "yasMax": 14,
    "altKategori": ""
@@ -5417,8 +5417,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -5515,8 +5515,8 @@
    "mekanMetni": "Cafe Beau Jardin, Güzelbahçe",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.37430417,
+   "boylam": 26.88566334,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -6217,8 +6217,8 @@
    "mekanMetni": "Hilltown Karşıyaka AVM Etkinlik Alanı, Karşıyaka",
    "acikKapali": null,
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47970799,
+   "boylam": 27.07486102,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
@@ -8283,8 +8283,8 @@
    "mekanMetni": "Mavibahçe AVM, Mavişehir (Karşıyaka)",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet / izmirmag",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.47387359,
+   "boylam": 27.07435839,
    "yasMin": 3,
    "yasMax": 11,
    "altKategori": ""
