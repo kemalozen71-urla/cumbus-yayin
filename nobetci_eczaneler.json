@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T11:21:02+03:00",
+ "guncelleme": "2026-12-11T14:01:56+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Safir Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Küçükçiğli Mah. 8780/34 Sok. No:71",
-   "telefon": "02323280101",
-   "enlem": 38.498193,
-   "boylam": 27.048011,
-   "not": ""
-  },
-  {
    "ad": "Mavi Eczanesi",
    "ilce": "Çiğli",
    "adres": "Ataşehir Mah. 8211/9 Sok. No:11/1b",
    "telefon": "05423622498",
    "enlem": 38.486116,
    "boylam": 27.055723,
+   "not": ""
+  },
+  {
+   "ad": "Safir Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Küçükçiğli Mah. 8780/34 Sok. No:71",
+   "telefon": "02323280101",
+   "enlem": 38.498193,
+   "boylam": 27.048011,
    "not": ""
   },
   {
