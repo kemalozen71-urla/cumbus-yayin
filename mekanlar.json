@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11T20:30+03:00",
+ "guncelleme": "2026-12-12T05:12+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -2168,11 +2168,11 @@
    "adres": "Yeşiltepe Mah. Mithatpaşa Cd. No:92, 35260 Konak",
    "telefon": "",
    "ulasim": "Konak Metro İstasyonu yaklaşık 50 m, Konak Vapur İskelesi yaklaşık 200 m.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ege%20%C3%9Cniversitesi%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi%20%28Yunus%20Emre%20Salonu%29%2C%20Mithatpa%C5%9Fa%20Cad.%2C%20Konak%20%28tam%20adres%20do%C4%9Frulanmal%C4%B1%29%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Ege%20%C3%9Cniversitesi%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi%20%28Yunus%20Emre%20Salonu%29&address=Mithatpa%C5%9Fa%20Cad.%2C%20Konak%20%28tam%20adres%20do%C4%9Frulanmal%C4%B1%29%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.415269,27.126158",
+   "appleMaps": "https://maps.apple.com/?ll=38.415269,27.126158&q=Ege%20%C3%9Cniversitesi%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi%20%28Yunus%20Emre%20Salonu%29",
    "web": "",
-   "enlem": 38.415584,
-   "boylam": 27.12596,
+   "enlem": 38.415269,
+   "boylam": 27.126158,
    "durum": "Kontrol edilmeli"
   },
   {
@@ -2262,13 +2262,12 @@
    "adres": "Alsancak İşçimenler Hanı, Kıbrıs Şehitleri Cad. No:146 Kat:1 D:4, Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tiyatrolog%20Akademi%2C%20Alsancak%20%C4%B0%C5%9F%C3%A7imenler%20Han%C4%B1%2C%20K%C4%B1br%C4%B1s%20%C5%9Eehitleri%20Cad.%20No%3A146%20Kat%3A1%20D%3A4%2C%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Tiyatrolog%20Akademi&address=Alsancak%20%C4%B0%C5%9F%C3%A7imenler%20Han%C4%B1%2C%20K%C4%B1br%C4%B1s%20%C5%9Eehitleri%20Cad.%20No%3A146%20Kat%3A1%20D%3A4%2C%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.441154,27.144211",
+   "appleMaps": "https://maps.apple.com/?ll=38.441154,27.144211&q=Tiyatrolog%20Akademi",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.441154,
+   "boylam": 27.144211,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0124",
@@ -2444,11 +2443,11 @@
    "adres": "Kazımdirik, 35100 Bornova",
    "telefon": "",
    "ulasim": "Metro: Bornova istasyonu, kısa yürüme.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0zmir%20Performance%20Hall%2C%20Kaz%C4%B1mdirik%2C%2035100%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=%C4%B0zmir%20Performance%20Hall&address=Kaz%C4%B1mdirik%2C%2035100%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.451363,27.201181",
+   "appleMaps": "https://maps.apple.com/?ll=38.451363,27.201181&q=%C4%B0zmir%20Performance%20Hall",
    "web": "",
-   "enlem": 38.459499,
-   "boylam": 27.211116,
+   "enlem": 38.451363,
+   "boylam": 27.201181,
    "durum": "Kontrol edilmeli"
   },
   {
@@ -2462,11 +2461,11 @@
    "adres": "Alsancak, Muzaffer İzgü Sk. No:11, 35220 Konak",
    "telefon": "",
    "ulasim": "Tramvay: Alsancak durağı, yaklaşık 8 dk yürüme.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sardunya%20Alsancak%2C%20Alsancak%2C%20Muzaffer%20%C4%B0zg%C3%BC%20Sk.%20No%3A11%2C%2035220%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Sardunya%20Alsancak&address=Alsancak%2C%20Muzaffer%20%C4%B0zg%C3%BC%20Sk.%20No%3A11%2C%2035220%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.437728,27.142800",
+   "appleMaps": "https://maps.apple.com/?ll=38.437728,27.142800&q=Sardunya%20Alsancak",
    "web": "",
-   "enlem": 38.437252,
-   "boylam": 27.142877,
+   "enlem": 38.437728,
+   "boylam": 27.1428,
    "durum": "Kontrol edilmeli"
   },
   {
