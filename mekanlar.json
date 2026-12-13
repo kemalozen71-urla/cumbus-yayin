@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T20:09+03:00",
+ "guncelleme": "2026-12-13T05:08+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -597,11 +597,11 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tiyatro%20Peron%20%2F%20Peron%20Sanat%2C%20%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Tiyatro%20Peron%20%2F%20Peron%20Sanat&address=%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.438688,27.169505",
+   "appleMaps": "https://maps.apple.com/?ll=38.438688,27.169505&q=Peron%20Sanat",
    "web": "Bilet platformları",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.438688,
+   "boylam": 27.169505,
    "durum": "Açık (web teyitli)"
   },
   {
@@ -3562,13 +3562,12 @@
    "adres": "Konak Mah. 861. Sk. No:28, 35250 Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "",
-   "appleMaps": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.42124,27.132167",
+   "appleMaps": "https://maps.apple.com/?ll=38.42124,27.132167&q=Pier%20Sahne",
    "web": "https://www.bubilet.com.tr/mekan/pier-sahne",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "",
-   "konumYaklasik": true
+   "enlem": 38.42124,
+   "boylam": 27.132167,
+   "durum": ""
   }
  ]
 }

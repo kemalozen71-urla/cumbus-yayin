@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T20:10:04+03:00",
+ "guncelleme": "2026-12-13T05:09:40+03:00",
  "kaynak": "İzmir Büyükşehir ve ilçe belediyeleri",
  "uyari": "Bayram ve resmî tatillerde pazar günleri değişebilir.",
  "ilceler": [
@@ -2254,6 +2254,18 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Atatürk Cad., Tire",
+   "enlem": null,
+   "boylam": null
+  },
+  {
+   "id": "PZR-ODM-01",
+   "ad": "Ödemiş Cumartesi Pazarı",
+   "ilce": "Ödemiş",
+   "mahalle": "",
+   "gun": "Cumartesi",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Ödemiş ilçe merkezi",
    "enlem": null,
    "boylam": null
   }
