@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T13:50+03:00",
+ "guncelleme": "2026-12-13T19:29+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -11,29 +11,6 @@
   "Çocuk"
  ],
  "etkinlikler": [
-  {
-   "id": "izbb-bfa466ee-b955-499d-b749-ac2d279f68e4",
-   "ad": "İzmir Fotoğrafhanesi-Görsel Hafızanın İnşası (1840-1922)",
-   "aciklama": "İzmir’in görsel mirasını ilk kez bütüncül bir çerçevede ele alan “İzmir Fotoğrafhanesi-Görsel Hafızanın İnşası (1840-1922)” sergisi, hem kentin hem de İzmirli fotoğrafçıların fotoğraf tarihindeki özgün konumunu gözler önüne seriyor. Ahmet Piriştina Kent Arşivi ve Müzesi’nde ziyaretçilerin yoğun ilgisiyle devam eden sergi, İzmir’in fotoğrafçılık tarihine odaklanıyor. \n\n“İzmir Fotoğrafhanesi-Görsel Hafızanın İnşası (1840-1922)” sergisi, geçtiğimiz yıl Aralık ayında ziyaretçilerini ağırlamaya başladı. İzmir Büyükşehir Belediyesi Kültür, Sanat ve Sosyal İşler Dairesi Kent Arşivi ve Müzeler Şube Müdürlüğü tarafından hayata geçirilen serginin küratörlüğünü İzmir kent tarihi üzerine yürüttüğü araştırma ve koleksiyonlarıyla tanınan Aybala Yentürk üstlendi. Projenin Genel Koordinatörü ise İzmir tarihi üzerine uzun yıllardır çalışmalar yürüten ve bu alanda yayımlanmış kitapları bulunan Dr. Serhan Kemal Saygı.\n\nKoleksiyonlardan gün ışığına çıkanlar\n“İzmir Fotoğrafhanesi” sergisi, kentin görsel mirasını ilk kez bütüncül bir çerçevede ele alarak, hem kentin hem de İzmirli fotoğrafçıların fotoğraf tarihindeki özgün konumunu görünür kılıyor. Mert Rüstem, Nejat Yentürk, Ercüment Tahtakıran, Yavuz Çorapçıoğlu, Nazmi Şurgun ve Ömer Koç’un koleksiyonlarının yanı sıra Fabio Tito, Mark Giraud, Patrice Guiffray, Çevik Çullu ve Gökçen Adar’ın aile arşivlerinden ilk kez görülecek albüm ve fotoğraflar sergiye değer katıyor. APİKAM’ın kendi koleksiyonlarında yer alan ve bugüne kadar gün ışığına çıkmam",
-   "kategori": "Kültür-Sanat",
-   "tur": "Sergi",
-   "baslangic": "2025-12-11T10:00+03:00",
-   "bitis": "2026-12-13T17:00+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-09-04/5ed3bb4c-83fa-43df-a0d5-409c386f14fe-zln3jafe.png",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
-   "mekanId": "IZM-0006",
-   "mekanMetni": "",
-   "acikKapali": "Kapalı",
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": "Sergi"
-  },
   {
    "id": "izbb-6c42f24c-82ac-471c-835d-cc1f9af29c91",
    "ad": "İzmir Mutfak Müzesi Açılışa Doğru Sergisi",
