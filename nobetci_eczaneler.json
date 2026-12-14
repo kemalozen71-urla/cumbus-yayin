@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T10:39:28+03:00",
+ "guncelleme": "2026-12-14T14:24:43+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Lilyum Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Ataşehir Mah. 8019/16 Sok. No:16/b",
-   "telefon": "02323825754",
-   "enlem": 38.483502,
-   "boylam": 27.058584,
-   "not": ""
-  },
-  {
    "ad": "Kıvanç Eczanesi",
    "ilce": "Çiğli",
    "adres": "Yenimahalle Mah. Eski Havaalanı Cad. No:108/md",
    "telefon": "02325048878",
    "enlem": 38.493929,
    "boylam": 27.048136,
+   "not": ""
+  },
+  {
+   "ad": "Lilyum Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Ataşehir Mah. 8019/16 Sok. No:16/b",
+   "telefon": "02323825754",
+   "enlem": 38.483502,
+   "boylam": 27.058584,
    "not": ""
   },
   {
