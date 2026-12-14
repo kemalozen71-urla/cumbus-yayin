@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T20:09+03:00",
+ "guncelleme": "2026-12-14T04:58+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -3567,6 +3567,24 @@
    "web": "https://www.bubilet.com.tr/mekan/pier-sahne",
    "enlem": 38.42124,
    "boylam": 27.132167,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0195",
+   "ad": "Babil Bira Bahçesi",
+   "ilce": "Balçova",
+   "semt": "İnciraltı",
+   "acikKapali": "Açık",
+   "kategori": "Kültür-Sanat",
+   "tur": "Bira bahçesi / stand-up sahnesi",
+   "adres": "İnciraltı Cd. No:49, İnciraltı, 35330 Balçova",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.409756,27.033973",
+   "appleMaps": "https://maps.apple.com/?ll=38.409756,27.033973&q=Babil%20Bira%20Bah%C3%A7esi",
+   "web": "https://biletinial.com/tr-tr/mekan/babil-bira-bahcesi-4",
+   "enlem": 38.409756,
+   "boylam": 27.033973,
    "durum": ""
   }
  ]
