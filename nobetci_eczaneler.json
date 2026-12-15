@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T14:04:12+03:00",
+ "guncelleme": "2026-12-15T19:58:47+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -285,12 +285,12 @@
    "not": "* (24:00'DEN SONRA- BOZYAKA) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Zafertepe Eczanesi",
+   "ad": "Dedebal Eczanesi",
    "ilce": "Eşrefpaşa",
-   "adres": "Güneşli Mh. 526 Sk. No:11/a",
-   "telefon": "02322615959",
-   "enlem": 38.400844,
-   "boylam": 27.128719,
+   "adres": "Güneşli Mh. 529/1 Sk. No:26/a",
+   "telefon": "02322568887",
+   "enlem": 38.401308,
+   "boylam": 27.126427,
    "not": ""
   },
   {
@@ -364,15 +364,6 @@
    "enlem": 38.384399,
    "boylam": 27.130116,
    "not": ""
-  },
-  {
-   "ad": "Yenı Karaburun Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "Merkez Mah.no:1 Karaburun",
-   "telefon": "02327312403",
-   "enlem": 38.636037,
-   "boylam": 26.510373,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Karsıyaka Çınar Eczanesi",
@@ -472,15 +463,6 @@
    "enlem": 38.398276,
    "boylam": 27.079435,
    "not": ""
-  },
-  {
-   "ad": "Baran Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Fatıh Cd.no.2/b Mordogan",
-   "telefon": "05543476742",
-   "enlem": 38.518282,
-   "boylam": 26.625497,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Seker Eczanesi",
