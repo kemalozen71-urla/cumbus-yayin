@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T20:39+03:00",
+ "guncelleme": "2026-12-15T05:11+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -652,13 +652,12 @@
    "adres": "Mithatpaşa Cad. No:9, SSK Blokları E-1 Blok (Konak YKM), Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sahne%20Tozu%20Tiyatrosu%20Haldun%20Dormen%20Sahnesi%2C%20%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Sahne%20Tozu%20Tiyatrosu%20Haldun%20Dormen%20Sahnesi&address=%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.416731,27.128342",
+   "appleMaps": "https://maps.apple.com/?ll=38.416731,27.128342&q=Sahne%20Tozu%20Tiyatrosu%20Haldun%20Dormen%20Sahnesi",
    "web": "Bilet platformları",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.416731,
+   "boylam": 27.128342,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0037",
@@ -725,13 +724,12 @@
    "adres": "Camiatik Mah. Mimoza Sk. No:13/A, 35430 Urla",
    "telefon": "0232 434 05 55",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=UrlaDam%2C%20Camiatik%20Mah.%20Mimoza%20Sk.%20No%3A13%2FA%2C%2035430%20Urla%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=UrlaDam&address=Camiatik%20Mah.%20Mimoza%20Sk.%20No%3A13%2FA%2C%2035430%20Urla%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.317828,26.767494",
+   "appleMaps": "https://maps.apple.com/?ll=38.317828,26.767494&q=UrlaDam",
    "web": "urladam.com.tr",
-   "enlem": 38.32,
-   "boylam": 26.765,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.317828,
+   "boylam": 26.767494,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0041",
@@ -2124,20 +2122,19 @@
    "id": "IZM-0116",
    "ad": "Karşıyaka Ragıp Haykır Sahnesi",
    "ilce": "Karşıyaka",
-   "semt": "",
+   "semt": "Tuna",
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Tiyatro sahnesi / çocuk programı",
-   "adres": "",
+   "adres": "Tuna Mah. 1713 Tiyatro Sk. No:43, Karşıyaka",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kar%C5%9F%C4%B1yaka%20Rag%C4%B1p%20Hayk%C4%B1r%20Sahnesi%2C%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Kar%C5%9F%C4%B1yaka%20Rag%C4%B1p%20Hayk%C4%B1r%20Sahnesi&address=Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.457898,27.118539",
+   "appleMaps": "https://maps.apple.com/?ll=38.457898,27.118539&q=Kar%C5%9F%C4%B1yaka%20Rag%C4%B1p%20Hayk%C4%B1r%20Sahnesi",
    "web": "",
-   "enlem": 38.46,
-   "boylam": 27.11,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.457898,
+   "boylam": 27.118539,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0117",
