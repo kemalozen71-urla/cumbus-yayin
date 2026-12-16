@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T13:13:37+03:00",
+ "guncelleme": "2026-12-16T19:01:13+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Yeni Merkez Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Ataşehir Mah. Eski Havaalanı Cad. No:39/c",
-   "telefon": "05451003500",
-   "enlem": 38.492838,
-   "boylam": 27.057112,
-   "not": ""
-  },
-  {
    "ad": "Gümüsıgne Eczanesi",
    "ilce": "Çiğli",
    "adres": "Köyıçı Mah. Dere Cad. No:16 Çıglı-ızmır",
    "telefon": "02323861337",
    "enlem": 38.492768,
    "boylam": 27.065505,
+   "not": ""
+  },
+  {
+   "ad": "Yeni Merkez Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Ataşehir Mah. Eski Havaalanı Cad. No:39/c",
+   "telefon": "05451003500",
+   "enlem": 38.492838,
+   "boylam": 27.057112,
    "not": ""
   },
   {
@@ -366,15 +366,6 @@
    "not": ""
   },
   {
-   "ad": "Saadet Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "İskele Mh. Kepez Cd. No:19/a",
-   "telefon": "02327313397",
-   "enlem": 38.634972,
-   "boylam": 26.522727,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Pınar Öz Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "Donanmacı Mh. 1728 Sk. No:58/1a",
@@ -472,15 +463,6 @@
    "enlem": 38.398058,
    "boylam": 27.079335,
    "not": ""
-  },
-  {
-   "ad": "Yarımada Ilgın Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mah. 194 Sok. No:29/1",
-   "telefon": "02327378383",
-   "enlem": 38.511472,
-   "boylam": 26.61709,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Özdemir Eczanesi",
