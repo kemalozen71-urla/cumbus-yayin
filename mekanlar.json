@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T20:29+03:00",
+ "guncelleme": "2026-12-16T05:01+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -281,14 +281,14 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
+   "adres": "Yalı Mah. İstikbal Cad. No:49 Kat:2, Güzelbahçe",
    "telefon": "",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCzelbah%C3%A7e%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi%2C%20G%C3%BCzelbah%C3%A7e%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=G%C3%BCzelbah%C3%A7e%20Atat%C3%BCrk%20K%C3%BClt%C3%BCr%20Merkezi&address=G%C3%BCzelbah%C3%A7e%2C%20%C4%B0zmir",
    "web": "guzelbahce.bel.tr (ilçe belediyesi)",
-   "enlem": 38.375661,
-   "boylam": 26.892181,
+   "enlem": 38.376306,
+   "boylam": 26.892102,
    "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
@@ -1181,16 +1181,15 @@
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Kültür merkezi",
-   "adres": "",
+   "adres": "Fevzipaşa Mah. 210 Sk. No:6, 35680 Foça",
    "telefon": "",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fo%C3%A7a%20Reha%20Midilli%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Fo%C3%A7a%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Fo%C3%A7a%20Reha%20Midilli%20K%C3%BClt%C3%BCr%20Merkezi&address=Fo%C3%A7a%2C%20%C4%B0zmir",
    "web": "foca.bel.tr (ilçe belediyesi)",
-   "enlem": 38.67,
-   "boylam": 26.757,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.669269,
+   "boylam": 26.755291,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0066",
@@ -3582,6 +3581,42 @@
    "web": "https://biletinial.com/tr-tr/mekan/babil-bira-bahcesi-4",
    "enlem": 38.409756,
    "boylam": 27.033973,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0196",
+   "ad": "Sekizde Sahne",
+   "ilce": "Konak",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Tiyatro sahnesi",
+   "adres": "Dr. Faik Muhittin Adam Cd. No:13, 35250 Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.418163,27.131717",
+   "appleMaps": "https://maps.apple.com/?ll=38.418163,27.131717&q=Sekizde%20Sahne",
+   "web": "https://biletinial.com/tr-tr/mekan/sekizde-sahne",
+   "enlem": 38.418163,
+   "boylam": 27.131717,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0197",
+   "ad": "Rene Lokal",
+   "ilce": "Bornova",
+   "semt": "Erzene",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Stand-up / konser sahnesi",
+   "adres": "Erzene Mah. Fevzi Çakmak Cd. No:47, 35040 Bornova",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.460416,27.216499",
+   "appleMaps": "https://maps.apple.com/?ll=38.460416,27.216499&q=Rene%20Lokal",
+   "web": "https://biletinial.com/tr-tr/mekan/rene-lokal-2",
+   "enlem": 38.460416,
+   "boylam": 27.216499,
    "durum": ""
   }
  ]
