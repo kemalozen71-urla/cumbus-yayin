@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T05:01+03:00",
+ "guncelleme": "2026-12-16T05:03+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -7992,8 +7992,8 @@
    "mekanMetni": "Kaya İzmir Thermal & Convention, Narlıdere",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.386578,
+   "boylam": 27.032038,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
