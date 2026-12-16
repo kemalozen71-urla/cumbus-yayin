@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T09:52:49+03:00",
+ "guncelleme": "2026-12-16T13:13:37+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Gümüsıgne Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Köyıçı Mah. Dere Cad. No:16 Çıglı-ızmır",
-   "telefon": "02323861337",
-   "enlem": 38.492768,
-   "boylam": 27.065505,
-   "not": ""
-  },
-  {
    "ad": "Yeni Merkez Eczanesi",
    "ilce": "Çiğli",
    "adres": "Ataşehir Mah. Eski Havaalanı Cad. No:39/c",
    "telefon": "05451003500",
    "enlem": 38.492838,
    "boylam": 27.057112,
+   "not": ""
+  },
+  {
+   "ad": "Gümüsıgne Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Köyıçı Mah. Dere Cad. No:16 Çıglı-ızmır",
+   "telefon": "02323861337",
+   "enlem": 38.492768,
+   "boylam": 27.065505,
    "not": ""
   },
   {
