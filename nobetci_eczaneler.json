@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T09:13:17+03:00",
+ "guncelleme": "2026-12-16T09:52:49+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Yeni Merkez Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Ataşehir Mah. Eski Havaalanı Cad. No:39/c",
-   "telefon": "05451003500",
-   "enlem": 38.492838,
-   "boylam": 27.057112,
-   "not": ""
-  },
-  {
    "ad": "Gümüsıgne Eczanesi",
    "ilce": "Çiğli",
    "adres": "Köyıçı Mah. Dere Cad. No:16 Çıglı-ızmır",
    "telefon": "02323861337",
    "enlem": 38.492768,
    "boylam": 27.065505,
+   "not": ""
+  },
+  {
+   "ad": "Yeni Merkez Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Ataşehir Mah. Eski Havaalanı Cad. No:39/c",
+   "telefon": "05451003500",
+   "enlem": 38.492838,
+   "boylam": 27.057112,
    "not": ""
   },
   {
@@ -517,6 +517,15 @@
    "enlem": 38.29411,
    "boylam": 27.174643,
    "not": "* (24:00'DEN SONRA- GAZİEMİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Aslı Eczanesi",
+   "ilce": "Seferihisar",
+   "adres": "Hıdırlık Mah.atatürk Cd.41/a",
+   "telefon": "02327433747",
+   "enlem": 38.194902,
+   "boylam": 26.836549,
+   "not": ""
   },
   {
    "ad": "Yunus Emre Eczanesi",
