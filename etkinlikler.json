@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T05:00+03:00",
+ "guncelleme": "2026-12-17T05:02+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -7780,8 +7780,8 @@
    "mekanMetni": "House of René, Bornova",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
-   "enlem": null,
-   "boylam": null,
+   "enlem": 38.459479,
+   "boylam": 27.216627,
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
