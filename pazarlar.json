@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T19:41:28+03:00",
+ "guncelleme": "2026-12-17T05:01:20+03:00",
  "kaynak": "İzmir Büyükşehir ve ilçe belediyeleri",
  "uyari": "Bayram ve resmî tatillerde pazar günleri değişebilir.",
  "ilceler": [
@@ -25,7 +25,8 @@
   "Tire",
   "Foça",
   "Bayındır",
-  "Dikili"
+  "Dikili",
+  "Selçuk"
  ],
  "pazarlar": [
   {
@@ -2497,6 +2498,66 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Barbaros Mah., Urgan Sok., Bergama",
+   "enlem": null,
+   "boylam": null
+  },
+  {
+   "id": "PZR-SLC-01",
+   "ad": "Selçuk Cumartesi Pazarı",
+   "ilce": "Selçuk",
+   "mahalle": "Atatürk",
+   "gun": "Cumartesi",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Atatürk Mah., Pazaryeri Küme Evleri, Şehabettin Dede Cd., Selçuk",
+   "enlem": null,
+   "boylam": null
+  },
+  {
+   "id": "PZR-SLC-02",
+   "ad": "Zafer Mahallesi Çarşamba Pazarı",
+   "ilce": "Selçuk",
+   "mahalle": "Zafer",
+   "gun": "Çarşamba",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Zafer Mah., Radovis Cd., Selçuk",
+   "enlem": null,
+   "boylam": null
+  },
+  {
+   "id": "PZR-SLC-03",
+   "ad": "Cumhuriyet Mahallesi Pazartesi Pazarı",
+   "ilce": "Selçuk",
+   "mahalle": "Cumhuriyet",
+   "gun": "Pazartesi",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Cumhuriyet Mah., 5021 Sk., Selçuk",
+   "enlem": null,
+   "boylam": null
+  },
+  {
+   "id": "PZR-SLC-04",
+   "ad": "Çamlık Perşembe Pazarı",
+   "ilce": "Selçuk",
+   "mahalle": "Çamlık",
+   "gun": "Perşembe",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Çamlık Mah., 437 Sk., Selçuk",
+   "enlem": null,
+   "boylam": null
+  },
+  {
+   "id": "PZR-SLC-05",
+   "ad": "Gökçealan Pazar Pazarı",
+   "ilce": "Selçuk",
+   "mahalle": "Gökçealan",
+   "gun": "Pazar",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Gökçealan Mah., 623 Sk., Selçuk",
    "enlem": null,
    "boylam": null
   }
