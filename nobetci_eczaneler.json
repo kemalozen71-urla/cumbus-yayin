@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T13:10:13+03:00",
+ "guncelleme": "2026-12-17T19:01:04+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -375,15 +375,6 @@
    "not": ""
   },
   {
-   "ad": "Yenı Karaburun Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "Merkez Mah.no:1 Karaburun",
-   "telefon": "02327312403",
-   "enlem": 38.636037,
-   "boylam": 26.510373,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Berra Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "Karşıyaka Tersane Mahallesi 1671 Sokak No:21/b",
@@ -483,15 +474,6 @@
    "not": ""
   },
   {
-   "ad": "Mordogan Ege Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mh. Fatih Cd. No:10",
-   "telefon": "02327375520",
-   "enlem": 38.517947,
-   "boylam": 26.625422,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Köprübaşı Eczanesi",
    "ilce": "Narlıdere",
    "adres": "Mıthatpasa Cad.244/a",
@@ -508,15 +490,6 @@
    "enlem": 38.231865,
    "boylam": 27.987997,
    "not": ""
-  },
-  {
-   "ad": "Karadeniz Eczanesi",
-   "ilce": "Pınarbaşı",
-   "adres": "Gürpınar Mah. 7058 Sok. No:14a Pınarbaşı",
-   "telefon": "02324786606",
-   "enlem": 38.429856,
-   "boylam": 27.273705,
-   "not": "* (24:00'DEN SONRA- ÇAMDİBİ) SAAT 19:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Eylül Eczanesi",
