@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T07:09+03:00",
+ "guncelleme": "2026-12-18T18:52+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -7294,7 +7294,7 @@
    "ucretsiz": false,
    "ucret": "500–850 TL",
    "yasSiniri": "10 yaş ve üzeri",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/f139f4ba-c112-4879-8bc9-6c55857dd4b7-luk04hbs.jpg",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-18/188df83c-03ae-428e-9698-25044fe319a3-opczx0xm.jpg",
    "biletUrl": null,
    "kaynakUrl": "https://kultursanat.izmir.bel.tr",
    "organizator": "AASSM Şube Müdürlüğü",
@@ -8773,6 +8773,29 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Tiyatro"
+  },
+  {
+   "id": "izbb-dde5eaa7-2754-4dd1-af71-0eb12a1d3d2e",
+   "ad": "Yüzler ve Kökler Omo Vadisi Fotoğraf Sergisi",
+   "aciklama": "Fotoğraf sanatçısı Gökhan Ünal’ın ilk kişisel sergisi olan “Yüzler ve Kökler: Omo Vadisi”, Etiyopya’nın Omo Vadisi’nde yaşayan dokuz farklı kabilenin kültürel yaşamını, geleneklerini ve insan-doğa ilişkisini fotoğraf sanatı aracılığıyla izleyiciye sunmaktadır. Sanatçının portrelerinde beden süslemeleri, ritüeller ve gündelik yaşamın izleri, yalnızca görsel bir anlatımın ötesine geçerek bölgenin kültürel belleğini ve özgün yaşam biçimlerini yansıtmaktadır. \n Omo Vadisi’nin kadim kültürel mirasını görünür kılan sergi, modern dünyanın ve çevresel değişimlerin bu yaşam biçimleri üzerindeki etkilerine de dikkat çekmektedir. İnsan, doğa, aidiyet ve kültürel kimlik kavramları etrafında şekillenen eserler, izleyiciyi farklı yaşam kültürleriyle karşılaştırırken kendi değerleri ve aidiyet duygusu üzerine düşünmeye davet etmektedir.",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sergi",
+   "baslangic": "2027-01-08T17:30+03:00",
+   "bitis": "2027-01-29T17:30+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-18/5e8c65f5-f2f3-4097-b5f6-63d129a5c64f-lqx1330j.jpg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
+   "mekanId": null,
+   "mekanMetni": "",
+   "acikKapali": null,
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": "Sergi"
   },
   {
    "id": "izbb-d4d23f42-9d2c-4ab7-9bb0-69b913e515c7",

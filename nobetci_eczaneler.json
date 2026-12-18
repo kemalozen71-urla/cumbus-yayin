@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T09:12:55+03:00",
+ "guncelleme": "2026-12-18T18:53:27+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -240,21 +240,21 @@
    "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Dılay Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "8229/1 Sokak No:17 Ataşehir Çiğli",
-   "telefon": "02323295686",
-   "enlem": 38.48769,
-   "boylam": 27.053615,
-   "not": ""
-  },
-  {
    "ad": "Egecan Eczanesi",
    "ilce": "Çiğli",
    "adres": "8034 Sokak No:53/a",
    "telefon": "02323760806",
    "enlem": 38.496026,
    "boylam": 27.055788,
+   "not": ""
+  },
+  {
+   "ad": "Dılay Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "8229/1 Sokak No:17 Ataşehir Çiğli",
+   "telefon": "02323295686",
+   "enlem": 38.48769,
+   "boylam": 27.053615,
    "not": ""
   },
   {
@@ -426,15 +426,6 @@
    "telefon": "02328781890",
    "enlem": 38.426981,
    "boylam": 27.418128,
-   "not": ""
-  },
-  {
-   "ad": "Sera Eczanesi",
-   "ilce": "Kınık",
-   "adres": "Poyracık Mah. Bergama Cad. No: 8/a",
-   "telefon": "02326880151",
-   "enlem": 39.090712,
-   "boylam": 27.349207,
    "not": ""
   },
   {
