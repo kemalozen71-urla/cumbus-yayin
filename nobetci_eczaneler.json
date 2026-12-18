@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T18:53:27+03:00",
+ "guncelleme": "2026-12-18T19:39:25+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -375,15 +375,6 @@
    "not": ""
   },
   {
-   "ad": "Saadet Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "İskele Mh. Kepez Cd. No:19/a",
-   "telefon": "02327313397",
-   "enlem": 38.634972,
-   "boylam": 26.522727,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Alaybey Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "Tuna Mahallesi Şehit Üsteğmen Ahmet Konuksever Sokak No:39/a",
@@ -472,15 +463,6 @@
    "enlem": 38.411521,
    "boylam": 27.12205,
    "not": ""
-  },
-  {
-   "ad": "Yarımada Ilgın Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mah. 194 Sok. No:29/1",
-   "telefon": "02327378383",
-   "enlem": 38.511472,
-   "boylam": 26.61709,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Sezer Eczanesi",
