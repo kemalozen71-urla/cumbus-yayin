@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T00:38:51+03:00",
+ "guncelleme": "2026-12-18T05:12:42+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -94,15 +94,6 @@
    "enlem": 39.119104,
    "boylam": 27.198851,
    "not": ""
-  },
-  {
-   "ad": "İncir Eczanesi",
-   "ilce": "Beydağ",
-   "adres": "Atatürk Mah. Yusuf Doğan Cad. No:21",
-   "telefon": "02325929810",
-   "enlem": 38.085121,
-   "boylam": 28.20933,
-   "not": "* (01:00'DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.)"
   },
   {
    "ad": "Mürdüm Eczanesi",
@@ -238,15 +229,6 @@
    "enlem": 38.329254,
    "boylam": 27.129906,
    "not": ""
-  },
-  {
-   "ad": "Gülüm Eczanesi",
-   "ilce": "Gediz",
-   "adres": "Fırat Mh. 647/8 Sk. No:24/a",
-   "telefon": "02329660115",
-   "enlem": 38.372618,
-   "boylam": 27.15069,
-   "not": "* (01:00'DEN SONRA- ŞİRİNYER )"
   },
   {
    "ad": "Esentepe Eczanesi",
