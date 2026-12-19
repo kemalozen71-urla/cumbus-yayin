@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T10:27:36+03:00",
+ "guncelleme": "2026-12-19T10:43:00+03:00",
  "kaynak": "İzmir Büyükşehir ve ilçe belediyeleri",
  "uyari": "Bayram ve resmî tatillerde pazar günleri değişebilir.",
  "ilceler": [
@@ -2283,9 +2283,8 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mersin Alanı Mah. Cumhuriyet Cad. (6090, 6086, 6005 Sk.), Ürkmez, Seferihisar",
-   "enlem": 38.079462,
-   "boylam": 26.957054,
-   "yaklasik": true
+   "enlem": 38.080277,
+   "boylam": 26.958165
   },
   {
    "id": "PZR-SFR-03",
@@ -2586,8 +2585,8 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Atatürk Mah., Pazaryeri Küme Evleri, Şehabettin Dede Cd., Selçuk",
-   "enlem": 37.95,
-   "boylam": 27.37,
+   "enlem": 37.949835,
+   "boylam": 27.367878,
    "yaklasik": true
   },
   {
@@ -2599,8 +2598,8 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Zafer Mah., Radovis Cd., Selçuk",
-   "enlem": 37.95,
-   "boylam": 27.37,
+   "enlem": 37.953591,
+   "boylam": 27.375402,
    "yaklasik": true
   },
   {
@@ -2624,8 +2623,8 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Çamlık Mah., 437 Sk., Selçuk",
-   "enlem": 37.95,
-   "boylam": 27.37,
+   "enlem": 37.885627,
+   "boylam": 27.382886,
    "yaklasik": true
   },
   {
@@ -2637,8 +2636,8 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Gökçealan Mah., 623 Sk., Selçuk",
-   "enlem": 37.95,
-   "boylam": 27.37,
+   "enlem": 37.840748,
+   "boylam": 27.388412,
    "yaklasik": true
   }
  ]
