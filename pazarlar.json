@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T19:39:27+03:00",
+ "guncelleme": "2026-12-19T09:58:54+03:00",
  "kaynak": "İzmir Büyükşehir ve ilçe belediyeleri",
  "uyari": "Bayram ve resmî tatillerde pazar günleri değişebilir.",
  "ilceler": [
@@ -62,8 +62,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Hasan Ali Yücel Blv., Bostanlı, Karşıyaka",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.457035,
+   "boylam": 27.098356,
+   "yaklasik": true
   },
   {
    "id": "PZR-KSK-04",
@@ -134,8 +135,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "7448/18 Sk. No:5, Zübeyde Hanım, Karşıyaka",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.491481,
+   "boylam": 27.109541,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-01",
@@ -170,8 +172,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Ergene Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.467594,
+   "boylam": 27.218544,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-04",
@@ -182,8 +185,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Ergene Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.467594,
+   "boylam": 27.218544,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-05",
@@ -194,8 +198,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Bornova Viyadük altı, Özkanlar, Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.451486,
+   "boylam": 27.205591,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-06",
@@ -206,8 +211,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Atatürk Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.478735,
+   "boylam": 27.203116,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-07",
@@ -218,8 +224,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Doğanlar Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.451645,
+   "boylam": 27.250069,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-08",
@@ -230,8 +237,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Mevlana Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.448023,
+   "boylam": 27.234666,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-09",
@@ -242,8 +250,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Naldöken Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.455371,
+   "boylam": 27.268972,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-10",
@@ -278,8 +287,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "İnönü Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.479954,
+   "boylam": 27.213676,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-13",
@@ -290,8 +300,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Atatürk Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.478735,
+   "boylam": 27.203116,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-14",
@@ -302,8 +313,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Yeşilova Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.439737,
+   "boylam": 27.205495,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-15",
@@ -314,8 +326,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Merkez Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.417272,
+   "boylam": 27.202624,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-16",
@@ -350,8 +363,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Gürpınar Mah., Bornova",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.42711,
+   "boylam": 27.26625,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRN-19",
@@ -374,8 +388,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Adnan Kahveci Cad., 302/1 Sk. ile 299 Sk. üzeri, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.388,
+   "boylam": 27.175,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-02",
@@ -386,8 +401,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Yavuz Sultan Selim Cad. üzeri, Betontaş Lisesi alt tarafı, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.388,
+   "boylam": 27.175,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-03",
@@ -398,8 +414,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "1409 Sk. ile 1405 Sk. kesişimi, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.368107,
+   "boylam": 27.17927,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-04",
@@ -410,8 +427,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "858 Sk. ile 819 Sk. kesişimi, Dirayet Süren İlkokulu yanı, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.388,
+   "boylam": 27.175,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-05",
@@ -422,8 +440,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "254 Sk. ile 220 Sk. arası, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.373171,
+   "boylam": 27.167841,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-06",
@@ -434,8 +453,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "254 Sk. ile 220 Sk. arası, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.373171,
+   "boylam": 27.167841,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-07",
@@ -446,8 +466,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "1203/2 Sk. üzeri, futbol sahası yanı, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.388,
+   "boylam": 27.175,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-08",
@@ -458,8 +479,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "637 Sk. ile 637/9 Sk. kesişimi, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.376268,
+   "boylam": 27.148774,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-09",
@@ -470,8 +492,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "637 Sk. ile 637/9 Sk. kesişimi, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.376268,
+   "boylam": 27.148774,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-10",
@@ -482,8 +505,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "682/14 Sk. ile 677 Sk. kesişimi, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.361373,
+   "boylam": 27.144299,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-11",
@@ -494,8 +518,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "205 Sk. ile 1401 Sk. kesişimi, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.369973,
+   "boylam": 27.193181,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-12",
@@ -506,8 +531,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.388,
+   "boylam": 27.175,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-13",
@@ -518,8 +544,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "602/1 Sk. ile 556/6 Sk. köşesindeki boş alan, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.379835,
+   "boylam": 27.144636,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-14",
@@ -530,8 +557,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Eski Şirinyer Sahası, 504 Sk., Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.391953,
+   "boylam": 27.147251,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-15",
@@ -542,8 +570,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Eski Şirinyer Sahası, 504 Sk., Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.391953,
+   "boylam": 27.147251,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-16",
@@ -554,8 +583,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mehmetçik Cad. üzeri, 1014 Sk. ile 1016 Sk. arası, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.402999,
+   "boylam": 27.166071,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-17",
@@ -566,8 +596,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "199/1 Sk. ile 199/2 Sk. kesişimi, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.374458,
+   "boylam": 27.178198,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-01",
@@ -638,8 +669,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "2737 Sk. No:42/2, Toros, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.416105,
+   "boylam": 27.172864,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-07",
@@ -662,8 +694,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "1137 Sk. No:3-11, Yenişehir, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.425551,
+   "boylam": 27.158237,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-09",
@@ -686,8 +719,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "3471, 3467 ve 3464 Sk., Ferahlı, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.411098,
+   "boylam": 27.164487,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-11",
@@ -698,8 +732,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Turgutreis Cad. ile Plevne Cad. 2414 Sk., Gültepe, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.416105,
+   "boylam": 27.172864,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-12",
@@ -710,8 +745,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Vatan Cad., Levent, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.41624,
+   "boylam": 27.165923,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-13",
@@ -722,8 +758,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Eşrefpaşa Cad. ile Birleşmiş Milletler Cad. arası, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.408901,
+   "boylam": 27.128805,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-14",
@@ -734,8 +771,9 @@
    "saat": "10:00–16:00",
    "tur": "Antika/bit pazarı",
    "adres": "Murat Reis Mah. 183 Sk. No:1, Hatay Kapalı Pazar Yeri, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.402733,
+   "boylam": 27.11201,
+   "yaklasik": true
   },
   {
    "id": "PZR-BCA-18",
@@ -746,8 +784,9 @@
    "saat": "10:00–16:00",
    "tur": "Antika/bit pazarı",
    "adres": "Kozağaç Mah. 223 Sk. No:80, Kapalı Pazar Alanı, Buca",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.379118,
+   "boylam": 27.173588,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-01",
@@ -758,8 +797,9 @@
    "saat": "10:00–16:00",
    "tur": "Antika/bit pazarı",
    "adres": "Atıfbey Mah. 6/1 Sk. No:1, Atıfbey Kapalı Pazar Yeri, Gaziemir",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.321585,
+   "boylam": 27.129396,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-01",
@@ -770,8 +810,9 @@
    "saat": "10:00–16:00",
    "tur": "Antika/bit pazarı",
    "adres": "Bozyaka Mah. 3089 Sk. No:25, Bozyaka Kapalı Pazar Yeri, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.388187,
+   "boylam": 27.120134,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-15",
@@ -782,8 +823,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Arı Cad., Millet, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.413611,
+   "boylam": 27.179819,
+   "yaklasik": true
   },
   {
    "id": "PZR-KNK-16",
@@ -794,8 +836,9 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Kadifekale önü, Kadifekale, Konak",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.418,
+   "boylam": 27.129,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYR-01",
@@ -854,8 +897,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "275/7 Sk., Çamkıran, Bayraklı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.462,
+   "boylam": 27.165,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYR-06",
@@ -866,8 +910,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "1644 Sk., Fuat Edip Baskı, Bayraklı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.462,
+   "boylam": 27.165,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYR-07",
@@ -1010,8 +1055,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "275/7 Sk., Çamkıran, Bayraklı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.462,
+   "boylam": 27.165,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYR-19",
@@ -1034,8 +1080,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "8950/3 Sk. No:41, Balatçık, Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-CGL-02",
@@ -1070,8 +1117,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Anadolu Cad. No:1189, Küçük Çiğli, Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-CGL-05",
@@ -1106,8 +1154,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "8845 Sk. – 8847/1 Sk. arası, Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-CGL-08",
@@ -1130,8 +1179,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "8986/2 Sk. No:1/1, Uğur Mumcu, Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-CGL-10",
@@ -1142,8 +1192,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "8212 Sk. No:32, Yeni Mahalle, Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-CGL-11",
@@ -1154,8 +1205,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "17 Sk. üzeri, Sasalı, Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-CGL-12",
@@ -1166,8 +1218,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Kahya Cad., Cumhuriyet Mah., Harmandalı, Cumhuriyet (Harmandalı), Çiğli",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.495,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-02",
@@ -1178,8 +1231,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "3089 Sk. No:25, Bozyaka, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-03",
@@ -1190,8 +1244,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "3089 Sk. No:25, Bozyaka, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-04",
@@ -1202,8 +1257,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "3089 Sk. No:25, Bozyaka, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-05",
@@ -1214,8 +1270,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "3089 Sk. No:25, Bozyaka, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-06",
@@ -1226,8 +1283,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "52/96 Sk. ile 108/28 Sk. köşesi, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-07",
@@ -1238,8 +1296,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "4019/11 Sk. ile 4019/12 Sk., Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-08",
@@ -1250,8 +1309,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Eski İzmir Cad. No:647-651, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-09",
@@ -1274,8 +1334,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "4019/11 Sk. ile 4019/12 Sk., Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-11",
@@ -1286,8 +1347,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "9131/11 Sk. – 9131/14 Sk. arası, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-12",
@@ -1298,8 +1360,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "9689 Sk. – 9677 Sk. köşesi, Limontepe, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-13",
@@ -1310,8 +1373,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "3947 Sk. ile 3947/2 Sk. köşesi, Uzundere, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-14",
@@ -1322,8 +1386,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "9177 Sk. ile 9242 Sk. köşesi, Vatan, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-15",
@@ -1334,8 +1399,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "9177 Sk. ile 9242 Sk. köşesi, Vatan, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-16",
@@ -1346,8 +1412,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "9177 Sk. ile 9242 Sk. köşesi, Vatan, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-17",
@@ -1370,8 +1437,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "4163 Sk. No:31, Yunus Emre, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-19",
@@ -1382,8 +1450,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "4163 Sk. No:31, Yunus Emre, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-KRB-20",
@@ -1394,8 +1463,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "4163 Sk. No:31, Yunus Emre, Karabağlar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 27.12,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-02",
@@ -1406,8 +1476,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Plevne Cad. ve 1050 Sk., Sarnıç, Gaziemir",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-03",
@@ -1430,8 +1501,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Altan Aydın Cad. ve 130 Sk., Aktepe, Gaziemir",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-05",
@@ -1442,8 +1514,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Kahramanlar Cad., Havacılar Cad., 302-303 Sk., Dokuz Eylül, Gaziemir",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-06",
@@ -1454,8 +1527,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Nevvar Salih İşgören Cad. ve 80 Sk., Sevgi, Gaziemir",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-07",
@@ -1466,8 +1540,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "30, 32, 38 ve 38/2 Sk., Irmak, Gaziemir",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZM-08",
@@ -1562,8 +1637,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Şehit Kemal Cad., Kahramandere, Güzelbahçe",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.37,
+   "boylam": 26.89,
+   "yaklasik": true
   },
   {
    "id": "PZR-GZB-03",
@@ -1586,8 +1662,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "M. Aygüven Cad. No:114, Denizli, Urla",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 26.765,
+   "yaklasik": true
   },
   {
    "id": "PZR-URL-02",
@@ -1598,8 +1675,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "4119 Sk. No:13, Zeytinalan, Urla",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 26.765,
+   "yaklasik": true
   },
   {
    "id": "PZR-URL-03",
@@ -1610,8 +1688,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Erdoğan Ker Cad. No:77, Yaka, Urla",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 26.765,
+   "yaklasik": true
   },
   {
    "id": "PZR-URL-04",
@@ -1622,8 +1701,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "M. Fevzi Çakmak Cad. No:511, İskele, Urla",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.32,
+   "boylam": 26.765,
+   "yaklasik": true
   },
   {
    "id": "PZR-CSM-01",
@@ -1670,8 +1750,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "5101/1, 5103 ve 5151 Sk., Ilıca, Çeşme",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.324,
+   "boylam": 26.304,
+   "yaklasik": true
   },
   {
    "id": "PZR-CSM-05",
@@ -1694,8 +1775,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "1000, 13010, 13011 ve 12012 Sk., Alaçatı, Çeşme",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.324,
+   "boylam": 26.304,
+   "yaklasik": true
   },
   {
    "id": "PZR-CSM-07",
@@ -1706,8 +1788,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "2069 ve 2074 Sk., İsmet İnönü, Çeşme",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.324,
+   "boylam": 26.304,
+   "yaklasik": true
   },
   {
    "id": "PZR-ALG-01",
@@ -1718,8 +1801,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Atatürk Mah. Beyazıd Cad. No:6, Aliağa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.8,
+   "boylam": 26.972,
+   "yaklasik": true
   },
   {
    "id": "PZR-ALG-02",
@@ -1730,8 +1814,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Yeni Mah. Cengiz Topel Cad., Aliağa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.8,
+   "boylam": 26.972,
+   "yaklasik": true
   },
   {
    "id": "PZR-ALG-03",
@@ -1742,8 +1827,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "İnönü Cad. ve Atatürk Cad., Yenişakran, Aliağa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.8,
+   "boylam": 26.972,
+   "yaklasik": true
   },
   {
    "id": "PZR-ALG-04",
@@ -1754,8 +1840,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mimar Sinan Mah. Yavuz Selim Cad. ve Fatih Mah. Namık Kemal Cad., Helvacı, Aliağa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.8,
+   "boylam": 26.972,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-01",
@@ -1766,8 +1853,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mermeli Mah., Menemen",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-02",
@@ -1778,8 +1866,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Uğur Mumcu Mah., Menemen",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-03",
@@ -1814,8 +1903,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Asarlık Gölcük Mah., Menemen",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-06",
@@ -1826,8 +1916,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Koyundere Ulus Mah., Menemen",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-07",
@@ -1838,8 +1929,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Türkelli Fatih Mah., Menemen",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-08",
@@ -1862,8 +1954,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Emiralem Değirmendere Mah., Menemen",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.61,
+   "boylam": 27.07,
+   "yaklasik": true
   },
   {
    "id": "PZR-MNM-10",
@@ -1886,8 +1979,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Tepeköy Mah., Belediye Sarayı arkası ve çevre caddeler, Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-02",
@@ -1898,8 +1992,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Alpkent Mah. Naci Tuncel Cad., Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-03",
@@ -1910,8 +2005,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Cumhuriyet Mah. Barış Yapı Sitesi 3501 Sk., Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-04",
@@ -1934,8 +2030,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Çaybaşı Mah. Ziya Güler Sk., Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-06",
@@ -1946,8 +2043,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Subaşı Mah. Süleyman Bozkurt Cad., Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-07",
@@ -1958,8 +2056,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Ayrancılar Kemalpaşa Mah. 62, 67 ve 69 Sk., Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-08",
@@ -1970,8 +2069,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Ayrancılar İnönü Mah. A. Özkan Blv., Üçpınarlar, Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-09",
@@ -1982,8 +2082,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Yazıbaşı Bahçelievler Mah. TOKİ Konutları, Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-10",
@@ -1994,8 +2095,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Yazıbaşı İstiklal Mah., Eski Belediye Binası önü, Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-11",
@@ -2006,8 +2108,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Gazipaşa Mah., Eski Belediye Binası yanı park alanı, Pancar, Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-TRB-12",
@@ -2018,8 +2121,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Karakuyu Gazi M. Kemal Mah. Fatih Cad., ilköğretim okulu yanı, Torbalı",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.15,
+   "boylam": 27.36,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-01",
@@ -2030,8 +2134,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "İstiklal Mah. Turgut Özal Blv. No:39, Ulucak, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-02",
@@ -2042,8 +2147,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Yukarıkızılca Merkez Mah. Belediye Cad. No:8, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-03",
@@ -2054,8 +2160,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Soğukpınar Mah. 315 Sk., Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-04",
@@ -2066,8 +2173,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Hürriyet Mah. Kazımdirik Cad. No:38, Armutlu, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-05",
@@ -2078,8 +2186,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "75. Yıl Cumhuriyet Mah. Sadi Bey Cad. No:38, Ören, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-06",
@@ -2090,8 +2199,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Sütçüler Mah. Akevler Cad. No:38/A, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-07",
@@ -2102,8 +2212,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Örnekköy Mah. Okul Cad., Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-08",
@@ -2114,8 +2225,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mehmet Akif Ersoy Mah. Kemalpaşa Stadı Cad. No:36",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-09",
@@ -2126,8 +2238,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "29 Ekim Mah. M. Ali Sevinç Cad. No:2, Bağyurdu, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-KMP-10",
@@ -2138,8 +2251,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "29 Ekim Mah. M. Ali Sevinç Cad. No:2, Bağyurdu, Kemalpaşa",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.43,
+   "boylam": 27.42,
+   "yaklasik": true
   },
   {
    "id": "PZR-MND-01",
@@ -2150,8 +2264,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Cumaovası Cad. No:32, Menderes",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.25,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-MND-02",
@@ -2162,8 +2277,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Cumaovası Cad. No:32, Menderes",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.25,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-MND-03",
@@ -2186,8 +2302,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "29 Ekim Cad., Orta Mah., Özdere, Menderes",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.25,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-MND-05",
@@ -2198,8 +2315,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Menteş Cad., Özdere, Menderes",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.25,
+   "boylam": 27.13,
+   "yaklasik": true
   },
   {
    "id": "PZR-SFR-01",
@@ -2210,8 +2328,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Camikebir Mah. 52/1 Sk., Seferihisar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.197,
+   "boylam": 26.84,
+   "yaklasik": true
   },
   {
    "id": "PZR-SFR-02",
@@ -2222,8 +2341,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mersin Alanı Mah. Cumhuriyet Cad. (6090, 6086, 6005 Sk.), Ürkmez, Seferihisar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.197,
+   "boylam": 26.84,
+   "yaklasik": true
   },
   {
    "id": "PZR-SFR-03",
@@ -2234,8 +2354,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Payamlı Mah. M. Akif Ersoy Cad. bitişiği, Doğanbey, Seferihisar",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.197,
+   "boylam": 26.84,
+   "yaklasik": true
   },
   {
    "id": "PZR-TIR-01",
@@ -2246,8 +2367,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "29 Ekim Cad., Tire",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.09,
+   "boylam": 27.73,
+   "yaklasik": true
   },
   {
    "id": "PZR-TIR-02",
@@ -2258,8 +2380,9 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Atatürk Cad., Tire",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.09,
+   "boylam": 27.73,
+   "yaklasik": true
   },
   {
    "id": "PZR-ODM-01",
@@ -2270,8 +2393,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Ödemiş ilçe merkezi",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.23,
+   "boylam": 27.97,
+   "yaklasik": true
   },
   {
    "id": "PZR-FOC-01",
@@ -2282,8 +2406,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Fevzipaşa Mah., Barış Cad. / 211 Sok., Foça",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.67,
+   "boylam": 26.757,
+   "yaklasik": true
   },
   {
    "id": "PZR-FOC-02",
@@ -2294,8 +2419,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mareşal Fevzi Çakmak Mah., Adnan Menderes Cad., Gerenköy, Foça",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.67,
+   "boylam": 26.757,
+   "yaklasik": true
   },
   {
    "id": "PZR-FOC-03",
@@ -2306,8 +2432,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Fevzi Çakmak Mah., Cumhuriyet Cad., Yenifoça, Foça",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.67,
+   "boylam": 26.757,
+   "yaklasik": true
   },
   {
    "id": "PZR-FOC-04",
@@ -2318,8 +2445,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Kazımdirik Mah., Foça–İzmir karayolu üzeri, Bağarası, Foça",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.67,
+   "boylam": 26.757,
+   "yaklasik": true
   },
   {
    "id": "PZR-FOC-05",
@@ -2330,8 +2458,9 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Köy meydanı altı, Kozbeyli, Foça",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.67,
+   "boylam": 26.757,
+   "yaklasik": true
   },
   {
    "id": "PZR-FOC-06",
@@ -2342,8 +2471,9 @@
    "saat": "08:30–18:00",
    "tur": "Organik pazar",
    "adres": "Foça Pazaryeri, Foça",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.67,
+   "boylam": 26.757,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYN-01",
@@ -2354,8 +2484,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Kapalı Pazaryeri ve çevre caddeler, Bayındır merkez",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.218,
+   "boylam": 27.648,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYN-02",
@@ -2366,8 +2497,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Mimarsinan Mah. Yavuzselim Cad. ve Fatih Mah. Namıkkemal Cad., Canlı, Bayındır",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.218,
+   "boylam": 27.648,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYN-03",
@@ -2378,8 +2510,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Çırpı kapalı pazar yeri ve çevresi, Bayındır",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.218,
+   "boylam": 27.648,
+   "yaklasik": true
   },
   {
    "id": "PZR-BYN-04",
@@ -2390,8 +2523,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Zeytinova merkez, Bayındır",
-   "enlem": null,
-   "boylam": null
+   "enlem": 38.218,
+   "boylam": 27.648,
+   "yaklasik": true
   },
   {
    "id": "PZR-DKL-01",
@@ -2402,8 +2536,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "İsmetpaşa Mah., Adnan Menderes Cad. ile 10. Sok. kesişimi, Dikili",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.07,
+   "boylam": 26.89,
+   "yaklasik": true
   },
   {
    "id": "PZR-DKL-02",
@@ -2414,8 +2549,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "İsmetpaşa Mah., Burmalı Çeşme çevresi (99, 66, 99/1 sokaklar), Dikili",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.07,
+   "boylam": 26.89,
+   "yaklasik": true
   },
   {
    "id": "PZR-DKL-03",
@@ -2426,8 +2562,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Gülkent Sitesi 39. Sok., Salihleraltı, Dikili",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.07,
+   "boylam": 26.89,
+   "yaklasik": true
   },
   {
    "id": "PZR-DKL-04",
@@ -2438,8 +2575,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Barış Sok., Sucu Hafız Cad. ile Stadyum Cad. arası, Çandarlı, Dikili",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.07,
+   "boylam": 26.89,
+   "yaklasik": true
   },
   {
    "id": "PZR-KIN-01",
@@ -2450,8 +2588,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "İsmet İnönü Cad. ve Evren Cad., Kınık merkez (geçici yer)",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.087,
+   "boylam": 27.38,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRG-01",
@@ -2462,8 +2601,9 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Bergama kapalı pazar yeri, Fatih Mah., Bergama",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.12,
+   "boylam": 27.18,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRG-02",
@@ -2474,8 +2614,9 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Barbaros Mah., Yonca Altı Sok., Bergama",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.12,
+   "boylam": 27.18,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRG-03",
@@ -2486,8 +2627,9 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Barbaros Mah., Urgan Sok., Bergama",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.12,
+   "boylam": 27.18,
+   "yaklasik": true
   },
   {
    "id": "PZR-BRG-04",
@@ -2498,8 +2640,9 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Barbaros Mah., Urgan Sok., Bergama",
-   "enlem": null,
-   "boylam": null
+   "enlem": 39.12,
+   "boylam": 27.18,
+   "yaklasik": true
   },
   {
    "id": "PZR-SLC-01",
@@ -2510,8 +2653,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Atatürk Mah., Pazaryeri Küme Evleri, Şehabettin Dede Cd., Selçuk",
-   "enlem": null,
-   "boylam": null
+   "enlem": 37.95,
+   "boylam": 27.37,
+   "yaklasik": true
   },
   {
    "id": "PZR-SLC-02",
@@ -2522,8 +2666,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Zafer Mah., Radovis Cd., Selçuk",
-   "enlem": null,
-   "boylam": null
+   "enlem": 37.95,
+   "boylam": 27.37,
+   "yaklasik": true
   },
   {
    "id": "PZR-SLC-03",
@@ -2534,8 +2679,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Cumhuriyet Mah., 5021 Sk., Selçuk",
-   "enlem": null,
-   "boylam": null
+   "enlem": 37.95,
+   "boylam": 27.37,
+   "yaklasik": true
   },
   {
    "id": "PZR-SLC-04",
@@ -2546,8 +2692,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Çamlık Mah., 437 Sk., Selçuk",
-   "enlem": null,
-   "boylam": null
+   "enlem": 37.95,
+   "boylam": 27.37,
+   "yaklasik": true
   },
   {
    "id": "PZR-SLC-05",
@@ -2558,8 +2705,9 @@
    "saat": "",
    "tur": "Semt pazarı",
    "adres": "Gökçealan Mah., 623 Sk., Selçuk",
-   "enlem": null,
-   "boylam": null
+   "enlem": 37.95,
+   "boylam": 27.37,
+   "yaklasik": true
   }
  ]
 }

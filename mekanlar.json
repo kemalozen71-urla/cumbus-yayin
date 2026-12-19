@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T19:38+03:00",
+ "guncelleme": "2026-12-19T09:58+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -3617,6 +3617,24 @@
    "web": "https://biletinial.com/tr-tr/mekan/rene-lokal-2",
    "enlem": 38.460416,
    "boylam": 27.216499,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0198",
+   "ad": "İzmir Sanat Merkezi (Kültürpark)",
+   "ilce": "Konak",
+   "semt": "Kültürpark",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sanat merkezi / sahne",
+   "adres": "Mimar Sinan Mah., Kültürpark 26 Ağustos Kapısı, 35220 Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.430469,27.146593",
+   "appleMaps": "https://maps.apple.com/?ll=38.430469,27.146593&q=%C4%B0zmir%20Sanat%20Merkezi",
+   "web": "https://www.bubilet.com.tr/mekan/izmir-sanat-merkezi",
+   "enlem": 38.430469,
+   "boylam": 27.146593,
    "durum": ""
   }
  ]
