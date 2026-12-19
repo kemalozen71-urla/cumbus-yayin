@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T22:10+03:00",
+ "guncelleme": "2026-12-19T22:46+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -1243,29 +1243,6 @@
    "kaynak": "Biletinial",
    "yasMin": 3,
    "yasMax": 10,
-   "altKategori": ""
-  },
-  {
-   "id": "izbb-5bf89783-add2-4566-a8d9-3502c0901926",
-   "ad": "İzmir Yeni Yıl Festivali",
-   "aciklama": "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! \n\nYeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. \nBu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!",
-   "kategori": "Konser",
-   "tur": "Konser, Genel",
-   "baslangic": "2026-12-19T15:00+03:00",
-   "bitis": "2026-12-19T22:30+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-14/e20a29fe-c27a-42a4-b8d1-da3dfc17e236-gcshqyrf.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
-   "mekanId": "IZM-0041",
-   "mekanMetni": "",
-   "acikKapali": "Duruma göre",
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "yasMin": null,
-   "yasMax": null,
    "altKategori": ""
   },
   {
