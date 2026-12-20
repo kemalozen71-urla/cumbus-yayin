@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T17:11:32+03:00",
+ "guncelleme": "2026-12-20T22:26:06+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -447,15 +447,6 @@
    "not": ""
   },
   {
-   "ad": "Baran Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Fatıh Cd.no.2/b Mordogan",
-   "telefon": "05543476742",
-   "enlem": 38.518282,
-   "boylam": 26.625497,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:00'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Tüzün Eczanesi",
    "ilce": "Narlıdere",
    "adres": "Yenikale Mah. Mithatpaşa Cad. No:108/b",
@@ -538,15 +529,6 @@
   },
   {
    "ad": "Ada Eczanesi",
-   "ilce": "Ürkmez",
-   "adres": "Bengiler Mah. 6202 Sok. No:9/a",
-   "telefon": "05057420060",
-   "enlem": 38.079522,
-   "boylam": 26.956146,
-   "not": "SAAT 19:00'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Ada Eczanesi",
    "ilce": "Urla-1",
    "adres": "Altıntaş Mah. Ahmet Besim Uyal Cad. No:4/d1",
    "telefon": "02327546126",
@@ -598,15 +580,6 @@
    "enlem": 38.396115,
    "boylam": 27.118336,
    "not": "* (24:00'DEN SONRA- BASIN SİTESİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Zeytinalanı Eczanesi",
-   "ilce": "Zeytinalanı",
-   "adres": "Ismet Inönü Cad.no:4/2 Zeytınalanı Mah.",
-   "telefon": "02327664043",
-   "enlem": 38.368004,
-   "boylam": 26.836762,
-   "not": "* (22:00'DEN SONRA- URLA-1 ) SAAT 22:00'A KADAR NÖBETÇİDİR"
   }
  ]
 }
