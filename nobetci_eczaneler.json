@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T14:50:50+03:00",
+ "guncelleme": "2026-12-21T17:54:22+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -84,15 +84,6 @@
    "telefon": "02322594829",
    "enlem": 38.393831,
    "boylam": 27.043861,
-   "not": ""
-  },
-  {
-   "ad": "Başkent Eczanesi",
-   "ilce": "Basın Sitesi",
-   "adres": "Basınsitesi Mah. 177/5 Sok. No:19/c",
-   "telefon": "02322446361",
-   "enlem": 38.397276,
-   "boylam": 27.105395,
    "not": ""
   },
   {
@@ -303,15 +294,6 @@
    "not": "* (24:00'DEN SONRA- BUCA 1) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Can Eczanesi",
-   "ilce": "Gaziemir",
-   "adres": "Atıf Bey Mh.6 Sk. No:10/c Gaziemir",
-   "telefon": "02322202202",
-   "enlem": 38.320959,
-   "boylam": 27.129734,
-   "not": ""
-  },
-  {
    "ad": "Mirac Eczanesi",
    "ilce": "Gediz",
    "adres": "Fırat Mah. 287/9 Sok. No:17/a",
@@ -384,6 +366,15 @@
    "not": ""
   },
   {
+   "ad": "Rıdvan Eczanesi",
+   "ilce": "Karşıyaka 3",
+   "adres": "Yalı Mah. 6418 Sok. No:58",
+   "telefon": "02323373335",
+   "enlem": 38.468504,
+   "boylam": 27.092002,
+   "not": ""
+  },
+  {
    "ad": "Paker Eczanesi",
    "ilce": "Karşıyaka 4",
    "adres": "1777 Sok.alı Alp Böke Cad.no:169",
@@ -420,12 +411,12 @@
    "not": ""
   },
   {
-   "ad": "Canan Eczanesi",
-   "ilce": "Menderes",
-   "adres": "Cüneyt Bey Mah. 683 Sok. No:1/a",
-   "telefon": "02327827876",
-   "enlem": 38.239369,
-   "boylam": 27.135488,
+   "ad": "Tarhan Eczanesi",
+   "ilce": "Menemen",
+   "adres": "Ş.ayşan Aksoy Cd. No:6/a",
+   "telefon": "02328323074",
+   "enlem": 38.610163,
+   "boylam": 27.069524,
    "not": ""
   },
   {
@@ -445,6 +436,15 @@
    "enlem": 38.398983,
    "boylam": 27.079653,
    "not": ""
+  },
+  {
+   "ad": "Aras Eczanesi",
+   "ilce": "Mordoğan",
+   "adres": "Mordoğan Mah. Namık Kemal Cad. No:51/a",
+   "telefon": "02327755505",
+   "enlem": 38.508136,
+   "boylam": 26.625728,
+   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Günebakan Eczanesi",
@@ -528,24 +528,6 @@
    "not": ""
   },
   {
-   "ad": "Tercan Eczanesi",
-   "ilce": "Torbalı",
-   "adres": "Metropolis Bulv. Torbalı Mah.no:52/a-35",
-   "telefon": "02328554240",
-   "enlem": 38.175061,
-   "boylam": 27.350608,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Nurefşan Eczanesi",
-   "ilce": "Torbalı",
-   "adres": "Muratbey Mah. İbrahim Kesici Cad. No:55/b",
-   "telefon": "02322025021",
-   "enlem": 38.145745,
-   "boylam": 27.357145,
-   "not": ""
-  },
-  {
    "ad": "Ulus Eczanesi",
    "ilce": "Üçyol",
    "adres": "277 Sokak No:72/a Üçyol Konak",
@@ -571,6 +553,15 @@
    "enlem": 38.322595,
    "boylam": 26.766954,
    "not": ""
+  },
+  {
+   "ad": "Umut Eczanesi",
+   "ilce": "Urla-2",
+   "adres": "Denizli Mah. 113 Sok. No:6/a",
+   "telefon": "02327554249",
+   "enlem": 38.390722,
+   "boylam": 26.747033,
+   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Yenice Eczanesi",
