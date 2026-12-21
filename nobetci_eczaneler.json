@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T22:58:43+03:00",
+ "guncelleme": "2026-12-21T03:21:01+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -31,33 +31,6 @@
    "enlem": 38.426146,
    "boylam": 27.139318,
    "not": ""
-  },
-  {
-   "ad": "Esra Bay Eczanesi",
-   "ilce": "Altındağ",
-   "adres": "Serintepe Mh. 4304 Sk. No:27/1a",
-   "telefon": "05537885852",
-   "enlem": 38.423822,
-   "boylam": 27.196828,
-   "not": "* (24:00'DEN SONRA- ÇAMDİBİ ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Aslan Eczanesi",
-   "ilce": "Atatürk-osmangazi",
-   "adres": "İnönü Mah. Turgutreis Cad. No:47/a",
-   "telefon": "02323514901",
-   "enlem": 38.484358,
-   "boylam": 27.208351,
-   "not": "* (24:00'DEN SONRA- BORNOVA 3 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Atacan Eczanesi",
-   "ilce": "Atatürk-osmangazi",
-   "adres": "Yavuz Cd.no:268/a Osmangazı Mah.bayraklı",
-   "telefon": "05443460091",
-   "enlem": 38.474443,
-   "boylam": 27.185696,
-   "not": "* (24:00'DEN SONRA- BORNOVA 3 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Türker Eczanesi",
@@ -123,15 +96,6 @@
    "not": ""
   },
   {
-   "ad": "İncir Eczanesi",
-   "ilce": "Beydağ",
-   "adres": "Atatürk Mah. Yusuf Doğan Cad. No:21",
-   "telefon": "02325929810",
-   "enlem": 38.085121,
-   "boylam": 28.20933,
-   "not": "* (01:00'DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Cadde Eczanesi",
    "ilce": "Bornova 1",
    "adres": "Gençlık Cad. No:23/a",
@@ -157,15 +121,6 @@
    "enlem": 38.457548,
    "boylam": 27.177023,
    "not": ""
-  },
-  {
-   "ad": "Mevlana Şifa Eczanesi",
-   "ilce": "Bornova 4",
-   "adres": "Mevlana M. 1727 Sk. No:46/a",
-   "telefon": "02323744411",
-   "enlem": 38.448597,
-   "boylam": 27.233137,
-   "not": "* (24:00'DEN SONRA- BORNOVA-1) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Rümeysa Harman Eczanesi",
@@ -213,15 +168,6 @@
    "not": ""
   },
   {
-   "ad": "Canan Eczanesi",
-   "ilce": "Çeşme",
-   "adres": "Ilıca Mh.5065 Sk. No:54/a",
-   "telefon": "02327231481",
-   "enlem": 38.304801,
-   "boylam": 26.364605,
-   "not": "SAAT 23:00'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Çağatay Eczanesi",
    "ilce": "Çeşme",
    "adres": "16 Eylül Mah. 2001 Sok. No:15/c",
@@ -238,15 +184,6 @@
    "enlem": 38.500364,
    "boylam": 27.051285,
    "not": ""
-  },
-  {
-   "ad": "Begüm Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Uğur Mumcu Mh. 8968/1 Sk. No:1/a",
-   "telefon": "02328392233",
-   "enlem": 38.522667,
-   "boylam": 27.043334,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Lilyum Eczanesi",
@@ -292,42 +229,6 @@
    "enlem": 38.32673,
    "boylam": 27.131663,
    "not": ""
-  },
-  {
-   "ad": "Onar Eczanesi",
-   "ilce": "Gediz",
-   "adres": "Göksu Mah. 679/18 Sok. No:37-39/b",
-   "telefon": "02322751235",
-   "enlem": 38.366716,
-   "boylam": 27.146834,
-   "not": "* (01:00'DEN SONRA- ŞİRİNYER )"
-  },
-  {
-   "ad": "Irmak Eczanesi",
-   "ilce": "Gültepe",
-   "adres": "Zeybek Mah. 2388 Sok. No:4/a",
-   "telefon": "02324578080",
-   "enlem": 38.415934,
-   "boylam": 27.172843,
-   "not": "* (24:00'DEN SONRA- YENİŞEHİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Yasaroglu Eczanesi",
-   "ilce": "Gümüşpala",
-   "adres": "1847/27 Sok. No:9/a",
-   "telefon": "02323633904",
-   "enlem": 38.479488,
-   "boylam": 27.119352,
-   "not": "* (24:00'DEN SONRA - KARŞIYAKA 4 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Hoşcan Eczanesi",
-   "ilce": "Güzelbahçe",
-   "adres": "Mustafa Kemal Paşa Mah. 2730 Sok. No:23/a",
-   "telefon": "05330741002",
-   "enlem": 38.350029,
-   "boylam": 26.867249,
-   "not": "* (24:00'DEN SONRA- NARLIDERE - URLA-1) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Utku Naz Eczanesi",
@@ -429,15 +330,6 @@
    "not": ""
   },
   {
-   "ad": "Nil Sel Eczanesi",
-   "ilce": "Menemen 2",
-   "adres": "30 Ağustos Mah. 7124 Sok. No:4fd",
-   "telefon": "02329990353",
-   "enlem": 38.553066,
-   "boylam": 27.049792,
-   "not": "* (24:00'DEN SONRA- MENEMEN) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Mucize Eczanesi",
    "ilce": "Mithatpaşa",
    "adres": "Mehmet Ali Akman Mah. Gürsel Aksel Bulvarı No:49/a",
@@ -454,24 +346,6 @@
    "enlem": 38.394162,
    "boylam": 27.014041,
    "not": ""
-  },
-  {
-   "ad": "Yılmaz Eczanesi",
-   "ilce": "Pınarbaşı",
-   "adres": "Pınarbası Meyd. No:8/a",
-   "telefon": "02324790022",
-   "enlem": 38.427995,
-   "boylam": 27.266125,
-   "not": "* (24:00'DEN SONRA- ÇAMDİBİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Yeni Melike Eczanesi",
-   "ilce": "Sarnıç",
-   "adres": "B.menderes Cad. 121/f Sarnıç",
-   "telefon": "02322811492",
-   "enlem": 38.29835,
-   "boylam": 27.173296,
-   "not": "* (24:00'DEN SONRA- GAZİEMİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "İlkcan Eczanesi",
@@ -501,15 +375,6 @@
    "not": ""
   },
   {
-   "ad": "Cumhuriyet Eczanesi",
-   "ilce": "Torbalı",
-   "adres": "Cumhuriyet Mah. 2026 Sok. No:7/4a(halk Yapı Hacı Nurşen Hüsnü Ay Cami Karşısı)",
-   "telefon": "02328561997",
-   "enlem": 38.161567,
-   "boylam": 27.348407,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Güleryüz Eczanesi",
    "ilce": "Torbalı",
    "adres": "Muratbey Mah. Atilla Sunar Cad. No:51/a",
@@ -537,24 +402,6 @@
    "not": ""
   },
   {
-   "ad": "Urla Özlem Eczanesi",
-   "ilce": "Urla-2",
-   "adres": "İskele Mah. 2124 Sok. No:1/a",
-   "telefon": "02327523636",
-   "enlem": 38.362531,
-   "boylam": 26.772419,
-   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Akpınar Eczanesi",
-   "ilce": "Yeni Foça",
-   "adres": "Mustafa Kemal Atatürk Mh.izmir Cd. No:77 Foça İzmir",
-   "telefon": "02328148200",
-   "enlem": 38.738668,
-   "boylam": 26.839345,
-   "not": "* (24:00'DEN SONRA- ESKİ FOÇA) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Yeni Şakran Eczanesi",
    "ilce": "Yeni Şakran",
    "adres": "Sayfıye Mah. N.kemal Cad. No:79/b",
@@ -571,15 +418,6 @@
    "enlem": 38.423225,
    "boylam": 27.160348,
    "not": ""
-  },
-  {
-   "ad": "Umut Eczanesi",
-   "ilce": "Yeşilyurt",
-   "adres": "Doğanay Mah. Uluönder Cad. No:83/a",
-   "telefon": "02322567074",
-   "enlem": 38.396115,
-   "boylam": 27.118336,
-   "not": "* (24:00'DEN SONRA- BASIN SİTESİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   }
  ]
 }
