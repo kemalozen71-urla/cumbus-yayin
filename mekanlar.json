@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T22:57+03:00",
+ "guncelleme": "2026-12-21T05:11+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -662,20 +662,21 @@
   {
    "id": "IZM-0037",
    "ad": "Bayetav Sanat",
-   "ilce": "",
+   "ilce": "Bornova",
    "semt": "",
    "acikKapali": "Kapalı",
    "kategori": "Kültür-Sanat",
    "tur": "Sanat merkezi / atölye",
-   "adres": "",
+   "adres": "Erzene Mah. 80. Sk. No:26, Bornova",
    "telefon": "",
    "ulasim": "",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bayetav%20Sanat%2C%20%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Bayetav%20Sanat&address=%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": null,
-   "boylam": null,
-   "durum": "Açık (web teyitli)"
+   "enlem": 38.466,
+   "boylam": 27.22,
+   "durum": "Açık (web teyitli)",
+   "konumYaklasik": true
   },
   {
    "id": "IZM-0038",
@@ -3635,6 +3636,43 @@
    "web": "https://www.bubilet.com.tr/mekan/izmir-sanat-merkezi",
    "enlem": 38.430469,
    "boylam": 27.146593,
+   "durum": ""
+  },
+  {
+   "id": "IZM-0199",
+   "ad": "No238 Bağımsız Sanat Alanı",
+   "ilce": "Konak",
+   "semt": "Alsancak",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Bağımsız sanat alanı / galeri",
+   "adres": "Alsancak, 1454 Sk. No:22/A, Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=No238%20Ba%C4%9F%C4%B1ms%C4%B1z%20Sanat%20Alan%C4%B1%2C%20Alsancak%2C%201454%20Sk.%20No%3A22/A%2C%20Konak%2C%20%C4%B0zmir",
+   "appleMaps": "https://maps.apple.com/?q=No238%20Ba%C4%9F%C4%B1ms%C4%B1z%20Sanat%20Alan%C4%B1&address=Alsancak%2C%201454%20Sk.%20No%3A22/A%2C%20Konak%2C%20%C4%B0zmir",
+   "web": "",
+   "enlem": 38.418,
+   "boylam": 27.129,
+   "durum": "Açık",
+   "konumYaklasik": true
+  },
+  {
+   "id": "IZM-0200",
+   "ad": "Penguen Kültür Sanat Bistro & Comedy Club",
+   "ilce": "Bayraklı",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Komedi kulübü / bistro",
+   "adres": "Adalet Mah. Manas Blv. Yanyolu No:47, 35530 Bayraklı",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.453898,27.176546",
+   "appleMaps": "https://maps.apple.com/?ll=38.453898,27.176546&q=Penguen%20K%C3%BClt%C3%BCr%20Sanat%20Bistro%20%26%20Comedy%20Club",
+   "web": "https://www.bubilet.com.tr/mekan/penguen-kultur-sanat-bistro-comedy-club",
+   "enlem": 38.453898,
+   "boylam": 27.176546,
    "durum": ""
   }
  ]
