@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T05:00+03:00",
+ "guncelleme": "2026-12-22T07:43+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -2183,13 +2183,12 @@
    "adres": "Büyük Park içi, Bornova",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bornova%20Ayfer%20Feray%20A%C3%A7%C4%B1khava%20Tiyatrosu%2C%20B%C3%BCy%C3%BCk%20Park%20i%C3%A7i%2C%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Bornova%20Ayfer%20Feray%20A%C3%A7%C4%B1khava%20Tiyatrosu&address=B%C3%BCy%C3%BCk%20Park%20i%C3%A7i%2C%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.462943,27.216569",
+   "appleMaps": "https://maps.apple.com/?ll=38.462943,27.216569&q=Bornova%20Ayfer%20Feray%20A%C3%A7%C4%B1khava%20Tiyatrosu",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.462943,
+   "boylam": 27.216569,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0120",
@@ -2385,13 +2384,12 @@
    "adres": "Port Bornova, 372/32 Sk., Kazımdirik, 35030 Bornova",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=KALT%20Performance%20Hall%2C%20Port%20Bornova%2C%20372%2F32%20Sk.%2C%20Kaz%C4%B1mdirik%2C%2035030%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=KALT%20Performance%20Hall&address=Port%20Bornova%2C%20372%2F32%20Sk.%2C%20Kaz%C4%B1mdirik%2C%2035030%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.447825,27.20704",
+   "appleMaps": "https://maps.apple.com/?ll=38.447825,27.20704&q=KALT%20Performance%20Hall",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.447825,
+   "boylam": 27.20704,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0131",
@@ -2494,13 +2492,12 @@
    "adres": "Alsancak 1453 Sk. No:18, 35220 Konak",
    "telefon": "0530 575 23 96",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bios%2C%20Alsancak%201453%20Sk.%20No%3A18%2C%2035220%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Bios&address=Alsancak%201453%20Sk.%20No%3A18%2C%2035220%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.437216,27.142506",
+   "appleMaps": "https://maps.apple.com/?ll=38.437216,27.142506&q=Bios",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.437216,
+   "boylam": 27.142506,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0137",
@@ -2568,13 +2565,12 @@
    "adres": "Güneşli Mah. Eşrefpaşa Cad. No:408, 35240 Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paribu%20Cineverse%20%C4%B0zmir%20Park%2C%20G%C3%BCne%C5%9Fli%20Mah.%20E%C5%9Frefpa%C5%9Fa%20Cad.%20No%3A408%2C%2035240%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Paribu%20Cineverse%20%C4%B0zmir%20Park&address=G%C3%BCne%C5%9Fli%20Mah.%20E%C5%9Frefpa%C5%9Fa%20Cad.%20No%3A408%2C%2035240%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.40334,27.12943",
+   "appleMaps": "https://maps.apple.com/?ll=38.40334,27.12943&q=Paribu%20Cineverse%20%C4%B0zmir%20Park",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.40334,
+   "boylam": 27.12943,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0141",
@@ -2587,13 +2583,12 @@
    "adres": "Optimum İzmir AVM, Akçay Cad. No:101, 35410 Gaziemir",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paribu%20Cineverse%20Optimum%20%C4%B0zmir%2C%20Optimum%20%C4%B0zmir%20AVM%2C%20Ak%C3%A7ay%20Cad.%20No%3A101%2C%2035410%20Gaziemir%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Paribu%20Cineverse%20Optimum%20%C4%B0zmir&address=Optimum%20%C4%B0zmir%20AVM%2C%20Ak%C3%A7ay%20Cad.%20No%3A101%2C%2035410%20Gaziemir%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.338133,27.134743",
+   "appleMaps": "https://maps.apple.com/?ll=38.338133,27.134743&q=Paribu%20Cineverse%20Optimum%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.32,
-   "boylam": 27.13,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.338133,
+   "boylam": 27.134743,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0142",
@@ -2625,13 +2620,12 @@
    "adres": "Adalet Mah. Manas Blv. No:47, Bayraklı",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Folkart%20Cinema%20Pink%2C%20Adalet%20Mah.%20Manas%20Blv.%20No%3A47%2C%20Bayrakl%C4%B1%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Folkart%20Cinema%20Pink&address=Adalet%20Mah.%20Manas%20Blv.%20No%3A47%2C%20Bayrakl%C4%B1%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.45342,27.17762",
+   "appleMaps": "https://maps.apple.com/?ll=38.45342,27.17762&q=Folkart%20Cinema%20Pink",
    "web": "",
-   "enlem": 38.462,
-   "boylam": 27.165,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.45342,
+   "boylam": 27.17762,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0144",
@@ -2662,13 +2656,12 @@
    "adres": "Konak Pier Alışveriş Merkezi, 35260 Konak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Konak%20Pier%20AVM%20Sinemas%C4%B1%2C%20Konak%20Pier%20Al%C4%B1%C5%9Fveri%C5%9F%20Merkezi%2C%2035260%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Konak%20Pier%20AVM%20Sinemas%C4%B1&address=Konak%20Pier%20Al%C4%B1%C5%9Fveri%C5%9F%20Merkezi%2C%2035260%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.42259,27.13045",
+   "appleMaps": "https://maps.apple.com/?ll=38.42259,27.13045&q=Konak%20Pier%20AVM%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.42259,
+   "boylam": 27.13045,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0146",
@@ -2681,13 +2674,12 @@
    "adres": "Park Bornova AVM, Ankara Asfaltı No:192, Bornova",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Park%20Bornova%20AVM%20Sinemas%C4%B1%2C%20Park%20Bornova%20AVM%2C%20Ankara%20Asfalt%C4%B1%20No%3A192%2C%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Park%20Bornova%20AVM%20Sinemas%C4%B1&address=Park%20Bornova%20AVM%2C%20Ankara%20Asfalt%C4%B1%20No%3A192%2C%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.456832,27.246929",
+   "appleMaps": "https://maps.apple.com/?ll=38.456832,27.246929&q=Park%20Bornova%20AVM%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.456832,
+   "boylam": 27.246929,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0147",
@@ -3067,13 +3059,12 @@
    "adres": "Yalı Mah. 6522 Sk. No:3 (Hilltown AVM), 35550 Karşıyaka",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paribu%20Cineverse%20Hilltown%2C%206522%20Sk.%20No%3A3%2C%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Paribu%20Cineverse%20Kar%C5%9F%C4%B1yaka%20Hilltown&address=6522%20Sk.%20No%3A3%2C%20Yal%C4%B1%2C%20Kar%C5%9F%C4%B1yaka%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.477834,27.075041",
+   "appleMaps": "https://maps.apple.com/?ll=38.477834,27.075041&q=Paribu%20Cineverse%20Kar%C5%9F%C4%B1yaka%20Hilltown",
    "web": "https://www.paribucineverse.com",
-   "enlem": 38.46,
-   "boylam": 27.11,
-   "durum": "Aktif (Beyazperde'de seans var)",
-   "konumYaklasik": true
+   "enlem": 38.477834,
+   "boylam": 27.075041,
+   "durum": "Aktif (Beyazperde'de seans var)"
   },
   {
    "id": "IZM-0168",
@@ -3286,13 +3277,12 @@
    "adres": "Yeni Mh. Zafer Cd. No:69, Urla",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Avlu%20Urla%2C%20Yeni%20Mh.%20Zafer%20Cd.%20No%3A69%2C%20Urla%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Avlu%20Urla&address=Yeni%20Mh.%20Zafer%20Cd.%20No%3A69%2C%20Urla%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.322038,26.764839",
+   "appleMaps": "https://maps.apple.com/?ll=38.322038,26.764839&q=Avlu%20Urla",
    "web": "",
-   "enlem": 38.32,
-   "boylam": 26.765,
-   "durum": "Aktif (Kasım–Aralık 2026 etkinlik)",
-   "konumYaklasik": true
+   "enlem": 38.322038,
+   "boylam": 26.764839,
+   "durum": "Aktif (Kasım–Aralık 2026 etkinlik)"
   },
   {
    "id": "IZM-0180",

@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T05:00+03:00",
+ "guncelleme": "2026-12-22T07:43+03:00",
  "sehir": "İzmir",
  "yerler": [
   {
@@ -27,7 +27,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-06",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.418865,27.138691",
    "appleMaps": "https://maps.apple.com/?ll=38.418865,27.138691&q=Agora%20%C3%96ren%20Yeri"
@@ -87,7 +87,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-07",
+   "sonKontrol": "2026-12-22",
    "kaynak": "Konum: OpenStreetMap (konum_onbellek.json) (IZM-0161); adres mekanlar.csv",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.408629,27.117479",
    "appleMaps": "https://maps.apple.com/?ll=38.408629,27.117479&q=Tarihi%20Asans%C3%B6r"
@@ -177,7 +177,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-06",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com) 'Efes' (alanın genel konumu, giriş kapısı değil)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=37.939671,27.342203",
    "appleMaps": "https://maps.apple.com/?ll=37.939671,27.342203&q=Efes%20%C3%96ren%20Yeri"
@@ -207,7 +207,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-06",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=37.948994,27.367854",
    "appleMaps": "https://maps.apple.com/?ll=37.948994,27.367854&q=Efes%20M%C3%BCzesi"
@@ -237,7 +237,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-10",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bergama%20Akropol%C3%BC%20Bergama%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Bergama%20Akropol%C3%BC%20Bergama%20İzmir"
@@ -267,7 +267,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-10",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com) 'Asklepion Antik Tiyatrosu' (alan içi)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.119492,27.165113",
    "appleMaps": "https://maps.apple.com/?ll=39.119492,27.165113&q=Bergama%20Asklepion"
@@ -297,7 +297,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-10",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.116493,27.176203",
    "appleMaps": "https://maps.apple.com/?ll=39.116493,27.176203&q=Bergama%20M%C3%BCzesi"
@@ -327,7 +327,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-10",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı (https://kulturenvanteri.com/yer/izmir-arkeoloji-muzesi-2/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.413933,27.128016",
    "appleMaps": "https://maps.apple.com/?ll=38.413933,27.128016&q=%C4%B0zmir%20Arkeoloji%20M%C3%BCzesi"
@@ -357,7 +357,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-06",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı (https://kulturenvanteri.com/en/yer/klazomenai/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.371976,26.78637",
    "appleMaps": "https://maps.apple.com/?ll=38.371976,26.78637&q=Klazomenai%20%C3%96ren%20Yeri"
@@ -387,7 +387,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-06",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı (https://kulturenvanteri.com/en/yer/teos/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.178791,26.786943",
    "appleMaps": "https://maps.apple.com/?ll=38.178791,26.786943&q=Teos%20%C3%96ren%20Yeri"
@@ -417,7 +417,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-06",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB müze/örenyeri tarife listesi (alomaliye.com kopyası, 2027 listesi); Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı (https://kulturenvanteri.com/en/yer/cesme-kalesi/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.32354,26.303162",
    "appleMaps": "https://maps.apple.com/?ll=38.32354,26.303162&q=%C3%87e%C5%9Fme%20Kalesi%20ve%20%C3%87e%C5%9Fme%20M%C3%BCzesi"
@@ -447,7 +447,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-11-29",
+   "sonKontrol": "2026-12-22",
    "kaynak": "mekanlar.csv IZM-0041 (adres ve koordinat)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.42778,27.14472",
    "appleMaps": "https://maps.apple.com/?ll=38.42778,27.14472&q=K%C3%BClt%C3%BCrpark"
@@ -476,8 +476,8 @@
    "web": "",
    "gorsel": null,
    "durum": "",
-   "uyari": "",
-   "sonKontrol": "2026-11-29",
+   "uyari": "Temmuz 2026'dan beri piknik alanlarında yenileme çalışması sürüyor (alan kapatılmadı); mangal yasak, 00:00'dan sonra giriş yok (22.12.2026 kontrol).",
+   "sonKontrol": "2026-12-22",
    "kaynak": "Konum: OpenStreetMap (konum_onbellek.json) (IZM-0047)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.410353,27.060896",
    "appleMaps": "https://maps.apple.com/?ll=38.410353,27.060896&q=%C4%B0nciralt%C4%B1%20Kent%20Orman%C4%B1"
@@ -537,7 +537,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-07",
+   "sonKontrol": "2026-12-22",
    "kaynak": "Visit İzmir (testvisitizmir.izmir.bel.tr/en/Destinasyon/12074) tarihçe; Konum: OpenStreetMap (konum_onbellek.json) (IZM-0006)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.42498,27.137918",
    "appleMaps": "https://maps.apple.com/?ll=38.42498,27.137918&q=Ahmet%20Piri%C5%9Ftina%20Kent%20Ar%C5%9Fivi%20ve%20M%C3%BCzesi%20%28AP%C4%B0KAM%29"
@@ -567,7 +567,7 @@
    "gorsel": null,
    "durum": "Geçici kapalı",
    "uyari": "30 Temmuz 2026 duyurusu: onarım ve teşhir düzenlemesi için geçici olarak kapalı; açılış tarihi açıklanmadı",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); KTB İzmir İl Kültür Turizm duyurusu 30.07.2026 (https://izmir.ktb.gov.tr/EN-461070/announcement-regarding-izmir-ataturk-museum.html); ücret: KTB İzmir giriş tarifesi; koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0zmir%20Atat%C3%BCrk%20M%C3%BCzesi%20Konak%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=%C4%B0zmir%20Atat%C3%BCrk%20M%C3%BCzesi%20Konak%20İzmir"
@@ -597,7 +597,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-12",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB İzmir giriş tarifesi (izmir.ktb.gov.tr EN-400710); Konum: OpenStreetMap (konum_onbellek.json, IZM-0108)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.436287,27.148215",
    "appleMaps": "https://maps.apple.com/?ll=38.436287,27.148215&q=Museum%20%C4%B0zmir%20K%C3%BClt%C3%BCr%20ve%20Sanat%20Fabrikas%C4%B1%20%28Arkeoloji%20ve%20Etnografya%20M%C3%BCzesi%29"
@@ -657,7 +657,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-10",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB İzmir giriş tarifesi; Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı, Ayasuluk Kalesi (https://kulturenvanteri.com/en/yer/ayasuluk-kalesi/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=37.955436,27.368087",
    "appleMaps": "https://maps.apple.com/?ll=37.955436,27.368087&q=St.%20Jean%20An%C4%B1t%C4%B1%20ve%20Ayasuluk%20Kalesi"
@@ -687,7 +687,7 @@
    "gorsel": null,
    "durum": "Geçici kapalı",
    "uyari": "24 Ocak 2025’ten beri çevre düzenlemesi nedeniyle kapalı; açılış tarihi açıklanmadı",
-   "sonKontrol": "2026-12-10",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); Müzekart: KTB İzmir giriş tarifesi; Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı (https://kulturenvanteri.com/en/yer/kizil-avlu/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.12187,27.183681",
    "appleMaps": "https://maps.apple.com/?ll=39.12187,27.183681&q=Bergama%20K%C4%B1z%C4%B1l%20Avlu"
@@ -837,7 +837,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-12",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM, 12.12.2026); Müzekart: KTB İzmir giriş tarifesi (EN-400710); Konum: Kültür Envanteri (kulturenvanteri.com) harita bağlantısı (https://kulturenvanteri.com/en/yer/cakiraga-konagi/)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.255997,28.065184",
    "appleMaps": "https://maps.apple.com/?ll=38.255997,28.065184&q=Birgi%20%C3%87ak%C4%B1ra%C4%9Fa%20Kona%C4%9F%C4%B1"
@@ -850,7 +850,7 @@
    "semt": "",
    "acikKapali": "Açık",
    "aciklama": "Torbalı yakınlarında tepe üzerinde İon kenti; tiyatro, hamam ve agora kalıntıları. Giriş ücretsiz.",
-   "saatler": "Yaz: 08:30–19:00, gişe 18:00 (KTB 2025 yaz tablosu); kış saati yayımlanmadı.",
+   "saatler": "Yaz (1 Nisan–1 Ekim): 08:30–19:00, gişe 18:00. Kış (1 Ekim–1 Nisan): 08:30–17:30, gişe 17:00.",
    "kapaliGunler": "",
    "ucret": "Ücretsiz",
    "muzekart": "Gerekmez (ücretsiz)",
@@ -867,7 +867,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-11-30",
+   "sonKontrol": "2026-12-22",
    "kaynak": "KTB İzmir ziyaret saatleri (EN-400711) ve giriş tarifesi (EN-400710); koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Metropolis%20Antik%20Kenti%20Torbal%C4%B1%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Metropolis%20Antik%20Kenti%20Torbal%C4%B1%20İzmir"
@@ -880,7 +880,7 @@
    "semt": "",
    "acikKapali": "Açık",
    "aciklama": "Apollon kehanet merkezi Klaros'un tapınak ve sunak kalıntıları; Ahmetbeyli yakınında. Giriş ücretsiz.",
-   "saatler": "Yaz: 08:30–19:00, gişe 18:00 (KTB 2025 yaz tablosu); kış saati yayımlanmadı.",
+   "saatler": "Yaz (1 Nisan–1 Ekim): 08:30–19:00, gişe 18:00. Kış (1 Ekim–1 Nisan): 08:30–17:30, gişe 17:30.",
    "kapaliGunler": "",
    "ucret": "Ücretsiz",
    "muzekart": "Gerekmez (ücretsiz)",
@@ -897,7 +897,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-11-30",
+   "sonKontrol": "2026-12-22",
    "kaynak": "KTB İzmir ziyaret saatleri (EN-400711) ve giriş tarifesi (EN-400710); koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Klaros%20Antik%20Kenti%20Menderes%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Klaros%20Antik%20Kenti%20Menderes%20İzmir"
@@ -927,7 +927,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-07",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Rekreasyon ve Spor Alanları sayfası (https://www.izmir.bel.tr/RecreationAndSportsAreas/298/91/en); oyun alanları: Yeni Bakış 12.04.2025; koordinat bulunamadı Konum: Visit İzmir (visitizmir.org/en/Destinasyon/8114) Google Maps yol tarifi bağlantısı (7.12.2026).",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.467586,27.208059",
    "appleMaps": "https://maps.apple.com/?ll=38.467586,27.208059&q=A%C5%9F%C4%B1k%20Veysel%20Rekreasyon%20Alan%C4%B1"
@@ -1017,7 +1017,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-11-30",
+   "sonKontrol": "2026-12-22",
    "kaynak": "Saatler: Karar 14.09.2026 (https://www.karar.com/sehir-haberleri/dogal-yasam-parkinda-kis-saati-uygulamasi-basliyor-2071846); İzBB Rekreasyon ve Spor Alanları sayfası (https://www.izmir.bel.tr/RecreationAndSportsAreas/298/91/en); Konum: Wikipedia (İzmir Wildlife Park); ücret doğrulanmadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.49111,26.96361",
    "appleMaps": "https://maps.apple.com/?ll=38.49111,26.96361&q=%C4%B0zmir%20Do%C4%9Fal%20Ya%C5%9Fam%20Park%C4%B1"
@@ -1167,7 +1167,7 @@
    "gorsel": null,
    "durum": "Açık",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (KTB Kültür Varlıkları ve Müzeler GM); koleksiyon: KTB İzmir (https://izmir.ktb.gov.tr/EN-240795/odemis-museum.html); Konum: Wikipedia 'Ödemiş Museum' (ilçe merkezinin doğusu, 310 yolu üzeri; resmi kaynaktan teyit edilmedi)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.22806,27.98917",
    "appleMaps": "https://maps.apple.com/?ll=38.22806,27.98917&q=%C3%96demi%C5%9F%20M%C3%BCzesi"
@@ -1197,7 +1197,7 @@
    "gorsel": null,
    "durum": "Geçici kapalı",
    "uyari": "Haziran 2020'den beri yapısal sorunlar nedeniyle kapalı; yeni müze binası inşaatı sürüyor, açılış tarihi açıklanmadı (KTB, 5.12.2026 kontrol).",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "turkishmuseums.com (kapanış 22.06.2020); KTB İzmir (https://izmir.ktb.gov.tr/EN-240796/tire-museum.html); KTB İzmir ziyaret saatleri tablosu (https://izmir.ktb.gov.tr/EN-400711/izmir-province-visiting-hours-for-museums-and-antique-c-.html) 'ziyarete kapalı'; adres: İzBB Müzeler sayfası; koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tire%20M%C3%BCzesi%20Tire%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Tire%20M%C3%BCzesi%20Tire%20İzmir"
@@ -1227,7 +1227,7 @@
    "gorsel": null,
    "durum": "Geçici kapalı",
    "uyari": "KTB İzmir'in 2025 saat tablosunda 'ziyarete kapalı' görünüyor; açılış tarihi açıklanmadı.",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "KTB İzmir (https://izmir.ktb.gov.tr/EN-240790/izmir-history-and-art-museum.html); KTB İzmir ziyaret saatleri tablosu (https://izmir.ktb.gov.tr/EN-400711/izmir-province-visiting-hours-for-museums-and-antique-c-.html); adres: İzBB Müzeler sayfası; koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.436207,27.14816",
    "appleMaps": "https://maps.apple.com/?ll=38.436207,27.14816&q=%C4%B0zmir%20Tarih%20ve%20Sanat%20M%C3%BCzesi"
@@ -1257,7 +1257,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.435799,27.141981",
    "appleMaps": "https://maps.apple.com/?ll=38.435799,27.141981&q=%C4%B0zmir%20Maske%20M%C3%BCzesi"
@@ -1287,7 +1287,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı; kapalı gün sayfada yok",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.413475,27.12677",
    "appleMaps": "https://maps.apple.com/?ll=38.413475,27.12677&q=%C3%9Cmran%20Baradan%20Oyun%20ve%20Oyuncak%20M%C3%BCzesi"
@@ -1317,7 +1317,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.421097,27.142324",
    "appleMaps": "https://maps.apple.com/?ll=38.421097,27.142324&q=%C4%B0zmir%20Kad%C4%B1n%20M%C3%BCzesi"
@@ -1347,7 +1347,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0zmir%20Ticaret%20Tarihi%20M%C3%BCzesi%20Konak%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=%C4%B0zmir%20Ticaret%20Tarihi%20M%C3%BCzesi%20Konak%20İzmir"
@@ -1377,7 +1377,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı; kapı numarası yok",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%9CZ%C4%B0KSEV%20M%C3%BCzik%20M%C3%BCzesi%20ve%20Ses%20K%C3%BCt%C3%BCphanesi%20Konak%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=M%C3%9CZ%C4%B0KSEV%20M%C3%BCzik%20M%C3%BCzesi%20ve%20Ses%20K%C3%BCt%C3%BCphanesi%20Konak%20İzmir"
@@ -1407,7 +1407,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.458349,27.113405",
    "appleMaps": "https://maps.apple.com/?ll=38.458349,27.113405&q=Latife%20Han%C4%B1m%20K%C3%B6%C5%9Fk%C3%BC%20An%C4%B1%20Evi"
@@ -1437,7 +1437,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamza%20R%C3%BCstem%20Foto%C4%9Frafevi%20Kar%C5%9F%C4%B1yaka%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Hamza%20R%C3%BCstem%20Foto%C4%9Frafevi%20Kar%C5%9F%C4%B1yaka%20İzmir"
@@ -1467,7 +1467,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı; kapalı gün sayfada yok",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0nciralt%C4%B1%20Deniz%20M%C3%BCzesi%20Bal%C3%A7ova%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=%C4%B0nciralt%C4%B1%20Deniz%20M%C3%BCzesi%20Bal%C3%A7ova%20İzmir"
@@ -1497,7 +1497,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.462157,27.219699",
    "appleMaps": "https://maps.apple.com/?ll=38.462157,27.219699&q=Ege%20%C3%9Cniversitesi%20Tabiat%20Tarihi%20M%C3%BCzesi"
@@ -1527,7 +1527,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı; Visit İzmir tarihi yerler listesinde 'Çamlık Train Station' (https://www.visitizmir.org/en/Category/14/0/w)",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87aml%C4%B1k%20Buharl%C4%B1%20Lokomotif%20M%C3%BCzesi%20Sel%C3%A7uk%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=%C3%87aml%C4%B1k%20Buharl%C4%B1%20Lokomotif%20M%C3%BCzesi%20Sel%C3%A7uk%20İzmir"
@@ -1557,7 +1557,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kemalpa%C5%9Fa%20%C3%9Cmran%20Baradan%20G%C3%BCzel%20Sanatlar%20M%C3%BCzesi%20Kemalpa%C5%9Fa%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Kemalpa%C5%9Fa%20%C3%9Cmran%20Baradan%20G%C3%BCzel%20Sanatlar%20M%C3%BCzesi%20Kemalpa%C5%9Fa%20İzmir"
@@ -1587,7 +1587,7 @@
    "gorsel": null,
    "durum": "",
    "uyari": "",
-   "sonKontrol": "2026-12-05",
+   "sonKontrol": "2026-12-22",
    "kaynak": "İzBB Müzeler sayfası (https://www.izmir.bel.tr/en/museums/522/3195), tarihsiz; saat ve kapalı gün bu sayfadan, gitmeden teyit edilmeli; ücret ve koordinat bulunamadı",
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Seferihisar%20Kent%20Belle%C4%9Fi%20M%C3%BCzesi%20ve%20An%C4%B1%20Evi%20Seferihisar%20İzmir",
    "appleMaps": "https://maps.apple.com/?q=Seferihisar%20Kent%20Belle%C4%9Fi%20M%C3%BCzesi%20ve%20An%C4%B1%20Evi%20Seferihisar%20İzmir"
