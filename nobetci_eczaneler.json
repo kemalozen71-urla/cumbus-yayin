@@ -1,19 +1,10 @@
 {
- "guncelleme": "2026-12-22T16:50:48+03:00",
+ "guncelleme": "2026-12-22T17:59:15+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
  "uyari": "Nöbet listesi günlük değişir; bazı eczaneler icap nöbeti tutar. Gitmeden önce telefonla arayın.",
  "eczaneler": [
-  {
-   "ad": "İrem Eczanesi",
-   "ilce": "Aliağa",
-   "adres": "Atatürk Mah. Güneş Sok. No:6/b",
-   "telefon": "02326162699",
-   "enlem": 38.793653,
-   "boylam": 26.971066,
-   "not": ""
-  },
   {
    "ad": "Alsancak Marin Eczanesi",
    "ilce": "Alsancak",
@@ -105,15 +96,6 @@
    "not": ""
   },
   {
-   "ad": "Barıs Sahın Eczanesi",
-   "ilce": "Bayraklı",
-   "adres": "Alparslan Mh. 1620/15 Sk. No:9",
-   "telefon": "02323458485",
-   "enlem": 38.470098,
-   "boylam": 27.166675,
-   "not": ""
-  },
-  {
    "ad": "Burçin Eczanesi",
    "ilce": "Bergama",
    "adres": "İslamsaray Mh. 930 Sok. No:3/a",
@@ -201,15 +183,6 @@
    "telefon": "02324616538",
    "enlem": 38.445591,
    "boylam": 27.181342,
-   "not": ""
-  },
-  {
-   "ad": "Oran Eczanesi",
-   "ilce": "Çandarlı",
-   "adres": "Islam Mah. Hürrıyet Meydanı No:22/2 Çandarlı-ızmır",
-   "telefon": "02326731088",
-   "enlem": 38.935683,
-   "boylam": 26.934613,
    "not": ""
   },
   {
@@ -339,6 +312,15 @@
    "not": "* (24:00'DEN SONRA - KARŞIYAKA 4 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
+   "ad": "Ahenk Eczanesi",
+   "ilce": "Güzelbahçe",
+   "adres": "Yalı Mah. İstikbal Cad. No:19/b",
+   "telefon": "02326081108",
+   "enlem": 38.377214,
+   "boylam": 26.892292,
+   "not": "* (24:00'DEN SONRA- NARLIDERE - URLA-1) SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
    "ad": "Balın Eczanesi",
    "ilce": "Hatay",
    "adres": "Inönü Cad. No:697/1-a Polıgon",
@@ -447,6 +429,24 @@
    "not": ""
   },
   {
+   "ad": "Nil Sel Eczanesi",
+   "ilce": "Menemen 2",
+   "adres": "30 Ağustos Mah. 7124 Sok. No:4fd",
+   "telefon": "02329990353",
+   "enlem": 38.553066,
+   "boylam": 27.049792,
+   "not": "* (24:00'DEN SONRA- MENEMEN) SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Funda Eczanesi",
+   "ilce": "Mithatpaşa",
+   "adres": "Göztepe Mah. Mithatpaşa Cad. No:733/b",
+   "telefon": "02322313201",
+   "enlem": 38.402081,
+   "boylam": 27.095815,
+   "not": ""
+  },
+  {
    "ad": "Mordogan Ege Eczanesi",
    "ilce": "Mordoğan",
    "adres": "Mordoğan Mh. Fatih Cd. No:10",
@@ -483,12 +483,30 @@
    "not": "* (24:00'DEN SONRA- ÇAMDİBİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
+   "ad": "Balkan Eczanesi",
+   "ilce": "Sarnıç",
+   "adres": "Fatih Mah. 1099 Sok. No:70/c",
+   "telefon": "05318851923",
+   "enlem": 38.302099,
+   "boylam": 27.173426,
+   "not": "* (24:00'DEN SONRA- GAZİEMİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
    "ad": "Sıla Eczanesi",
    "ilce": "Seferihisar",
    "adres": "Camikebir Mh. 52 Sk. No:1/a",
    "telefon": "02327434060",
    "enlem": 38.19563,
    "boylam": 26.839211,
+   "not": ""
+  },
+  {
+   "ad": "Yıldız Eczanesi",
+   "ilce": "Selçuk",
+   "adres": "Zafer Mh. Şehit Piyade Er Yüksel Özülkü Sk. No:19",
+   "telefon": "02328922828",
+   "enlem": 37.9518,
+   "boylam": 27.374401,
    "not": ""
   },
   {
@@ -537,12 +555,30 @@
    "not": ""
   },
   {
+   "ad": "Eczane Bade Eczanesi",
+   "ilce": "Üçyol",
+   "adres": "Kılıç Reis Mh. Şehit Kemal Keser Sk. No:52/c",
+   "telefon": "02322615557",
+   "enlem": 38.406814,
+   "boylam": 27.119418,
+   "not": ""
+  },
+  {
    "ad": "Ürkmez Eczanesi",
    "ilce": "Ürkmez",
    "adres": "Bengiler Mah.ürkmez Cad. No:101/a Ürkmez",
    "telefon": "02327421704",
    "enlem": 38.078297,
    "boylam": 26.95589,
+   "not": ""
+  },
+  {
+   "ad": "Urla Pazar Eczanesi",
+   "ilce": "Urla-1",
+   "adres": "Yaka Mah. Erdoğan Ker Cad. No:128/b",
+   "telefon": "02327546434",
+   "enlem": 38.324981,
+   "boylam": 26.752099,
    "not": ""
   },
   {
@@ -571,6 +607,15 @@
    "enlem": 38.889168,
    "boylam": 27.065746,
    "not": "* (22:00 DEN SONRA ALİAĞA) SAAT 22:00'A KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Aziziye Eczanesi",
+   "ilce": "Yenişehir",
+   "adres": "Gazıler Cad. No:222/a Yenısehır",
+   "telefon": "02324458010",
+   "enlem": 38.421895,
+   "boylam": 27.151849,
+   "not": ""
   },
   {
    "ad": "Gözde Eczanesi",
