@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T01:40+03:00",
+ "guncelleme": "2026-12-22T05:00+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -3674,6 +3674,61 @@
    "enlem": 38.453898,
    "boylam": 27.176546,
    "durum": ""
+  },
+  {
+   "id": "IZM-0201",
+   "ad": "Tiyatrohane",
+   "ilce": "Konak",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Tiyatro sahnesi",
+   "adres": "Kıbrıs Şehitleri Cad. No:48 Süsler Apt. Kat:1 D:101-102, Alsancak, Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.437049,27.143269",
+   "appleMaps": "https://maps.apple.com/?ll=38.437049,27.143269&q=Tiyatrohane",
+   "web": "",
+   "enlem": 38.437049,
+   "boylam": 27.143269,
+   "durum": "Açık"
+  },
+  {
+   "id": "IZM-0202",
+   "ad": "BonVivant Alsancak",
+   "ilce": "Konak",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Atölye mekânı",
+   "adres": "Alsancak Mah. Cumhuriyet Blv. No:268, Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.43913603,27.14337947",
+   "appleMaps": "https://maps.apple.com/?ll=38.43913603,27.14337947&q=BonVivant%20Alsancak",
+   "web": "",
+   "enlem": 38.439136,
+   "boylam": 27.143379,
+   "durum": "Açık"
+  },
+  {
+   "id": "IZM-0203",
+   "ad": "Kuluçka Kahve ve Sanat",
+   "ilce": "Konak",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Kafe / atölye",
+   "adres": "Güzelyalı Mah. 44. Sk. No:14/A, Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kulu%C3%A7ka%20Kahve%20ve%20Sanat%2C%20G%C3%BCzelyal%C4%B1%20Mah.%2044.%20Sk.%20No%3A14/A%2C%20Konak%2C%20%C4%B0zmir",
+   "appleMaps": "https://maps.apple.com/?q=Kulu%C3%A7ka%20Kahve%20ve%20Sanat&address=G%C3%BCzelyal%C4%B1%20Mah.%2044.%20Sk.%20No%3A14/A%2C%20Konak%2C%20%C4%B0zmir",
+   "web": "",
+   "enlem": 38.418,
+   "boylam": 27.129,
+   "durum": "Açık",
+   "konumYaklasik": true
   }
  ]
 }
