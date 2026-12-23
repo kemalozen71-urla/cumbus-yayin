@@ -1,10 +1,19 @@
 {
- "guncelleme": "2026-12-23T13:31:21+03:00",
+ "guncelleme": "2026-12-23T15:37:24+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
  "uyari": "Nöbet listesi günlük değişir; bazı eczaneler icap nöbeti tutar. Gitmeden önce telefonla arayın.",
  "eczaneler": [
+  {
+   "ad": "Aliağa Eczanesi",
+   "ilce": "Aliağa",
+   "adres": "Kurtuluş Mah. Fevzi Paşa Cad. No:121/a",
+   "telefon": "02326162482",
+   "enlem": 38.798078,
+   "boylam": 26.974238,
+   "not": ""
+  },
   {
    "ad": "Selim Eczanesi",
    "ilce": "Alsancak",
@@ -13,15 +22,6 @@
    "enlem": 38.432954,
    "boylam": 27.149229,
    "not": ""
-  },
-  {
-   "ad": "Karakaş Eczanesi",
-   "ilce": "Altındağ",
-   "adres": "Serıntepe Mah. 4310 Sokak No:22/a",
-   "telefon": "02324496151",
-   "enlem": 38.423916,
-   "boylam": 27.196723,
-   "not": "* (24:00'DEN SONRA- ÇAMDİBİ ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Aslan Eczanesi",
@@ -123,6 +123,15 @@
    "not": ""
   },
   {
+   "ad": "Lotus Eczanesi",
+   "ilce": "Bornova 2",
+   "adres": "Kazım Dirik Mah. 6244 Sok. No:2/b",
+   "telefon": "02325036500",
+   "enlem": 38.446544,
+   "boylam": 27.205925,
+   "not": ""
+  },
+  {
    "ad": "Batuhan Eczanesi",
    "ilce": "Bornova 3",
    "adres": "Mansuroğlu Mh. 259 Sk. No:47/a",
@@ -150,12 +159,30 @@
    "not": ""
   },
   {
+   "ad": "Serhan Eczanesi",
+   "ilce": "Buca 1",
+   "adres": "Menderes Mh.seyfi Demirsoy Cd.no:19/a",
+   "telefon": "02324480238",
+   "enlem": 38.392417,
+   "boylam": 27.166258,
+   "not": ""
+  },
+  {
    "ad": "Aksu Eczanesi",
    "ilce": "Buca 2",
    "adres": "Yenigün Mh. 222/14 Sk. No:3/a",
    "telefon": "02322761770",
    "enlem": 38.373483,
    "boylam": 27.163122,
+   "not": ""
+  },
+  {
+   "ad": "Çiçekli Eczanesi",
+   "ilce": "Çamdibi",
+   "adres": "Çınar Mah. Fatih Cad. No:1/23f",
+   "telefon": "02325049303",
+   "enlem": 38.44074,
+   "boylam": 27.180527,
    "not": ""
   },
   {
@@ -186,33 +213,6 @@
    "not": ""
   },
   {
-   "ad": "Begül Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "8791 Sokak No:9 Balatçık",
-   "telefon": "02323762395",
-   "enlem": 38.511749,
-   "boylam": 27.046701,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Yenikent Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "8819 Sokak No:55/b Egekent",
-   "telefon": "02323763643",
-   "enlem": 38.504129,
-   "boylam": 27.057714,
-   "not": ""
-  },
-  {
-   "ad": "Eczane Ecem Eczanesi",
-   "ilce": "Çiğli",
-   "adres": "Ataşehir Mh. 8019/21 Sk. No:11/b",
-   "telefon": "02323291103",
-   "enlem": 38.483768,
-   "boylam": 27.058581,
-   "not": ""
-  },
-  {
    "ad": "Sinem Harputlu Eczanesi",
    "ilce": "Dikili",
    "adres": "İsmetpaşa Mah. Şehit Sami Akbulut Cad. No:7a",
@@ -222,13 +222,13 @@
    "not": ""
   },
   {
-   "ad": "Ayşın Eczanesi",
-   "ilce": "Eski Foça",
-   "adres": "Atatürk Mah. 99 Sk. No:28/75",
-   "telefon": "02328127071",
-   "enlem": 38.658643,
-   "boylam": 26.764642,
-   "not": ""
+   "ad": "Yükseller Eczanesi",
+   "ilce": "Eskiizmir-cennetçeşme",
+   "adres": "Yüzbaşı Şerafettin Mh. 3960 Sk. No:22/a",
+   "telefon": "02322713337",
+   "enlem": 38.361956,
+   "boylam": 27.10112,
+   "not": "* (24:00'DEN SONRA- BOZYAKA) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Dedebal Eczanesi",
@@ -274,6 +274,15 @@
    "enlem": 38.408659,
    "boylam": 27.172542,
    "not": "* (24:00'DEN SONRA- YENİŞEHİR) SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Özdere Merkez Eczanesi",
+   "ilce": "Gümüldür-özdere",
+   "adres": "Çukuraltı Mah. Mustafa Kemal Paşa Bulvarı No:83/j Özdere",
+   "telefon": "05537083553",
+   "enlem": 38.02014,
+   "boylam": 27.09665,
+   "not": ""
   },
   {
    "ad": "Karanfil Eczanesi",
@@ -336,6 +345,15 @@
    "telefon": "02323697234",
    "enlem": 38.458769,
    "boylam": 27.113422,
+   "not": ""
+  },
+  {
+   "ad": "Ayşen Süyece Eczanesi",
+   "ilce": "Karşıyaka 3",
+   "adres": "Bostanlı Mah. Girne Bulvarı No:29/b",
+   "telefon": "02323236561",
+   "enlem": 38.453707,
+   "boylam": 27.1056,
    "not": ""
   },
   {
