@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T13:30+03:00",
+ "guncelleme": "2026-12-23T23:48+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -911,29 +911,6 @@
    "altKategori": "Sergi"
   },
   {
-   "id": "izbb-9a0511fc-c932-4655-85ab-7efc25e041de",
-   "ad": "İzmir Yeni Yıl Festivali",
-   "aciklama": "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! \n\nYeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. \nBu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!",
-   "kategori": "Konser",
-   "tur": "Konser, Genel",
-   "baslangic": "2026-12-23T17:30+03:00",
-   "bitis": "2026-12-23T20:30+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-21/82d16293-0a52-4cf7-8d3f-767f977a9384-4ldwmlo1.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
-   "mekanId": "IZM-0041",
-   "mekanMetni": "",
-   "acikKapali": "Duruma göre",
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": ""
-  },
-  {
    "id": "ara-arkas-goztepe-tur-ressamlarin-gozunden-istanbul-20261223",
    "ad": "Rehberli Sergi Turu: Ressamların Gözünden İstanbul (Arkas Sanat Göztepe)",
    "aciklama": "Arkas Koleksiyonu'ndaki Türk ressamların İstanbul'un mimarisini, kıyılarını ve gündelik hayatını nasıl resmettiğini ve kentin imgesinin kuşaktan kuşağa nasıl değiştiğini anlatan yetişkinlere yönelik rehberli tur; yaklaşık 45 dakika.",
@@ -1052,31 +1029,6 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Atölye"
-  },
-  {
-   "id": "izbb-2afcb2bc-19e5-452b-8cbe-8671c5b76bf5",
-   "ad": "İzmir Tiyatro Günleri / 444",
-   "aciklama": "Biri uzun zamandır çalışan, diğeri ise işe yeni başlamış ayrı dünyalardan iki çağrı merkezi çalışanı, bir şirketin hatırlatma merkezi, şikayet bölümü gece vardiyasında karşılaşır.",
-   "kategori": "Kültür-Sanat",
-   "tur": "Tiyatro, Genel",
-   "baslangic": "2026-12-23T20:00+03:00",
-   "bitis": "2026-12-23T21:10+03:00",
-   "ucretsiz": true,
-   "ucret": "",
-   "yasSiniri": "13 yaş ve üzeri",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-11/aa2a6da1-b483-4960-81e2-ad1d831dae6c-0t5nuorv.jpeg",
-   "biletUrl": "https://kultursanat.izmir.bel.tr",
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
-   "mekanId": "IZM-0007",
-   "mekanMetni": "Elhamra Sahnesi, Konak",
-   "acikKapali": null,
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "biletDurumu": "",
-   "ilce": "Konak",
-   "yasMin": 13,
-   "yasMax": null,
-   "altKategori": "Tiyatro"
   },
   {
    "id": "ara-ilerleme-izmir-dt-20261223-2000",
