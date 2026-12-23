@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T15:37:24+03:00",
+ "guncelleme": "2026-12-23T17:53:06+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -22,6 +22,24 @@
    "enlem": 38.432954,
    "boylam": 27.149229,
    "not": ""
+  },
+  {
+   "ad": "Vega Eczanesi",
+   "ilce": "Alsancak-basmane",
+   "adres": "Halkapınar Mah. 1558/1 Sok. No:4n",
+   "telefon": "02325029848",
+   "enlem": 38.432112,
+   "boylam": 27.161852,
+   "not": ""
+  },
+  {
+   "ad": "Karakaş Eczanesi",
+   "ilce": "Altındağ",
+   "adres": "Serıntepe Mah. 4310 Sokak No:22/a",
+   "telefon": "02324496151",
+   "enlem": 38.423916,
+   "boylam": 27.196723,
+   "not": "* (24:00'DEN SONRA- ÇAMDİBİ ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Aslan Eczanesi",
@@ -84,15 +102,6 @@
    "telefon": "02325814404",
    "enlem": 38.22133,
    "boylam": 27.649414,
-   "not": ""
-  },
-  {
-   "ad": "Yücel Eczanesi",
-   "ilce": "Bayraklı",
-   "adres": "Fuat Edip Baksi Mh. 1611 Sk. No:13/b",
-   "telefon": "02323410061",
-   "enlem": 38.46634,
-   "boylam": 27.164664,
    "not": ""
   },
   {
@@ -213,12 +222,48 @@
    "not": ""
   },
   {
+   "ad": "Begül Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "8791 Sokak No:9 Balatçık",
+   "telefon": "02323762395",
+   "enlem": 38.511749,
+   "boylam": 27.046701,
+   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Eczane Ecem Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "Ataşehir Mh. 8019/21 Sk. No:11/b",
+   "telefon": "02323291103",
+   "enlem": 38.483768,
+   "boylam": 27.058581,
+   "not": ""
+  },
+  {
+   "ad": "Yenikent Eczanesi",
+   "ilce": "Çiğli",
+   "adres": "8819 Sokak No:55/b Egekent",
+   "telefon": "02323763643",
+   "enlem": 38.504129,
+   "boylam": 27.057714,
+   "not": ""
+  },
+  {
    "ad": "Sinem Harputlu Eczanesi",
    "ilce": "Dikili",
    "adres": "İsmetpaşa Mah. Şehit Sami Akbulut Cad. No:7a",
    "telefon": "02326714141",
    "enlem": 39.07395,
    "boylam": 26.889453,
+   "not": ""
+  },
+  {
+   "ad": "Ayşın Eczanesi",
+   "ilce": "Eski Foça",
+   "adres": "Atatürk Mah. 99 Sk. No:28/75",
+   "telefon": "02328127071",
+   "enlem": 38.658643,
+   "boylam": 26.764642,
    "not": ""
   },
   {
@@ -553,15 +598,6 @@
    "enlem": 38.32222,
    "boylam": 26.766,
    "not": ""
-  },
-  {
-   "ad": "Urla Özlem Eczanesi",
-   "ilce": "Urla-2",
-   "adres": "İskele Mah. 2124 Sok. No:1/a",
-   "telefon": "02327523636",
-   "enlem": 38.362531,
-   "boylam": 26.772419,
-   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Akpınar Eczanesi",
