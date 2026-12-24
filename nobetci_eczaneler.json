@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T16:40:10+03:00",
+ "guncelleme": "2026-12-24T17:50:25+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -201,6 +201,15 @@
    "telefon": "02324350118",
    "enlem": 38.435627,
    "boylam": 27.200147,
+   "not": ""
+  },
+  {
+   "ad": "Dağdelen Eczanesi",
+   "ilce": "Çandarlı",
+   "adres": "Çandarlı Mh.hürriyet Meyd.no:16",
+   "telefon": "02326733046",
+   "enlem": 38.935182,
+   "boylam": 26.933847,
    "not": ""
   },
   {
@@ -474,15 +483,6 @@
    "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
   },
   {
-   "ad": "Bayram Eczanesi",
-   "ilce": "Narlıdere",
-   "adres": "Çamtepe Mah. Mithatpaşa Cad. No:241/a",
-   "telefon": "02322394939",
-   "enlem": 38.394069,
-   "boylam": 27.010639,
-   "not": ""
-  },
-  {
    "ad": "Gizem Eczanesi",
    "ilce": "Ödemiş",
    "adres": "Zafer Mh. Ortaç Sk. No:19/a",
@@ -598,15 +598,6 @@
    "enlem": 38.320716,
    "boylam": 26.757181,
    "not": ""
-  },
-  {
-   "ad": "Esra Eczanesi",
-   "ilce": "Urla-2",
-   "adres": "Güvendik Mah. Mehmet Ali Aygüven Cad. No:109/a",
-   "telefon": "05065443936",
-   "enlem": 38.393153,
-   "boylam": 26.747284,
-   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Yenice Eczanesi",
