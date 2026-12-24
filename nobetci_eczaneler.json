@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T15:44:37+03:00",
+ "guncelleme": "2026-12-24T16:40:10+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -48,6 +48,15 @@
    "telefon": "02323882102",
    "enlem": 38.478542,
    "boylam": 27.210834,
+   "not": "* (24:00'DEN SONRA- BORNOVA 3 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Atacan Eczanesi",
+   "ilce": "Atatürk-osmangazi",
+   "adres": "Yavuz Cd.no:268/a Osmangazı Mah.bayraklı",
+   "telefon": "05443460091",
+   "enlem": 38.474443,
+   "boylam": 27.185696,
    "not": "* (24:00'DEN SONRA- BORNOVA 3 ) SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
@@ -192,15 +201,6 @@
    "telefon": "02324350118",
    "enlem": 38.435627,
    "boylam": 27.200147,
-   "not": ""
-  },
-  {
-   "ad": "Dağdelen Eczanesi",
-   "ilce": "Çandarlı",
-   "adres": "Çandarlı Mh.hürriyet Meyd.no:16",
-   "telefon": "02326733046",
-   "enlem": 38.935182,
-   "boylam": 26.933847,
    "not": ""
   },
   {
@@ -357,6 +357,15 @@
    "not": ""
   },
   {
+   "ad": "Saadet Eczanesi",
+   "ilce": "Karaburun",
+   "adres": "İskele Mh. Kepez Cd. No:19/a",
+   "telefon": "02327313397",
+   "enlem": 38.634972,
+   "boylam": 26.522727,
+   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
+  },
+  {
    "ad": "Turkuaz Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "Aksoy Mah. Fazıl Bey Cad. No:89/b (çilek Pastanesi Karşı Sokağı)",
@@ -474,15 +483,6 @@
    "not": ""
   },
   {
-   "ad": "Tutkun Eczanesi",
-   "ilce": "Ödemiş",
-   "adres": "Zafer Mh. Ortaç Sk. No:17/a",
-   "telefon": "02325442222",
-   "enlem": 38.231865,
-   "boylam": 27.987997,
-   "not": ""
-  },
-  {
    "ad": "Gizem Eczanesi",
    "ilce": "Ödemiş",
    "adres": "Zafer Mh. Ortaç Sk. No:19/a",
@@ -526,6 +526,15 @@
    "enlem": 37.957433,
    "boylam": 27.373214,
    "not": ""
+  },
+  {
+   "ad": "Sığacık Eczanesi",
+   "ilce": "Sığacık",
+   "adres": "Sığacık Mah. Akkum Cad. No:9/c",
+   "telefon": "02327432233",
+   "enlem": 38.192633,
+   "boylam": 26.785834,
+   "not": "* (21:00'DEN SONRA- SEFERİHİSAR ) SAAT 21:00'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Eti Eczanesi",
@@ -579,6 +588,15 @@
    "telefon": "02327422000",
    "enlem": 38.079549,
    "boylam": 26.957288,
+   "not": ""
+  },
+  {
+   "ad": "Aktaş Eczanesi",
+   "ilce": "Urla-1",
+   "adres": "Altıntaş Mah. Zafer Cad. No:142/a",
+   "telefon": "02327547535",
+   "enlem": 38.320716,
+   "boylam": 26.757181,
    "not": ""
   },
   {
