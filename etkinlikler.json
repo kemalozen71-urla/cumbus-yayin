@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T05:01+03:00",
+ "guncelleme": "2026-12-24T13:43+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -4074,6 +4074,29 @@
    "altKategori": ""
   },
   {
+   "id": "izbb-55174059-a174-4104-9f4b-c977079a4878",
+   "ad": "İzBB Renkli Sesler Çocuk Korosu",
+   "aciklama": "İzmir Büyükşehir Belediyesi bünyesindeki İzBB Renkli Sesler Çocuk Korosu, yeni yıl coşkusunu “Çocukların Dünyasında Müzikal Bir Yeni Yıl Konseri” ile İzmirlilerle buluşturuyor. \n\nHazırlayan ve koro şefliğini Zuhal Sibel Güzel’in üstlendiği konserde, çocukların dünyasından ilham alan müzikler seslendirilecek. Etkinlik 29 Aralık 2026 Salı günü saat 18.00’de Aziz Vukolos Kilisesi Kültür Merkezi’nde gerçekleştirilecek",
+   "kategori": "Konser",
+   "tur": "Konser, Genel",
+   "baslangic": "2026-12-29T18:00+03:00",
+   "bitis": "2026-12-29T19:00+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-24/8a3da7e4-bd22-4b75-95bc-a96b994c5766-vojgpky5.jpg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+   "mekanId": "IZM-0008",
+   "mekanMetni": "",
+   "acikKapali": "Kapalı",
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": ""
+  },
+  {
    "id": "ara-if-sinema-baglilik-20261229-1900",
    "ad": "Bağlılık (Sinema Kulübü gösterimi)",
    "aciklama": "Institut français İzmir sinema programında Carine Tardieu imzalı 'Bağlılık' gösteriliyor.",
@@ -5571,7 +5594,7 @@
   {
    "id": "izbb-dba99c2d-bb4b-49bf-9904-89cdbaecc1a4",
    "ad": "AASSM OCAK 2027 PROGRAMI",
-   "aciklama": "6 Ocak İzmir Oda Orkestrası “Ahmed Adnan Saygun'u Anma” Konseri\nBüyük Salon 20.00\nBilet satış ve bilgi için: kultursanat.izmir.bel.tr\n\n7 Ocak Vienna Mozart Orchestra Yeni Yıl Konseri\nBüyük Salon 20.00\nBilet satış: biletevo.com\n\n8 Ocak İzmir Devlet Senfoni Orkestrası “Ahmed Adnan Saygun'u Anma” Konseri \nBüyük Salon 20.00\nBilet satış: biletinial.com\n\n9 Ocak “Aklımdan Çizgiler Geçiyor” Çocuklara Yönelik Yaratıcı Drama Atölyesi\nMüzik Kütüphanesi 14.00\nKayıt ve bilgi için: aassm.org.tr\n\n9 Ocak “Fazıl Say” 2027 Beethoven Yılı Konserleri \nBüyük Salon 20.00\nBilet satış: bubilet.com.tr\n\n10 Ocak “Bektaşi Nefesleri” İstanbul Anadolu Medeniyetleri Müzik Topluluğu Konseri\nBüyük Salon 20.00\nBilet satış: daha sonra bildirilecek\n\n11 Ocak Kayahan'ı Beklerken Müzikali\nBüyük Salon 20.00\nBilet satış: daha sonra bildirilecek\n\n12 Ocak İzbb Klasik Türk Müziği Korosu Konseri\nBüyük Salon 20.00\nÜcretsiz\n\n13 Ocak Candlelight Sezen Aksu Şarkıları\nKüçük Salon 19.00 / 21.00\nBilet satış: feverup.com\n\n15 Ocak İzmir Devlet Senfoni Orkestrası Konseri\nBüyük Salon 20.00\nBilet satış: biletinial.com\n\n18 Ocak Seda Bağcan Yeni Yıl Konseri\nKüçük Salon 20.00\nBilet satış: passo.com.tr\n\n20 Ocak İzmir Oda Orkestrası Konseri\nBüyük Salon 20.00\nBilet satış ve bilgi için: kultursanat.izmir.bel.tr\n\n21 Ocak 10. Eflatun Nuri Ulusal Karikatür Yarışması Ödül Töreni\nBüyük Salon 19.30\nÜcretsiz\n\n22 Ocak İzmir Devlet Senfoni Orkestrası “Yaylı Sazlar Topluluğu” Konseri\nBüyük Salon 20.00\nBilet satış: biletinial.com\n\n23-24-25 Ocak Kena",
+   "aciklama": "6 Ocak İzmir Oda Orkestrası “Ahmed Adnan Saygun'u Anma” Konseri\nBüyük Salon 20.00\nBilet satış ve bilgi için: kultursanat.izmir.bel.tr\n\n7 Ocak Vienna Mozart Orchestra Yeni Yıl Konseri\nBüyük Salon 20.00\nBilet satış: biletevo.com\n\n8 Ocak İzmir Devlet Senfoni Orkestrası “Ahmed Adnan Saygun'u Anma” Konseri \nBüyük Salon 20.00\nBilet satış: biletinial.com\n\n9 Ocak “Aklımdan Çizgiler Geçiyor” Çocuklara Yönelik Yaratıcı Drama Atölyesi\nMüzik Kütüphanesi 14.00\nKayıt ve bilgi için: aassm.org.tr\n\n9 Ocak “Fazıl Say” 2027 Beethoven Yılı Konserleri \nBüyük Salon 20.00\nBilet satış: bubilet.com.tr\n\n10 Ocak “Bektaşi Nefesleri” İstanbul Anadolu Medeniyetleri Müzik Topluluğu Konseri\nBüyük Salon 20.00\nBilet satış: daha sonra bildirilecek\n\n11 Ocak Kayahan'ı Beklerken Müzikali\nBüyük Salon 20.00\nBilet satış: daha sonra bildirilecek\n\n12 Ocak İzbb Klasik Türk Müziği Korosu Konseri\nBüyük Salon 20.00\nÜcretsiz\n\n13 Ocak Candlelight Sezen Aksu Şarkıları Konseri\nKüçük Salon 19.00 / 21.00\nBilet satış: feverup.com\n\n15 Ocak İzmir Devlet Senfoni Orkestrası Konseri\nBüyük Salon 20.00\nBilet satış: biletinial.com\n\n18 Ocak Seda Bağcan Yeni Yıl Konseri\nKüçük Salon 20.00\nBilet satış: passo.com.tr\n\n20 Ocak İzmir Oda Orkestrası Konseri\nBüyük Salon 20.00\nBilet satış ve bilgi için: kultursanat.izmir.bel.tr\n\n21 Ocak 10. Eflatun Nuri Ulusal Karikatür Yarışması Ödül Töreni\nBüyük Salon 19.30\nÜcretsiz\n\n22 Ocak İzmir Devlet Senfoni Orkestrası “Yaylı Sazlar Topluluğu” Konseri\nBüyük Salon 20.00\nBilet satış: biletinial.com\n\n23-24-25 O",
    "kategori": "Konser",
    "tur": "Konser, Genel",
    "baslangic": "2027-01-06T20:00+03:00",
@@ -5579,7 +5602,7 @@
    "ucretsiz": true,
    "ucret": "",
    "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-16/44dff98f-961a-4f62-8f96-f62e50e2a918-waa20rxx.jpg",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-24/4679e031-a1ee-43da-9f93-57d0666ff505-2ioolu4d.jpg",
    "biletUrl": null,
    "kaynakUrl": "https://kultursanat.izmir.bel.tr",
    "organizator": "AASSM Şube Müdürlüğü",
