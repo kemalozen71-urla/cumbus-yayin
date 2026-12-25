@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T05:02:25+03:00",
+ "guncelleme": "2026-12-25T07:49:25+03:00",
  "kaynak": "İzmir Büyükşehir ve ilçe belediyeleri",
  "uyari": "Bayram ve resmî tatillerde pazar günleri değişebilir.",
  "ilceler": [
@@ -30,7 +30,9 @@
   "Karaburun",
   "Beydağ",
   "Kiraz",
-  "Ödemiş"
+  "Ödemiş",
+  "Bergama",
+  "Kınık"
  ],
  "pazarlar": [
   {
@@ -2541,8 +2543,8 @@
    "saat": "",
    "tur": "Kapalı pazar",
    "adres": "Bergama kapalı pazar yeri, Fatih Mah., Bergama",
-   "enlem": 39.117998,
-   "boylam": 27.200576
+   "enlem": 39.11794,
+   "boylam": 27.200631
   },
   {
    "id": "PZR-BRG-02",
@@ -2553,8 +2555,8 @@
    "saat": "",
    "tur": "Üretici pazarı",
    "adres": "Barbaros Mah., Yonca Altı Sok., Bergama",
-   "enlem": 39.117998,
-   "boylam": 27.200576
+   "enlem": 39.122267,
+   "boylam": 27.178663
   },
   {
    "id": "PZR-BRG-03",
@@ -2862,6 +2864,114 @@
    "enlem": 38.154186,
    "boylam": 28.142397,
    "yaklasik": true
+  },
+  {
+   "id": "PZR-BRG-05",
+   "ad": "Bölcek Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Bölcek",
+   "gun": "Salı",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Bölcek Mah., Sakarya Cad., Bergama",
+   "enlem": 39.182616,
+   "boylam": 27.426777
+  },
+  {
+   "id": "PZR-BRG-06",
+   "ad": "Atatürk Mahallesi Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Atatürk",
+   "gun": "Çarşamba",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Atatürk Mah., Fatih Cad., Bergama",
+   "enlem": 39.103702,
+   "boylam": 27.190232
+  },
+  {
+   "id": "PZR-BRG-07",
+   "ad": "Yenikent Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Yenikent",
+   "gun": "Çarşamba",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Yenikent Mah., Kemal Atatürk Cad., Bergama",
+   "enlem": 39.006664,
+   "boylam": 27.062442
+  },
+  {
+   "id": "PZR-BRG-08",
+   "ad": "Göçbeyli Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Göçbeyli",
+   "gun": "Perşembe",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Göçbeyli Mah., Bülbüller Sok., Bergama",
+   "enlem": 39.223882,
+   "boylam": 27.403813
+  },
+  {
+   "id": "PZR-BRG-09",
+   "ad": "Şadırvan Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Barbaros",
+   "gun": "Cuma",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Barbaros Mah., Kınık Cad., Bergama",
+   "enlem": 39.122349,
+   "boylam": 27.18153
+  },
+  {
+   "id": "PZR-BRG-10",
+   "ad": "Zeytindağ Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Zeytindağ",
+   "gun": "Cuma",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Zeytindağ Cumhuriyet Meydanı, Zeytindağ Mah., Bergama",
+   "enlem": 38.968595,
+   "boylam": 27.071788
+  },
+  {
+   "id": "PZR-BRG-11",
+   "ad": "Ayaskent Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Ayaskent",
+   "gun": "Cumartesi",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Ayaskent Mah., Atatürk Cad., Bergama",
+   "enlem": 39.186674,
+   "boylam": 27.33269
+  },
+  {
+   "id": "PZR-BRG-12",
+   "ad": "Maltepe Cumartesi Pazarı",
+   "ilce": "Bergama",
+   "mahalle": "Maltepe",
+   "gun": "Cumartesi",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Maltepe Mah., Hoca Ahmet Yesevi Cad., Bergama",
+   "enlem": 39.107878,
+   "boylam": 27.171741
+  },
+  {
+   "id": "PZR-KIN-02",
+   "ad": "Poyracık Pazarı",
+   "ilce": "Kınık",
+   "mahalle": "Poyracık",
+   "gun": "Çarşamba",
+   "saat": "",
+   "tur": "Semt pazarı",
+   "adres": "Poyracık Mah., Kınık",
+   "enlem": 39.091364,
+   "boylam": 27.351024
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T05:01+03:00",
+ "guncelleme": "2026-12-25T07:48+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -302,13 +302,12 @@
    "adres": "Cumhuriyet Mah. Enstitü Cd. No:15, 35910 Tire",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tire%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Tire%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Tire%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi&address=Tire%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.113449,27.736617",
+   "appleMaps": "https://maps.apple.com/?ll=38.113449,27.736617&q=Tire%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi",
    "web": "tire.bel.tr (ilçe belediyesi)",
-   "enlem": 38.09,
-   "boylam": 27.73,
-   "durum": "Aktif (CSV'de son 18 ayda etkinlik)",
-   "konumYaklasik": true
+   "enlem": 38.113449,
+   "boylam": 27.736617,
+   "durum": "Aktif (CSV'de son 18 ayda etkinlik)"
   },
   {
    "id": "IZM-0018",
@@ -1111,13 +1110,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ye%C5%9Filyurt%20Mustafa%20Necati%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Karaba%C4%9Flar%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Ye%C5%9Filyurt%20Mustafa%20Necati%20K%C3%BClt%C3%BCr%20Merkezi&address=Karaba%C4%9Flar%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.397588,27.111469",
+   "appleMaps": "https://maps.apple.com/?ll=38.397588,27.111469&q=Ye%C5%9Filyurt%20Mustafa%20Necati%20K%C3%BClt%C3%BCr%20Merkezi",
    "web": "kultursanat.izmir.bel.tr",
-   "enlem": 38.37,
-   "boylam": 27.12,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.397588,
+   "boylam": 27.111469,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0062",
@@ -1277,13 +1275,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87amdibi%20Nedret%20G%C3%BCven%C3%A7%20Sahnesi%2C%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=%C3%87amdibi%20Nedret%20G%C3%BCven%C3%A7%20Sahnesi&address=Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.435699,27.193445",
+   "appleMaps": "https://maps.apple.com/?ll=38.435699,27.193445&q=%C3%87amdibi%20Nedret%20G%C3%BCven%C3%A7%20Sahnesi",
    "web": "bornova.bel.tr (ilçe belediyesi)",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.435699,
+   "boylam": 27.193445,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0071",
@@ -1519,13 +1516,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Menderes%20Nikah%20Saray%C4%B1%20Kongre%20ve%20Sanat%20Merkezi%2C%20Menderes%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Menderes%20Nikah%20Saray%C4%B1%20Kongre%20ve%20Sanat%20Merkezi&address=Menderes%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.246841,27.124477",
+   "appleMaps": "https://maps.apple.com/?ll=38.246841,27.124477&q=Menderes%20Nikah%20Saray%C4%B1%20Kongre%20ve%20Sanat%20Merkezi",
    "web": "menderes.bel.tr (ilçe belediyesi)",
-   "enlem": 38.25,
-   "boylam": 27.13,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.246841,
+   "boylam": 27.124477,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0084",
@@ -1538,13 +1534,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bayrakl%C4%B1%20Belediyesi%20Osmangazi%20Konferans%20Salonu%2C%20Bayrakl%C4%B1%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Bayrakl%C4%B1%20Belediyesi%20Osmangazi%20Konferans%20Salonu&address=Bayrakl%C4%B1%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.465314,27.186589",
+   "appleMaps": "https://maps.apple.com/?ll=38.465314,27.186589&q=Bayrakl%C4%B1%20Belediyesi%20Osmangazi%20Konferans%20Salonu",
    "web": "bayrakli.bel.tr (ilçe belediyesi)",
-   "enlem": 38.462,
-   "boylam": 27.165,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.465314,
+   "boylam": 27.186589,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0085",
@@ -1594,13 +1589,12 @@
    "adres": "Kültürpark, Mimar Sinan Mah. Şair Eşref Blv. No:50, Konak",
    "telefon": "",
    "ulasim": "Metro M1: Basmane; Kültürpark kapılarından yürüyerek. Kahramanlar Kapısı altında katlı otopark var.",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mogambo%20Gazinosu%20%28K%C3%BClt%C3%BCrpark%29%2C%20K%C3%BClt%C3%BCrpark%2C%20Mimar%20Sinan%20Mah.%20%C5%9Eair%20E%C5%9Fref%20Blv.%20No%3A50%2C%20Konak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Mogambo%20Gazinosu%20%28K%C3%BClt%C3%BCrpark%29&address=K%C3%BClt%C3%BCrpark%2C%20Mimar%20Sinan%20Mah.%20%C5%9Eair%20E%C5%9Fref%20Blv.%20No%3A50%2C%20Konak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.42791,27.141529",
+   "appleMaps": "https://maps.apple.com/?ll=38.42791,27.141529&q=Mogambo%20Gazinosu%20%28K%C3%BClt%C3%BCrpark%29",
    "web": "kulturparkizmir.org / kultursanat.izmir.bel.tr",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Düşük öncelik",
-   "konumYaklasik": true
+   "enlem": 38.42791,
+   "boylam": 27.141529,
+   "durum": "Düşük öncelik"
   },
   {
    "id": "IZM-0088",
@@ -2510,13 +2504,12 @@
    "adres": "1379 Sk. No:551B Sevgi Yolu, 35220 Alsancak",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0zmir%20Karaca%20Sinemas%C4%B1%2C%201379%20Sk.%20No%3A551B%20Sevgi%20Yolu%2C%2035220%20Alsancak%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=%C4%B0zmir%20Karaca%20Sinemas%C4%B1&address=1379%20Sk.%20No%3A551B%20Sevgi%20Yolu%2C%2035220%20Alsancak%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.426852,27.137138",
+   "appleMaps": "https://maps.apple.com/?ll=38.426852,27.137138&q=%C4%B0zmir%20Karaca%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.426852,
+   "boylam": 27.137138,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0138",
@@ -2601,13 +2594,12 @@
    "adres": "Bahçelerarası Mah. Şehit Binbaşı Ali Resmi Tufan Sk. No:3, 35330 Balçova",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0stinyePark%20Renk%20Sinemas%C4%B1%2C%20Bah%C3%A7eleraras%C4%B1%20Mah.%20%C5%9Eehit%20Binba%C5%9F%C4%B1%20Ali%20Resmi%20Tufan%20Sk.%20No%3A3%2C%2035330%20Bal%C3%A7ova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=%C4%B0stinyePark%20Renk%20Sinemas%C4%B1&address=Bah%C3%A7eleraras%C4%B1%20Mah.%20%C5%9Eehit%20Binba%C5%9F%C4%B1%20Ali%20Resmi%20Tufan%20Sk.%20No%3A3%2C%2035330%20Bal%C3%A7ova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.3995,27.068287",
+   "appleMaps": "https://maps.apple.com/?ll=38.3995,27.068287&q=%C4%B0stinyePark%20Renk%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.389,
-   "boylam": 27.05,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.3995,
+   "boylam": 27.068287,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0143",
@@ -2692,13 +2684,12 @@
    "adres": "257 Sk. No:1 Özkanlar, Bornova",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bornova%20Bat%C4%B1%20Sinemas%C4%B1%2C%20257%20Sk.%20No%3A1%20%C3%96zkanlar%2C%20Bornova%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Bornova%20Bat%C4%B1%20Sinemas%C4%B1&address=257%20Sk.%20No%3A1%20%C3%96zkanlar%2C%20Bornova%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.458907,27.198276",
+   "appleMaps": "https://maps.apple.com/?ll=38.458907,27.198276&q=Bornova%20Bat%C4%B1%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.458907,
+   "boylam": 27.198276,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0148",
@@ -2711,13 +2702,12 @@
    "adres": "Yıldırım Mah. Çanakkale Asfaltı - Türkelli Cad. No:46, 35676 Menemen",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Novada%20Menemen%20My%20CineLife%2C%20Y%C4%B1ld%C4%B1r%C4%B1m%20Mah.%20%C3%87anakkale%20Asfalt%C4%B1%20-%20T%C3%BCrkelli%20Cad.%20No%3A46%2C%2035676%20Menemen%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Novada%20Menemen%20My%20CineLife&address=Y%C4%B1ld%C4%B1r%C4%B1m%20Mah.%20%C3%87anakkale%20Asfalt%C4%B1%20-%20T%C3%BCrkelli%20Cad.%20No%3A46%2C%2035676%20Menemen%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.678965,27.014617",
+   "appleMaps": "https://maps.apple.com/?ll=38.678965,27.014617&q=Novada%20Menemen%20My%20CineLife",
    "web": "",
-   "enlem": 38.61,
-   "boylam": 27.07,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.678965,
+   "boylam": 27.014617,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0149",
@@ -2730,13 +2720,12 @@
    "adres": "Sakarya Cad. Atatürk Blv. Migros AVM Kat:2, Çeşme",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sinema%20%C3%87e%C5%9Fme%2C%20Sakarya%20Cad.%20Atat%C3%BCrk%20Blv.%20Migros%20AVM%20Kat%3A2%2C%20%C3%87e%C5%9Fme%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Sinema%20%C3%87e%C5%9Fme&address=Sakarya%20Cad.%20Atat%C3%BCrk%20Blv.%20Migros%20AVM%20Kat%3A2%2C%20%C3%87e%C5%9Fme%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.328972,26.315465",
+   "appleMaps": "https://maps.apple.com/?ll=38.328972,26.315465&q=Sinema%20%C3%87e%C5%9Fme",
    "web": "",
-   "enlem": 38.324,
-   "boylam": 26.304,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.328972,
+   "boylam": 26.315465,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0150",
@@ -2768,13 +2757,12 @@
    "adres": "Yeni Mah. Aliokan Cad. No:17, Tire",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tire%20%C5%9Eehir%20Sinemas%C4%B1%2C%20Yeni%20Mah.%20Aliokan%20Cad.%20No%3A17%2C%20Tire%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Tire%20%C5%9Eehir%20Sinemas%C4%B1&address=Yeni%20Mah.%20Aliokan%20Cad.%20No%3A17%2C%20Tire%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.092172,27.733258",
+   "appleMaps": "https://maps.apple.com/?ll=38.092172,27.733258&q=Tire%20%C5%9Eehir%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.09,
-   "boylam": 27.73,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.092172,
+   "boylam": 27.733258,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0152",
@@ -2787,13 +2775,12 @@
    "adres": "Cumhuriyet Mah. Atatürk Cd. No:2, 35900 Tire",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tire%20Seha%20Gidel%20Sinemas%C4%B1%2C%20Cumhuriyet%20Mah.%20Atat%C3%BCrk%20Cd.%20No%3A2%2C%2035900%20Tire%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Tire%20Seha%20Gidel%20Sinemas%C4%B1&address=Cumhuriyet%20Mah.%20Atat%C3%BCrk%20Cd.%20No%3A2%2C%2035900%20Tire%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.088895,27.73244",
+   "appleMaps": "https://maps.apple.com/?ll=38.088895,27.73244&q=Tire%20Seha%20Gidel%20Sinemas%C4%B1",
    "web": "",
-   "enlem": 38.09,
-   "boylam": 27.73,
-   "durum": "Açık (web teyitli)",
-   "konumYaklasik": true
+   "enlem": 38.088895,
+   "boylam": 27.73244,
+   "durum": "Açık (web teyitli)"
   },
   {
    "id": "IZM-0153",
@@ -2806,13 +2793,12 @@
    "adres": "",
    "telefon": "",
    "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bergama%20BerKM%20Sinegama%2C%20Bergama%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Bergama%20BerKM%20Sinegama&address=Bergama%2C%20%C4%B0zmir",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.114308,27.17589",
+   "appleMaps": "https://maps.apple.com/?ll=39.114308,27.17589&q=Bergama%20BerKM%20Sinegama",
    "web": "",
-   "enlem": 39.12,
-   "boylam": 27.18,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 39.114308,
+   "boylam": 27.17589,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0154",
@@ -3494,13 +3480,12 @@
    "adres": "Kasımpaşa Mah. Prof. Muammer Aksoy Cad. No:110, 35660 Menemen",
    "telefon": "0232 832 14 11",
    "ulasim": "",
-   "googleMaps": "",
-   "appleMaps": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.609103,27.075563",
+   "appleMaps": "https://maps.apple.com/?ll=38.609103,27.075563&q=Menemen%20Belediyesi%20K%C3%BClt%C3%BCr%20Merkezi",
    "web": "menemen.bel.tr",
-   "enlem": 38.61,
-   "boylam": 27.07,
-   "durum": "",
-   "konumYaklasik": true
+   "enlem": 38.609103,
+   "boylam": 27.075563,
+   "durum": ""
   },
   {
    "id": "IZM-0192",
