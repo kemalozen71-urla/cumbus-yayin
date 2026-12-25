@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T00:16:13+03:00",
+ "guncelleme": "2026-12-25T04:13:52+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -94,15 +94,6 @@
    "enlem": 39.115881,
    "boylam": 27.176833,
    "not": ""
-  },
-  {
-   "ad": "Aktepe Eczanesi",
-   "ilce": "Beydağ",
-   "adres": "Cumhurıyet Mah.ulus Meydanı No:20/a Beydag",
-   "telefon": "02325927649",
-   "enlem": 38.085323,
-   "boylam": 28.208369,
-   "not": "* (01:00'DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.)"
   },
   {
    "ad": "Feride Er Eczanesi",
@@ -238,15 +229,6 @@
    "enlem": 38.32486,
    "boylam": 27.138488,
    "not": ""
-  },
-  {
-   "ad": "Faruk Eczanesi",
-   "ilce": "Gediz",
-   "adres": "İnönü Mah. 682/13 Sok. No:1/a",
-   "telefon": "02322756868",
-   "enlem": 38.360626,
-   "boylam": 27.144794,
-   "not": "* (01:00'DEN SONRA- ŞİRİNYER )"
   },
   {
    "ad": "Lamia Raif Eczanesi",
