@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T15:31:18+03:00",
+ "guncelleme": "2026-12-25T16:30:31+03:00",
  "nobetTarihi": "",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -213,15 +213,6 @@
    "not": ""
   },
   {
-   "ad": "Reisdere Eczanesi",
-   "ilce": "Çeşme",
-   "adres": "Çeşme Reisdere Mahallesi 6001 Sokak No:44",
-   "telefon": "02327171040",
-   "enlem": 38.314904,
-   "boylam": 26.416593,
-   "not": "SAAT 23:00'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Umut Eczanesi",
    "ilce": "Çeşme",
    "adres": "Fahrettinpaşa Mah. 2222/1 Sok. No:4a",
@@ -231,13 +222,22 @@
    "not": ""
   },
   {
-   "ad": "Harmandalı Eczanesi",
+   "ad": "Reisdere Eczanesi",
+   "ilce": "Çeşme",
+   "adres": "Çeşme Reisdere Mahallesi 6001 Sokak No:44",
+   "telefon": "02327171040",
+   "enlem": 38.314904,
+   "boylam": 26.416593,
+   "not": "SAAT 23:00'E KADAR NÖBETÇİDİR"
+  },
+  {
+   "ad": "Ata Sanayi Eczanesi",
    "ilce": "Çiğli",
-   "adres": "Inönü Mah.halılkuyusu Cad.no:12/aharmandalı",
-   "telefon": "02328390266",
-   "enlem": 38.530921,
-   "boylam": 27.050859,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
+   "adres": "Küçük Çiğli Mh.8730/33 Sk. No:72",
+   "telefon": "02323280018",
+   "enlem": 38.498302,
+   "boylam": 27.047959,
+   "not": ""
   },
   {
    "ad": "Naz Eczanesi",
@@ -249,13 +249,13 @@
    "not": ""
   },
   {
-   "ad": "Ata Sanayi Eczanesi",
+   "ad": "Harmandalı Eczanesi",
    "ilce": "Çiğli",
-   "adres": "Küçük Çiğli Mh.8730/33 Sk. No:72",
-   "telefon": "02323280018",
-   "enlem": 38.498302,
-   "boylam": 27.047959,
-   "not": ""
+   "adres": "Inönü Mah.halılkuyusu Cad.no:12/aharmandalı",
+   "telefon": "02328390266",
+   "enlem": 38.530921,
+   "boylam": 27.050859,
+   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Zakkum Eczanesi",
@@ -372,7 +372,7 @@
    "telefon": "02327312403",
    "enlem": 38.636037,
    "boylam": 26.510373,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
+   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Çağrı Eczanesi",
@@ -480,7 +480,7 @@
    "telefon": "02327378383",
    "enlem": 38.511472,
    "boylam": 26.61709,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'A KADAR NÖBETÇİDİR"
+   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Özdemir Eczanesi",
@@ -543,7 +543,7 @@
    "telefon": "02327433500",
    "enlem": 38.192572,
    "boylam": 26.785809,
-   "not": "* (21:00'DEN SONRA- SEFERİHİSAR ) SAAT 21:00'A KADAR NÖBETÇİDİR"
+   "not": "* (21:00'DEN SONRA- SEFERİHİSAR ) SAAT 21:00'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Hazal Alkan Eczanesi",
@@ -564,15 +564,6 @@
    "not": ""
   },
   {
-   "ad": "Ezgi Eczanesi",
-   "ilce": "Torbalı",
-   "adres": "Muratbey Mah. 3548 Sok. No:14/b",
-   "telefon": "02328532008",
-   "enlem": 38.15714,
-   "boylam": 27.35114,
-   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Elif Eczanesi",
    "ilce": "Torbalı",
    "adres": "Ertugrul Mah.torbalı Cad.no:10/b",
@@ -580,6 +571,15 @@
    "enlem": 38.155804,
    "boylam": 27.361414,
    "not": ""
+  },
+  {
+   "ad": "Ezgi Eczanesi",
+   "ilce": "Torbalı",
+   "adres": "Muratbey Mah. 3548 Sok. No:14/b",
+   "telefon": "02328532008",
+   "enlem": 38.15714,
+   "boylam": 27.35114,
+   "not": "SAAT 23:59'A KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Mavi Zambak Eczanesi",
@@ -615,7 +615,7 @@
    "telefon": "02327520252",
    "enlem": 38.354782,
    "boylam": 26.80553,
-   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'A KADAR NÖBETÇİDİR"
+   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Kıvanç Eczanesi",
@@ -633,7 +633,7 @@
    "telefon": "02326288828",
    "enlem": 38.888971,
    "boylam": 27.065727,
-   "not": "* (22:00 DEN SONRA ALİAĞA) SAAT 22:00'A KADAR NÖBETÇİDİR"
+   "not": "* (22:00 DEN SONRA ALİAĞA) SAAT 22:00'YE KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Küçük Ozan Eczanesi",
@@ -660,7 +660,7 @@
    "telefon": "02327663005",
    "enlem": 38.367147,
    "boylam": 26.836871,
-   "not": "* (22:00'DEN SONRA- URLA-1 ) SAAT 22:00'A KADAR NÖBETÇİDİR"
+   "not": "* (22:00'DEN SONRA- URLA-1 ) SAAT 22:00'YE KADAR NÖBETÇİDİR"
   }
  ]
 }
