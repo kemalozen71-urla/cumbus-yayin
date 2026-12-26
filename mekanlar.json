@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T00:16+03:00",
+ "guncelleme": "2026-12-26T05:11+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -3739,6 +3739,42 @@
    "web": "",
    "enlem": 38.400291,
    "boylam": 27.068817,
+   "durum": "Açık"
+  },
+  {
+   "id": "IZM-0206",
+   "ad": "Bostanlı Pub Manje",
+   "ilce": "Karşıyaka",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Pub / küçük sahne (doğaçlama, quiz night)",
+   "adres": "Bostanlı Mah. Cemal Bülbül Sk. No:22, Karşıyaka",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.4577024,27.0971096",
+   "appleMaps": "https://maps.apple.com/?ll=38.4577024,27.0971096&q=Bostanl%C4%B1%20Pub%20Manje",
+   "web": "",
+   "enlem": 38.457702,
+   "boylam": 27.09711,
+   "durum": "Açık"
+  },
+  {
+   "id": "IZM-0207",
+   "ad": "Korto İzmir",
+   "ilce": "Konak",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sahne / bar (stand-up, gösteri)",
+   "adres": "Çınarlı Mah., Ankara Cd. No:15 D:1L, 35170 Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.448164,27.178823",
+   "appleMaps": "https://maps.apple.com/?ll=38.448164,27.178823&q=Korto%20%C4%B0zmir",
+   "web": "",
+   "enlem": 38.448164,
+   "boylam": 27.178823,
    "durum": "Açık"
   }
  ]
