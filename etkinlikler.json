@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T10:50+03:00",
+ "guncelleme": "2026-12-27T12:43+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -1839,6 +1839,30 @@
    "mekanMetni": "",
    "acikKapali": "Kapalı",
    "kaynak": "Bubilet",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": ""
+  },
+  {
+   "id": "ara-motive-izmir-arena-20261227-2100",
+   "ad": "Motive (İzmir Arena)",
+   "aciklama": "Motive'in İzmir Arena'daki konseri; ayakta düzen. İkinci Genel Giriş kategorisi tükendi, 2.000 TL'lik kategoride bilet var.",
+   "kategori": "Konser",
+   "tur": "Konser",
+   "baslangic": "2026-12-27T21:00+03:00",
+   "bitis": null,
+   "ucretsiz": false,
+   "ucret": "2.000 TL (1.750 TL'lik Genel Giriş tükendi)",
+   "yasSiniri": "",
+   "gorsel": null,
+   "biletUrl": "https://izmirarena.com/tr",
+   "biletDurumu": "",
+   "kaynakUrl": "https://izmirarena.com/tr",
+   "organizator": "İzmir Arena",
+   "mekanId": "IZM-0124",
+   "mekanMetni": "",
+   "acikKapali": "Duruma göre",
+   "kaynak": "İzmir Arena (organizatörün resmî sitesi)",
    "yasMin": null,
    "yasMax": null,
    "altKategori": ""
