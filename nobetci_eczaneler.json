@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T13:33:00+03:00",
+ "guncelleme": "2026-12-27T22:54:47+03:00",
  "nobetTarihi": "27 Aralık 2026",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -600,15 +600,6 @@
    "not": ""
   },
   {
-   "ad": "Çağla Eczanesi",
-   "ilce": "Ürkmez",
-   "adres": "Mersinalanı Mah. Cumhuriyet Cad. No:49/a",
-   "telefon": "02327422000",
-   "enlem": 38.079549,
-   "boylam": 26.957288,
-   "not": "SAAT 19:00'A KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Merkez Eczanesi",
    "ilce": "Urla-1",
    "adres": "Yeni Mah. Zafer Cad. No:43",
@@ -661,15 +652,6 @@
    "enlem": 38.396566,
    "boylam": 27.113339,
    "not": "* (24:00'DEN SONRA- BASIN SİTESİ) SAAT 23:59'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Hayati Bey Eczanesi",
-   "ilce": "Zeytinalanı",
-   "adres": "Mareşal Fevzi Çakmak Mah. İsmet İnönü Bulv. No:13/a",
-   "telefon": "02327663005",
-   "enlem": 38.367147,
-   "boylam": 26.836871,
-   "not": "* (22:00'DEN SONRA- URLA-1 ) SAAT 22:00'YE KADAR NÖBETÇİDİR"
   }
  ]
 }
