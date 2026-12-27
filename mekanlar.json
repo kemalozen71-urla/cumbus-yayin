@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T23:05+03:00",
+ "guncelleme": "2026-12-27T05:01+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -3775,6 +3775,24 @@
    "web": "",
    "enlem": 38.448164,
    "boylam": 27.178823,
+   "durum": "Açık"
+  },
+  {
+   "id": "IZM-0208",
+   "ad": "Uzay Kampı Türkiye",
+   "ilce": "Gaziemir",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Çocuk",
+   "tur": "Çocuk / Bilim merkezi (uzay kampı)",
+   "adres": "Ege Serbest Bölgesi, Gaziemir",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "",
+   "appleMaps": "",
+   "web": "https://reservation.spacecampturkey.com/program/youthProgramsEn",
+   "enlem": 38.33938,
+   "boylam": 27.123437,
    "durum": "Açık"
   }
  ]
