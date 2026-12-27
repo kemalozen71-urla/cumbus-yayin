@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T12:44+03:00",
+ "guncelleme": "2026-12-27T12:51+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -534,12 +534,10 @@
    "biletDurumu": "",
    "kaynakUrl": "https://www.izmir.art/etkinlikler/kirk-fotograf-sergisi",
    "organizator": "No238 Bağımsız Sanat Alanı",
-   "mekanId": null,
-   "mekanMetni": "No 238 Bağımsız Sanat Alanı, 1454 Sk. No:22/A, Alsancak (Konak)",
+   "mekanId": "IZM-0199",
+   "mekanMetni": "",
    "acikKapali": "Kapalı",
    "kaynak": "izmir.art",
-   "enlem": null,
-   "boylam": null,
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Sergi"
