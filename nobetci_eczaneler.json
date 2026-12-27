@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T22:54:47+03:00",
+ "guncelleme": "2026-12-27T23:36:44+03:00",
  "nobetTarihi": "27 Aralık 2026",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -220,15 +220,6 @@
    "enlem": 38.307945,
    "boylam": 26.361266,
    "not": ""
-  },
-  {
-   "ad": "Gözde Eczanesi",
-   "ilce": "Çeşme",
-   "adres": "Inkılap Cad.2001 Sok.no:107/e",
-   "telefon": "02327120440",
-   "enlem": 38.326756,
-   "boylam": 26.310576,
-   "not": "SAAT 23:00'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Canan Eczanesi",
@@ -546,15 +537,6 @@
    "not": ""
   },
   {
-   "ad": "Sığacık Eczanesi",
-   "ilce": "Sığacık",
-   "adres": "Sığacık Mah. Akkum Cad. No:9/c",
-   "telefon": "02327432233",
-   "enlem": 38.192633,
-   "boylam": 26.785834,
-   "not": "* (21:00'DEN SONRA- SEFERİHİSAR ) SAAT 23:00'E KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Pozitif Eczanesi",
    "ilce": "Şirinyer",
    "adres": "Vali Rahmi Bey Mah. Menderes Cad. No:91/b",
@@ -607,15 +589,6 @@
    "enlem": 38.322108,
    "boylam": 26.766026,
    "not": ""
-  },
-  {
-   "ad": "Urla Bahar Eczanesi",
-   "ilce": "Urla-2",
-   "adres": "Güvendik Mah. Mehmet Ali Aygüven Cad. No:150/a",
-   "telefon": "02327550102",
-   "enlem": 38.394472,
-   "boylam": 26.746962,
-   "not": "* (23:00'DEN SONRA- URLA-1 ) SAAT 23:00'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Kıvanç Eczanesi",
