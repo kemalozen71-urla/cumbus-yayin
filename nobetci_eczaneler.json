@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T14:57:30+03:00",
+ "guncelleme": "2026-12-28T19:16:39+03:00",
  "nobetTarihi": "28 Aralık 2026",
  "kaynak": "İzmir Eczacı Odası",
  "kaynakUrl": "https://www.izmireczaciodasi.org.tr/nobetci-eczaneler",
@@ -366,24 +366,6 @@
    "not": ""
   },
   {
-   "ad": "İbrahim Eczanesi",
-   "ilce": "Karabağlar",
-   "adres": "Peker Mh. 5060 Sk. No:2/a Peker Parkı Yanı",
-   "telefon": "05550280483",
-   "enlem": 38.361728,
-   "boylam": 27.12489,
-   "not": "SAAT 19:00'A KADAR NÖBETÇİDİR"
-  },
-  {
-   "ad": "Saadet Eczanesi",
-   "ilce": "Karaburun",
-   "adres": "İskele Mh. Kepez Cd. No:19/a",
-   "telefon": "02327313397",
-   "enlem": 38.634972,
-   "boylam": 26.522727,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'E KADAR NÖBETÇİDİR"
-  },
-  {
    "ad": "Yaşam Eczanesi",
    "ilce": "Karşıyaka 1",
    "adres": "Tuna Mah. 1690 Sok. No:65/a",
@@ -481,15 +463,6 @@
    "enlem": 38.398372,
    "boylam": 27.090385,
    "not": ""
-  },
-  {
-   "ad": "Mordogan Ege Eczanesi",
-   "ilce": "Mordoğan",
-   "adres": "Mordoğan Mh. Fatih Cd. No:10",
-   "telefon": "02327375520",
-   "enlem": 38.517947,
-   "boylam": 26.625422,
-   "not": "* (19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.) SAAT 19:01'E KADAR NÖBETÇİDİR"
   },
   {
    "ad": "Barut Eczanesi",
