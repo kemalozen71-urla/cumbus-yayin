@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T23:35+03:00",
+ "guncelleme": "2026-12-28T04:59+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -3793,6 +3793,24 @@
    "web": "https://reservation.spacecampturkey.com/program/youthProgramsEn",
    "enlem": 38.33938,
    "boylam": 27.123437,
+   "durum": "Açık"
+  },
+  {
+   "id": "IZM-0209",
+   "ad": "Darağaç",
+   "ilce": "Konak",
+   "semt": "",
+   "acikKapali": "Kapalı",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sanat alanı / galeri",
+   "adres": "Umurbey Mah. 1532 Sk. No:12, 35230 Konak",
+   "telefon": "",
+   "ulasim": "",
+   "googleMaps": "https://www.google.com/maps/search/?api=1&query=38.437036,27.158195",
+   "appleMaps": "",
+   "web": "",
+   "enlem": 38.437036,
+   "boylam": 27.158195,
    "durum": "Açık"
   }
  ]
