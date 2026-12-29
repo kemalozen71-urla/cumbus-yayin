@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T13:26+03:00",
+ "guncelleme": "2026-12-29T13:28+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -1045,24 +1045,6 @@
    "durum": "Açık alan (sürekli)"
   },
   {
-   "id": "IZM-0058",
-   "ad": "Yurtoğlu Parkı",
-   "ilce": "",
-   "semt": "",
-   "acikKapali": "Açık",
-   "kategori": "Açık alan",
-   "tur": "Park",
-   "adres": "",
-   "telefon": "",
-   "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yurto%C4%9Flu%20Park%C4%B1%2C%20%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Yurto%C4%9Flu%20Park%C4%B1&address=%2C%20%C4%B0zmir",
-   "web": "",
-   "enlem": null,
-   "boylam": null,
-   "durum": "Açık alan (sürekli)"
-  },
-  {
    "id": "IZM-0059",
    "ad": "Çetin Emeç Sanat Galerisi",
    "ilce": "Konak",
@@ -1647,25 +1629,6 @@
    "enlem": 38.416592,
    "boylam": 27.129324,
    "durum": "Düşük öncelik"
-  },
-  {
-   "id": "IZM-0097",
-   "ad": "Çukurhan",
-   "ilce": "Konak",
-   "semt": "Kemeraltı",
-   "acikKapali": "Kapalı",
-   "kategori": "Kültür-Sanat",
-   "tur": "Tarihi han",
-   "adres": "",
-   "telefon": "",
-   "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ukurhan%2C%20Konak%20%28Kemeralt%C4%B1%29%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=%C3%87ukurhan&address=Konak%20%28Kemeralt%C4%B1%29%2C%20%C4%B0zmir",
-   "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Düşük öncelik",
-   "konumYaklasik": true
   },
   {
    "id": "IZM-0098",
