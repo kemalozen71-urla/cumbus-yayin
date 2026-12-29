@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T04:59+03:00",
+ "guncelleme": "2026-12-29T07:44+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -1424,10 +1424,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bornova%20Do%C4%9Fanlar%20%C5%9Eapel%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Bornova%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Bornova%20Do%C4%9Fanlar%20%C5%9Eapel%20K%C3%BClt%C3%BCr%20Merkezi&address=Bornova%2C%20%C4%B0zmir",
    "web": "bornova.bel.tr (ilçe belediyesi)",
-   "enlem": 38.466,
-   "boylam": 27.22,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.452316,
+   "boylam": 27.253296,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0079",
@@ -1795,10 +1794,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kemalpa%C5%9Fa%20Mesire%20Alan%C4%B1%20Atat%C3%BCrk%20D%C3%BC%C4%9F%C3%BCn%20Salonu%2C%20Kemalpa%C5%9Fa%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=Kemalpa%C5%9Fa%20Mesire%20Alan%C4%B1%20Atat%C3%BCrk%20D%C3%BC%C4%9F%C3%BCn%20Salonu&address=Kemalpa%C5%9Fa%2C%20%C4%B0zmir",
    "web": "kemalpasa.bel.tr (ilçe belediyesi)",
-   "enlem": 38.43,
-   "boylam": 27.42,
-   "durum": "Düşük öncelik",
-   "konumYaklasik": true
+   "enlem": 38.422578,
+   "boylam": 27.416355,
+   "durum": "Düşük öncelik"
   },
   {
    "id": "IZM-0099",
@@ -2236,10 +2234,9 @@
    "googleMaps": "https://www.google.com/maps/search/?api=1&query=K2%20G%C3%BCncel%20Sanat%20Merkezi%2C%20Cumhuriyet%20Blv.%20No%3A54%20B%C3%BCy%C3%BCk%20Kardi%C3%A7al%C4%B1%20Han%20Kat%3A2%2C%20Konak%2C%20%C4%B0zmir",
    "appleMaps": "https://maps.apple.com/?q=K2%20G%C3%BCncel%20Sanat%20Merkezi&address=Cumhuriyet%20Blv.%20No%3A54%20B%C3%BCy%C3%BCk%20Kardi%C3%A7al%C4%B1%20Han%20Kat%3A2%2C%20Konak%2C%20%C4%B0zmir",
    "web": "",
-   "enlem": 38.418,
-   "boylam": 27.129,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
+   "enlem": 38.423164,
+   "boylam": 27.131729,
+   "durum": "Kontrol edilmeli"
   },
   {
    "id": "IZM-0123",
