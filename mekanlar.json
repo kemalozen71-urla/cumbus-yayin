@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T07:44+03:00",
+ "guncelleme": "2026-12-29T13:16+03:00",
  "sehir": "İzmir",
  "mekanlar": [
   {
@@ -1317,25 +1317,6 @@
    "enlem": 39.119492,
    "boylam": 27.165113,
    "durum": "Kontrol edilmeli"
-  },
-  {
-   "id": "IZM-0073",
-   "ad": "Selçuk Kültür Merkezi",
-   "ilce": "Selçuk",
-   "semt": "",
-   "acikKapali": "Kapalı",
-   "kategori": "Kültür-Sanat",
-   "tur": "Kültür merkezi",
-   "adres": "",
-   "telefon": "",
-   "ulasim": "",
-   "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sel%C3%A7uk%20K%C3%BClt%C3%BCr%20Merkezi%2C%20Sel%C3%A7uk%2C%20%C4%B0zmir",
-   "appleMaps": "https://maps.apple.com/?q=Sel%C3%A7uk%20K%C3%BClt%C3%BCr%20Merkezi&address=Sel%C3%A7uk%2C%20%C4%B0zmir",
-   "web": "selcuk.bel.tr (ilçe belediyesi)",
-   "enlem": 37.95,
-   "boylam": 27.37,
-   "durum": "Kontrol edilmeli",
-   "konumYaklasik": true
   },
   {
    "id": "IZM-0074",

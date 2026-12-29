@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T07:44+03:00",
+ "guncelleme": "2026-12-29T13:16+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -3128,6 +3128,29 @@
    "yasMin": 7,
    "yasMax": null,
    "altKategori": "Opera ve Bale"
+  },
+  {
+   "id": "izbb-bbe123f7-fea2-433e-b5e6-e143ae64b1b7",
+   "ad": "“TÜRKİYE JOKEY KULÜBÜ 13. Resim Yarışması ” Sergisi",
+   "aciklama": "Türkiye Jokey Kulübü tarafından, resim sanatçılarımızı at temalı eserler yaratmaya teşvik etmek, Türk görsel sanatlarına özgün eserler kazandırmak ve ülkemiz kültür-sanat birikimine katkıda bulunmak amacıyla 13.'sü düzenlenen “Gazi Koşusu’nun 100. Yılı, At, At Sevgisi ve At Yarışı” konulu geleneksel resim yarışması 10 Eylül 2026 tarihinde İstanbul Veliefendi Hipodromu’nda gerçekleştirilen seçici kurul toplantısı ile sonuçlanmıştır. \nÜlke çapında düzenlenen ve sanatçılar tarafından büyük ilgi gören yarışmaya; İstanbul’dan 195, Ankara’dan 95, İzmir’den 83, Adana’dan 80, Bursa’dan 71, Diyarbakır’dan 25, Şanlıurfa’dan 15, Kocaeli’den 14, Elazığ’dan 6 ve Antalya’dan 26 adet olmak üzere toplam 610 adet eser katılmıştır. Seçici Kurul tarafından büyük bir titizlikle değerlendirilen eserler arasından Ercan Angay’a ait “At Çiftliği” adlı eser birinci, Serap Özgümüş’e ait “Zaferin Sessizliği” adlı eser ikinci, Şevket Kütle’ye ait “Startta Zaman Bükülmesi” adlı eser üçüncü seçildi. Dilek Doğansel’a ait “İsimsiz” adlı eser, Pınar Alkaç ait “Geçmişin Dokusu Geleceğin Mührü” adlı eser ve Dila Nur Kasapoğlu’na ait “Kalıt” adlı eser ise Mansiyon ödülüne layık görülmüştür. \nYarışmanın ödül töreni ve sergi açılışı 23 Eylül 2026 tarihinde İstanbul Veliefendi Hipodromu Byerley Turk Salonunda sanatçı ve davetlilerin katılımıyla düzenlenmiştir. Ardından 2. Sergisi ise Diyarbakır Sur Kültür Yolu Festivali kapsamında gerçekleştirilmiş olup, Şanlıurfa ve Ankara’da düzenlenen sergilerle sanatseverlerle",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sergi",
+   "baslangic": "2027-01-05T15:30+03:00",
+   "bitis": "2027-01-15T15:30+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-29/c3ce1813-209e-476a-95b3-4ee5e2d55195-pxpoycdq.jpeg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
+   "mekanId": "IZM-0001",
+   "mekanMetni": "",
+   "acikKapali": "Kapalı",
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": "Sergi"
   },
   {
    "id": "izbb-f0869c01-a8fb-4a7b-8e97-fa50818c0893",
@@ -6274,6 +6297,29 @@
    "yasMin": 0,
    "yasMax": null,
    "altKategori": ""
+  },
+  {
+   "id": "izbb-6fed38e7-2f4f-4756-ad09-364db79b63d2",
+   "ad": "BEDRİ KARAYAĞMURLAR- Mekanın Çoğul Kurgusu Karma Sergi",
+   "aciklama": "Bedri Karayağmurlar’ın resimlerinden oluşan sergide; kent, ev, insan, yaşam, nesne ve mekân kavramları sanatçının kendine özgü soyutlama anlayışı çerçevesinde ele alınmaktadır. Sanatçının çalışmalarında geometrik biçimler, renk, çizgi, kompozisyon, alan ve boşluk ilişkileri ön plana çıkmaktadır. Günlük yaşamdan ve çevresinden hareketle oluşturduğu görsel imgeleri, doğrudan betimlemek yerine yeniden yorumlayarak özgün bir resim dili ortaya koymaktadır. \n Sanatçı, resimlerinde yalnızca görsel bir anlatım sunmakla kalmayıp izleyiciyi düşünmeye, farklı anlamlar kurmaya ve eseri kendi bakış açısıyla değerlendirmeye davet etmektedir. Sergide yer alan eserlerin, soyut sanatın ifade olanaklarını, renk ve biçim ilişkilerini ve sanatçının düşünsel dünyasını izleyiciyle buluşturması amaçlanmaktadır.",
+   "kategori": "Kültür-Sanat",
+   "tur": "Sergi",
+   "baslangic": "2027-01-15T17:30+03:00",
+   "bitis": "2027-02-28T17:30+03:00",
+   "ucretsiz": null,
+   "ucret": "",
+   "yasSiniri": "",
+   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-29/a2b52201-5a19-41cd-86a6-9507cc28caba-aw2b0yq1.jpg",
+   "biletUrl": null,
+   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
+   "organizator": "Kültür ve Sanat Şube Müdürlüğü",
+   "mekanId": null,
+   "mekanMetni": "",
+   "acikKapali": null,
+   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
+   "yasMin": null,
+   "yasMax": null,
+   "altKategori": "Sergi"
   },
   {
    "id": "izbb-4b945498-324c-4749-89f2-c51de96de608",
