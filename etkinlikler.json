@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T13:57+03:00",
+ "guncelleme": "2026-12-31T00:29+03:00",
  "sehir": "İzmir",
  "kategoriler": [
   "Kültür-Sanat",
@@ -1067,30 +1067,6 @@
    "yasMin": null,
    "yasMax": null,
    "altKategori": "Atölye"
-  },
-  {
-   "id": "izbb-535cfb5f-8137-4e39-abec-bf9218cddb22",
-   "ad": "İzmir Yeni Yıl Festivali",
-   "aciklama": "",
-   "kategori": "Konser",
-   "tur": "Konser, Genel",
-   "baslangic": "2026-12-30T17:30+03:00",
-   "bitis": "2026-12-30T20:30+03:00",
-   "ucretsiz": null,
-   "ucret": "",
-   "yasSiniri": "",
-   "gorsel": "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-28/24743a88-a2ae-455a-9ca6-288a03f84eef-a1cystfn.jpg",
-   "biletUrl": null,
-   "kaynakUrl": "https://kultursanat.izmir.bel.tr",
-   "organizator": "Etkinlik ve Organizasyon Şube Müdürlüğü",
-   "mekanId": "IZM-0041",
-   "mekanMetni": "Kültürpark (Lozan Kapısı girişi festival alanı), Konak",
-   "acikKapali": null,
-   "kaynak": "İzmir Büyükşehir Belediyesi açık veri (CC BY 4.0)",
-   "ilce": "Konak",
-   "yasMin": null,
-   "yasMax": null,
-   "altKategori": ""
   },
   {
    "id": "ara-yeni-yil-konseri-izdob-20261230-2000",
