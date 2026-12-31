@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T13:46:06+03:00",
+ "guncelleme": "2026-12-31T14:19:38+03:00",
  "kaynak": "OpenStreetMap",
  "lisans": "© OpenStreetMap katkıcıları (ODbL)",
  "uyari": "Bilgiler değişmiş olabilir; acil durumda 112'yi arayın, gitmeden önce telefonla teyit edin.",
@@ -1500,6 +1500,19 @@
    "enlem": 38.406437,
    "boylam": 27.100986,
    "osm": "node/10908300537"
+  },
+  {
+   "ad": "Minimal Veteriner",
+   "tur": "",
+   "acil": null,
+   "adres": "",
+   "ilce": "",
+   "telefon": "",
+   "saatler": "",
+   "web": "",
+   "enlem": 38.461725,
+   "boylam": 27.095893,
+   "osm": "node/14532513338"
   },
   {
    "ad": "Mira",
